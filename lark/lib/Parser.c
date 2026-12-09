@@ -3,6 +3,7 @@
 $@ # include "@.h"
 # include <stdio.h>
 # include <stddef.h>
+# include <string.h>
 
 # ifndef EXTERN_C_BEGIN
 #  define EXTERN_C_BEGIN
@@ -61,10 +62,17 @@ static void yyCheckMemory
 $@   if (! (ptr)) @_Exit ();
 }
 
-# define yyMakeArray(ptr, count, size)	 { MakeArray (ptr, count, size); \
-					   yyCheckMemory (* ptr); }
-# define yyExtendArray(ptr, count, size) { ExtendArray (ptr, count, size); \
-					   yyCheckMemory (* ptr); }
+/* 64 bit / modern compilers: the arrays are passed as (char * *) & array.
+ * Accessing them via a char * temporary and memcpy avoids undefined
+ * behaviour (and warnings) caused by type-punned pointers (strict aliasing).
+ */
+# define yyArrayOp(op, ptr, count, size) { char * yyTmpPtr; \
+	memcpy (& yyTmpPtr, (ptr), sizeof (char *)); \
+	op (& yyTmpPtr, count, size); \
+	memcpy ((ptr), & yyTmpPtr, sizeof (char *)); \
+	yyCheckMemory (yyTmpPtr); }
+# define yyMakeArray(ptr, count, size)	 yyArrayOp (MakeArray, ptr, count, size)
+# define yyExtendArray(ptr, count, size) yyArrayOp (ExtendArray, ptr, count, size)
 
 typedef unsigned short	yyStateRange	;
 typedef unsigned short	yySymbolRange	;

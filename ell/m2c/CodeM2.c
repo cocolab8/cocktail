@@ -1074,15 +1074,15 @@ static ADDRESS Z318
 {
 Z265 Z319;
 
-if ((LONGINT)(Z317 - (LONGCARD)Z316) < sizeof (Z291)) {
+if ((LONGINT)(Z317 - Z316) < (LONGINT)sizeof (Z291)) {
 Z319 = Z315;
 Z315 = (Z265)ZDtgCFKU_1((LONGINT)sizeof (Z266));
 Z315->Y0 = Z319;
 Z316 = ADR (Z315->Y1);
 Z317 = Z316 + Z264;
 }
-INC1(Z316, (LONGCARD)(ADDRESS)sizeof (Z291));
-return Z316 - (LONGCARD)(ADDRESS)sizeof (Z291);
+INC1(Z316, sizeof (Z291));
+return Z316 - sizeof (Z291);
 }
 
 static void Z321

@@ -49,7 +49,7 @@ CPPC	= @CXX@
 # use 'CPPC = :' if no C++ compiler is available
 
 # Choose (optimizer) flags for the C compiler
-OPT	=
+OPT	= -O -fno-strict-aliasing
 
 # Choose a directory where to install Cocktail (absolute pathname!)
 DIR	= @prefix@
