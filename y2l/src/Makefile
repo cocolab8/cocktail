@@ -2,7 +2,7 @@ BIN	= $(HOME)/bin
 OPT	= -O
 CC	= cc
 REUSE	= ../../reuse/c
-CFLAGS	= -w -I$(REUSE) -I../.. $(OPT) -s
+CFLAGS	= -w -std=gnu89 -I$(REUSE) -I../.. $(OPT) -s
 OBJS	= y2l.o Parser.o Scanner.o Tables.o
 SOURCES	= Scanner.h Scanner.c Parser.h Parser.c
 INSTALL		= /usr/bin/install -c

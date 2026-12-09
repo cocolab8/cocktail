@@ -2,7 +2,7 @@ BIN	= $(HOME)/bin
 OPT	= -O
 CC	= cc
 REUSE	= ../../reuse/c
-CFLAGS	= -w -I$(REUSE) -I../.. $(OPT)
+CFLAGS	= -w -std=gnu89 -I$(REUSE) -I../.. $(OPT)
 LDFLAGS = -L$(X11)/lib -ltk8.4 -ltcl8.4 -lX11 -lm -ldl $(REUSE)/libreuse.a
 LDFLAGS	= $(REUSE)/libreuse.a
 OBJS	= l2r.o Parser.o Scanner.o StringBu.o

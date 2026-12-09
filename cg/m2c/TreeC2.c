@@ -3024,7 +3024,7 @@ ZfM_29(Zq0A4_172, (STRING)"_tProcTree yyyProc));", 21L);
 ZfM_33(Zq0A4_172);
 }
 }
-ZfM_29(Zq0A4_172, (STRING)"# if (TCL_MAJOR_VERSION >= 8) && (TCL_MINOR_VERSION >= 4)", 57L);
+ZfM_29(Zq0A4_172, (STRING)"# if (TCL_MAJOR_VERSION > 8) || ((TCL_MAJOR_VERSION == 8) && (TCL_MINOR_VERSION >= 4))", 86L);
 ZfM_33(Zq0A4_172);
 ZfM_29(Zq0A4_172, (STRING)"#  define AST_CONST const", 25L);
 ZfM_33(Zq0A4_172);
@@ -3704,7 +3704,7 @@ Zq0A4_192(Zq0A4_80);
 ZfM_29(Zq0A4_172, (STRING)" *) yyclass;", 12L);
 ZfM_33(Zq0A4_172);
 }
-ZfM_29(Zq0A4_172, (STRING)" char yyString [128];", 21L);
+ZfM_29(Zq0A4_172, (STRING)" char yyString [384];", 21L);
 ZfM_33(Zq0A4_172);
 ZfM_29(Zq0A4_172, (STRING)" yytFirstLast yyDummy;", 22L);
 ZfM_33(Zq0A4_172);

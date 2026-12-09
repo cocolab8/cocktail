@@ -50,7 +50,7 @@ $@ #  include "$.h"
 #  endif
 # endif
 
-# if (TCL_MAJOR_VERSION >= 8) && (TCL_MINOR_VERSION >= 4)
+# if (TCL_MAJOR_VERSION > 8) || ((TCL_MAJOR_VERSION == 8) && (TCL_MINOR_VERSION >= 4))
 #  define LARK_CONST const
 # else
 #  define LARK_CONST
