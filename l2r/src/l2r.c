@@ -1,7 +1,10 @@
-/* $Id: l2r.c,v 1.2 1997/05/27 21:46:44 grosch rel $ */
+/* $Id: l2r.c,v 1.3 2026/12/11 17:20:45 grosch Exp $ */
 
 /*
  * $Log: l2r.c,v $
+ * Revision 1.3  2026/12/11 17:20:45  grosch
+ * added return types to some functions
+ *
  * Revision 1.2  1997/05/27 21:46:44  grosch
  * truncation of filenames to 8.3 format
  *
@@ -18,7 +21,7 @@
 # include "Parser.h"
 # include "StringBu.h"
 
-main ()
+int main ()
 {
   InitStringMemory	();
   InitStringBuffer	();
