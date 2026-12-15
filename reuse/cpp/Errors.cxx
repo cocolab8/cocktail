@@ -1,12 +1,9 @@
-/* $Id: Errors.c,v 1.11 1995/05/09 13:53:42 grosch rel $ */
-
-/* $Log: Errors.c,v $
- */
+/* $Id: Errors.cxx,v 1.3 2026/12/14 10:44:01 grosch Exp $ */
 
 /* Ich, Doktor Josef Grosch, Informatiker, April 1996 */
 
 static char rcsid [] =
-   "$Id: Errors.c,v 1.11 1995/05/09 13:53:42 grosch rel $";
+   "$Id: Errors.cxx,v 1.3 2026/12/14 10:44:01 grosch Exp $";
 
 # include "Errors.h"
 # include <ctype.h>
@@ -107,7 +104,7 @@ void Errors::MessageI (const char * ErrorText, int ErrorClass, tPosition Positio
 void Errors::WriteHead (tPosition Position, int ErrorClass)
 {
    if (Position.Line != 0) {
-      WritePosition (Out, Position);
+      PositionObj->WritePosition (Out, Position);
       fputs (": ", Out);
    }
    switch (ErrorClass) {
@@ -217,7 +214,8 @@ void Errors::WriteInfo (int InfoClass, const char * Info, long ErrorCode)
 			  break;
 # endif
    case xxSet		: WriteSet	(Out, (tSet *) Info); break;
-   case xxPosition	: WritePosition	(Out, * (tPosition *) Info); break;
+   case xxPosition	: PositionObj->WritePosition (Out, * (tPosition *) Info);
+			  break;
    default		: fprintf	(Out, "info class: %d", InfoClass);
    }
 }
@@ -427,6 +425,7 @@ Errors::Errors (void)
    IsStore	= rfalse;
    DoPrint	= rtrue;
    ReturnCode	= 0;
+   MessageSize	= 0;
 # ifndef _USRDLL
    Out		= stderr;
 # endif
@@ -434,6 +433,7 @@ Errors::Errors (void)
    Errors_Exit	= yyExit;
    StringMObj	= & gStringM;
    IdentsObj	= & gIdents;
+   PositionObj	= & gPosition;
    BeginErrors ();
 }
 
