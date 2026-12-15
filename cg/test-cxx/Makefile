@@ -2,7 +2,7 @@ LIB	= $(HOME)/lib
 INCDIR	= $(LIB)/cplusinc
 CFLAGS	= -I$(INCDIR) -I/usr/X11/include -DSUPPORT_TVA -DBEAUTY # -Wall
 CPPC	= g++ -g
-LDFLAGS	= -L$(X11)/lib -ltk8.4 -ltcl8.4 -lX11 -lm -ldl $(LIB)/librucpp.a
+LDFLAGS	= -L$(X11)/lib -ltk8.6 -ltcl8.6 -lX11 -lm -ldl $(LIB)/librucpp.a
 
 all:	test1 test2 test3
 
