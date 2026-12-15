@@ -1,71 +1,9 @@
-/* $Id: DynArrDr.c,v 1.18 2008/10/02 09:26:04 grosch Exp $ */
-
-/*
- * $Log: DynArrDr.c,v $
- * Revision 1.18  2008/10/02 09:26:04  grosch
- * added typecasts to (void *) at printf with %p
- *
- * Revision 1.17  2008/09/12 14:13:00  grosch
- * improved support for 64 bit machines (added rIntType.h)
- * removed type casts to (void)
- *
- * Revision 1.16  2006/11/16 15:52:09  grosch
- * calmed down MS VC++
- *
- * Revision 1.15  2006/07/17 16:31:46  grosch
- * made code work on 64 bit machines
- *
- * Revision 1.14  2000/04/10 15:34:44  grosch
- * cosmetic changes
- *
- * Revision 1.13  1997/11/30 22:26:48  grosch
- * eliminate use of type cardinal
- *
- * Revision 1.12  1997/05/27 13:25:04  grosch
- * truncation of filenames to 8.3 format
- *
- * Revision 1.11  1997/05/10 18:19:14  grosch
- * fixed problems with static arrays which are increased using ExtendArray
- *
- * Revision 1.10  1996/06/05 12:00:48  grosch
- * adaption to MS VC++
- *
- * Revision 1.9  1995/06/26  15:59:41  grosch
- * added functions ResizeArray and ShrinkArray
- *
- * Revision 1.8  1995/05/09  13:53:42  grosch
- * added void to argument list of functions without arguments
- *
- * Revision 1.7  1995/03/20  15:37:30  grosch
- * truncate lines to at most 80 characters
- *
- * Revision 1.6  1994/12/04  19:29:55  grosch
- * added ANSI-C prototypes
- *
- * Revision 1.5  1993/08/18  15:01:05  grosch
- * rename System and Memory to rSystem and rMemory
- *
- * Revision 1.4  1992/05/05  13:19:05  grosch
- * added rcsid
- *
- * Revision 1.3  1991/11/21  14:28:16  grosch
- * new version of RCS on SPARC
- *
- * Revision 1.2  90/09/20  09:12:21  grosch
- * calmed down lint
- * 
- * Revision 1.1  90/07/04  14:33:50  grosch
- * introduced conditional include
- * 
- * Revision 1.0  88/10/04  11:44:34  grosch
- * Initial revision
- * 
- */
+/* $Id: DynArrDr.c,v 1.19 2026/12/14 10:43:43 grosch Exp $ */
 
 /* Ich, Doktor Josef Grosch, Informatiker, Sept. 1987/April 2006 */
 
 static char rcsid [] =
-   "$Id: DynArrDr.c,v 1.18 2008/10/02 09:26:04 grosch Exp $";
+   "$Id: DynArrDr.c,v 1.19 2026/12/14 10:43:43 grosch Exp $";
 
 # include <stdio.h>
 # include "rMemory.h"
