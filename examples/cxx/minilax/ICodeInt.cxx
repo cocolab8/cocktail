@@ -159,8 +159,8 @@ static void CheckStore (unsigned int p)
 
 static StoreRange Base (unsigned int ld)
 {
-  register int Ld = ld;
-  register StoreRange Sr = AP;
+  int Ld = ld;
+  StoreRange Sr = AP;
   while (Ld -- > 0) Sr = Store [Sr].Value.Vm;
   return Sr;
 }
