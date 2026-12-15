@@ -6,7 +6,7 @@ CFLAGS	= /c /I$(INC_DIR) /D_CRT_SECURE_NO_DEPRECATE /D_CRT_NONSTDC_NO_DEPRECATE
 	# /I$(TCL_DIR)\include /DDRAWTREE
 LINK	= link /nologo /incremental:no
 LINK_LIBS= $(CT_LIB)\libreuse.lib
-	# $(TCL_DIR)\lib\tcl83.lib $(TCL_DIR)\lib\tk83.lib
+	# $(TCL_DIR)\lib\tcl86.lib $(TCL_DIR)\lib\tk86.lib
 OBJS	= main.obj Scanner.obj Parser.obj Tree.obj Trafo.obj deftab.obj
 
 main.exe: $(OBJS)
