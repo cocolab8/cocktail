@@ -25,17 +25,6 @@
 # *  See the License for the specific language governing permissions and
 # *  limitations under the License.
 # *
-# *  Dr. Josef Grosch
-# *  CoCoLab - Datenverarbeitung
-# *  Breslauer Str. 64c
-# *  76139 Karlsruhe
-# *  Germany
-# *
-# *  Phone   : +49-721-91537544
-# *  Fax     : +49-721-91537543
-# *  Email   : grosch@cocolab.com
-# *  Internet: www.cocolab.com
-# *
 # *************************************************************************
 
 # Choose a C compiler
@@ -49,7 +38,7 @@ CPPC	= @CXX@
 # use 'CPPC = :' if no C++ compiler is available
 
 # Choose (optimizer) flags for the C compiler
-OPT	=
+OPT	= -O -fno-strict-aliasing
 
 # Choose a directory where to install Cocktail (absolute pathname!)
 DIR	= @prefix@
