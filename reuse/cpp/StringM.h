@@ -1,7 +1,7 @@
 # ifndef yyStringM
 # define yyStringM
 
-/* $Id: StringM.h,v 1.2 2026/12/13 13:51:16 grosch Exp $ */
+/* $Id: StringM.h,v 1.3 2026/12/15 16:08:35 grosch Exp $ */
 
 /* Ich, Doktor Josef Grosch, Informatiker, June 1995/August 2000 */
 
@@ -30,27 +30,27 @@ public:
 
    tStringRef	NoString	; /* An empty string			*/
 
-   tStringRef	PutString	(register const char * yys);
+   tStringRef	PutString	(const char * yys);
 			/* Stores string 's' in the string memory and	*/
 			/* returns a handle to the stored string.	*/
 			/* The string has to be null-terminated and may	*/
 			/* not contain null characters.			*/
 
-   tStringRef	PutString	(register const char * yys,
-				 register uint32_t yylength);
+   tStringRef	PutString	(const char * yys,
+				 uint32_t yylength);
 			/* Stores string 's' of length 'length' in the	*/
 			/* string memory and returns a handle to it.	*/
 			/* The string has not to be null-terminated and	*/
 			/* may contain null characters.			*/
 
-   void		StGetString	(register tStringRef yyr, register char * yys);
+   void		StGetString	(tStringRef yyr, char * yys);
 			/* Returns the string 's' from the string	*/
 			/* memory having the handle 'r'.		*/
 
 inline
-   unsigned short LengthSt	(register tStringRef yyr) { return * yyr; }
+   unsigned short LengthSt	(tStringRef yyr) { return * yyr; }
 inline
-   unsigned short StLength	(register tStringRef yyr) { return * yyr; }
+   unsigned short StLength	(tStringRef yyr) { return * yyr; }
 			/* Returns the length of the string having	*/
 			/* the handle 'r'.				*/
 
@@ -60,7 +60,7 @@ inline
 			/* Returns the address of the null-terminated	*/
 			/* string having the handle 'r'.		*/
 
-   rbool	IsEqualSt	(tStringRef yyr, register const char * yys);
+   rbool	IsEqualSt	(tStringRef yyr, const char * yys);
 			/* Compares the string having the handle 'r'	*/
 			/* and the C string 's'.			*/
 			/* Returns rtrue if both are equal.		*/
@@ -77,21 +77,21 @@ inline
 
    tWStringRef	NoWString	; /* An empty wide character string	*/
 
-   tWStringRef	PutString	(register const wchar_t * yys);
+   tWStringRef	PutString	(const wchar_t * yys);
 			/* Stores string 's' in the string memory and	*/
 			/* returns a handle to the stored string.	*/
 			/* The string has to be null-terminated and may	*/
 			/* not contain null characters.			*/
 
-   tWStringRef	PutString	(register const wchar_t * yys,
-				 register uint32_t yylength);
+   tWStringRef	PutString	(const wchar_t * yys,
+				 uint32_t yylength);
 			/* Stores string 's' of length 'length' in the	*/
 			/* string memory and returns a handle to it.	*/
 			/* The string has not to be null-terminated and	*/
 			/* may contain null characters.			*/
 
-   void		StGetString	(register tWStringRef yyr,
-				 register wchar_t * yys);
+   void		StGetString	(tWStringRef yyr,
+				 wchar_t * yys);
 			/* Returns the string 's' from the string	*/
 			/* memory having the handle 'r'.		*/
 
@@ -99,13 +99,13 @@ inline
 // unsigned short StWLength	(tStringRef yyr) = StLength
 
 inline
-   wchar_t * StGetWCStr		(register tWStringRef yyr)
+   wchar_t * StGetWCStr		(tWStringRef yyr)
 			{ return ((wchar_t *)
 			   ((char *) yyr + sizeof (unsigned short))); }
 			/* Returns the address of the null-terminated	*/
 			/* string having the handle 'r'.		*/
 
-   rbool	IsEqualSt	(tWStringRef yyr, register const wchar_t * yys);
+   rbool	IsEqualSt	(tWStringRef yyr, const wchar_t * yys);
 			/* Compares the string having the handle 'r'	*/
 			/* and the C string 's'.			*/
 			/* Returns rtrue if both are equal.		*/
