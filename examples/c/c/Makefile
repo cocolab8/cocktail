@@ -3,7 +3,7 @@ INCDIR	= $(LIB)/include
 
 # Tcl/Tk include files and libraries
 TCL_INC	= /usr/X11/include
-TCL_LIB	= -L$(X11)/lib -ltcl8.4 -ltk8.4 -lX11
+TCL_LIB	= -L$(X11)/lib -ltcl8.6 -ltk8.6 -lX11
 
 # system libraries
 SYS_LIB	= -ldl
