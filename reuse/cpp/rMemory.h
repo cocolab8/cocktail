@@ -1,10 +1,7 @@
 # ifndef yyrMemory
 # define yyrMemory
 
-/* $Id: rMemory.h,v 1.8 1995/05/09 13:53:42 grosch rel $ */
-
-/* $Log: rMemory.h,v $
- */
+/* $Id: rMemory.h,v 1.2 2026/12/13 13:51:16 grosch Exp $ */
 
 /* Ich, Doktor Josef Grosch, Informatiker, Sept. 1987 */
 
