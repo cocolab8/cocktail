@@ -1,4 +1,4 @@
-/* $Id: Parser.cxx,v 1.53 2009/10/13 20:12:28 grosch Exp $ */
+/* $Id: Parser.cxx,v 1.55 2026/12/15 12:09:56 grosch Exp $ */
 
 $@ # include "@.h"
 # include <stdio.h>
@@ -27,10 +27,17 @@ $@ void @::yyCheckMemory (char * ptr)
    if (! (ptr)) Exit ();
 }
 
-# define yyMakeArray(ptr, count, size)	 { MakeArray (ptr, count, size); \
-					   yyCheckMemory (* ptr); }
-# define yyExtendArray(ptr, count, size) { ExtendArray (ptr, count, size); \
-					   yyCheckMemory (* ptr); }
+/* 64 bit / modern compilers: the arrays are passed as (char * *) & array.
+ * Accessing them via a char * temporary and memcpy avoids undefined
+ * behaviour (and warnings) caused by type-punned pointers (strict aliasing).
+ */
+# define yyArrayOp(op, ptr, count, size) { char * yyTmpPtr; \
+	memcpy (& yyTmpPtr, (ptr), sizeof (char *)); \
+	op (& yyTmpPtr, count, size); \
+	memcpy ((ptr), & yyTmpPtr, sizeof (char *)); \
+	yyCheckMemory (yyTmpPtr); }
+# define yyMakeArray(ptr, count, size)	 yyArrayOp (MakeArray, ptr, count, size)
+# define yyExtendArray(ptr, count, size) yyArrayOp (ExtendArray, ptr, count, size)
 
 # ifndef yyGetAttribute
 #  define yyGetAttribute(yyAttrStackPtr, a) (yyAttrStackPtr)->Scan = a
