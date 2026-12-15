@@ -1,10 +1,7 @@
 # ifndef yyErrors
 # define yyErrors
 
-/* $Id: Errors.h,v 1.7 1995/05/09 13:53:42 grosch rel $ */
-
-/* $Log: Errors.h,v $
- */
+/* $Id: Errors.h,v 1.3 2026/12/13 13:51:16 grosch Exp $ */
 
 /* Ich, Doktor Josef Grosch, Informatiker, April 1996 */
 
@@ -213,9 +210,11 @@ public:
 	   character or as an escape sequence.
 	 */
 
-   StringM *	StringMObj;/* String memory object for this Errors object. */
+   StringM *	StringMObj;  /* String memory object for this Errors object. */
 
-   Idents *	IdentsObj;/* Idents object used by this Errors object.	*/
+   Idents *	IdentsObj;   /* Idents object used by this Errors object. */
+
+   Position *	PositionObj; /* Position object used by this Errors object. */
 
 private:
    tError *	MessagePtr	;
