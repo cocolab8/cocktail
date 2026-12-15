@@ -1,7 +1,7 @@
 # ifndef yyIdents
 # define yyIdents
 
-/* $Id: Idents.h,v 1.2 2026/12/13 13:51:16 grosch Exp $ */
+/* $Id: Idents.h,v 1.3 2026/12/15 16:08:35 grosch Exp $ */
 
 /* Ich, Doktor Josef Grosch, Informatiker, June 1995/August 2000 */
 
@@ -39,14 +39,14 @@ public:
 
    tIdent	NoIdent; /* An empty identifier (empty string)		*/
 
-   tIdent	MakeIdent	(register const char * yystring);
+   tIdent	MakeIdent	(const char * yystring);
 			/* The string is mapped to a unique		*/
 			/* identifier (an integer) which is returned.	*/
 			/* The string has to be null-terminated and may	*/
 			/* not contain null characters.			*/
 
-   tIdent	MakeIdent	(register const char * yystring,
-				 register int yylength);
+   tIdent	MakeIdent	(const char * yystring,
+				 int yylength);
 			/* The string (of length) is mapped to a unique	*/
 			/* identifier (an integer) which is returned.	*/
 			/* The string has not to be null-terminated and	*/
@@ -83,14 +83,14 @@ public:
 
    tWIdent	NoWIdent; /* An empty identifier (empty string)		*/
 
-   tWIdent	MakeIdent	(register const wchar_t * yystring);
+   tWIdent	MakeIdent	(const wchar_t * yystring);
 			/* The string is mapped to a unique		*/
 			/* identifier (an integer) which is returned.	*/
 			/* The string has to be null-terminated and may	*/
 			/* not contain null characters.			*/
 
-   tWIdent	MakeIdent	(register const wchar_t * yystring,
-				 register int yylength);
+   tWIdent	MakeIdent	(const wchar_t * yystring,
+				 int yylength);
 			/* The string (of length) is mapped to a unique	*/
 			/* identifier (an integer) which is returned.	*/
 			/* The string has not to be null-terminated and	*/
