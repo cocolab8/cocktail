@@ -1,71 +1,9 @@
-/* $Id: Source.c,v 1.18 2008/09/12 14:14:04 grosch rel $ */
-
-/*
- * $Log: Source.c,v $
- * Revision 1.18  2008/09/12 14:14:04  grosch
- * improved support for 64 bit machines (added rIntType.h)
- * removed type casts to (void)
- *
- * Revision 1.17  2007/10/12 09:10:41  grosch
- * cosmetic changes
- *
- * Revision 1.16  2007/05/14 08:44:12  grosch
- * changed type long to int in order to accommodate 64 bit platforms
- *
- * Revision 1.15  2006/11/15 15:04:03  grosch
- * calmed down MS VC
- *
- * Revision 1.14  2006/07/18 08:34:13  grosch
- * fixed RCS tags
- *
- * Revision 1.13  2006/04/07 19:33:15  grosch
- * extended source stack to 256
- *
- * Revision 1.12  2004/07/06 14:38:19  grosch
- * added support for MVS
- *
- * Revision 1.11  2001/02/02 14:58:30  grosch
- * tribute to warning of Solaris compiler
- *
- * Revision 1.10  2001/01/28 15:05:29  grosch
- * unified treatment of include file wchar.h
- *
- * Revision 1.9  2001/01/24 17:03:46  grosch
- * modified treatment of wchar.h for Solaris
- *
- * Revision 1.8  2001/01/03 17:13:10  grosch
- * removed compiler warnings (pragma)
- *
- * Revision 1.7  2000/12/29 17:01:28  grosch
- * removed compiler warnings
- *
- * Revision 1.6  2000/12/28 13:44:40  grosch
- * added support for Unicode
- *
- * Revision 1.5  2000/04/10 16:02:50  grosch
- * introduced ifdef HAVE_ARGS
- *
- * Revision 1.4  1999/05/27 13:28:58  grosch
- * revised handling of extern "C"
- *
- * Revision 1.3  1997/05/27 13:25:04  grosch
- * truncation of filenames to 8.3 format
- *
- * Revision 1.2  1995/03/20 15:37:30  grosch
- * truncate lines to at most 80 characters
- *
- * Revision 1.1  1993/08/18  15:01:05  grosch
- * rename System and Memory to rSystem and rMemory
- *
- * Revision 1.0  1992/08/07  14:31:43  grosch
- * Initial revision
- *
- */
+/* $Id: Source.c,v 1.19 2026/12/14 10:43:43 grosch Exp $ */
 
 /* Ich, Doktor Josef Grosch, Informatiker, Juli 1992/December 2000 */
 
 static char rcsid [] =
-   "$Id: Source.c,v 1.18 2008/09/12 14:14:04 grosch rel $";
+   "$Id: Source.c,v 1.19 2026/12/14 10:43:43 grosch Exp $";
 
 # include "Source.h"
 # include <stdio.h>
