@@ -1,9 +1,9 @@
-/* $Id: Errors.cxx,v 1.3 2026/12/14 10:44:01 grosch Exp $ */
+/* $Id: Errors.cxx,v 1.4 2026/12/15 16:08:35 grosch Exp $ */
 
 /* Ich, Doktor Josef Grosch, Informatiker, April 1996 */
 
 static char rcsid [] =
-   "$Id: Errors.cxx,v 1.3 2026/12/14 10:44:01 grosch Exp $";
+   "$Id: Errors.cxx,v 1.4 2026/12/15 16:08:35 grosch Exp $";
 
 # include "Errors.h"
 # include <ctype.h>
@@ -191,7 +191,7 @@ void Errors::WriteInfo (int InfoClass, const char * Info, long ErrorCode)
    case xxString	:
 # ifdef TRUNCATE
 			  if (ErrorCode == xxFoundExpected) {
-			    register int i = 0;
+			    int i = 0;
 			    while (i <= 25 && Info [i] != '\0')
 			       fputc (Info [i ++], Out);
 			    if (Info [i] != '\0') {
@@ -269,7 +269,7 @@ void Errors::WriteMessages (FILE * File)
    PrevLine = 0;
    Out = File;
    for (i = 1; i <= MessageCount; i ++) {
-      register tError * Error = & MessagePtr [i];
+      tError * Error = & MessagePtr [i];
 
       switch (Error->InfoClass) {
       case xxInteger	: Info = (char *) & Error->Info.vInteger; break;
@@ -321,7 +321,7 @@ void Errors::WriteMessages (FILE * File)
 void Errors::StoreMessage (rbool IsErrorCode, long ErrorCode, int ErrorClass,
       tPosition Position, int InfoClass, const char * Info)
 {
-  register tError * Error;
+  tError * Error;
 
   if (++ MessageCount >= MessageSize) {
     if (MessageSize == 0) {
@@ -376,7 +376,7 @@ void Errors::StoreMessage (rbool IsErrorCode, long ErrorCode, int ErrorClass,
 
 static int IsLess (tError * i, tError * j)
 {
-  register int r = Compare (i->Position, j->Position);
+  int r = Compare (i->Position, j->Position);
   return r != 0 ? r : i->ErrorNumber - j->ErrorNumber;
 }
 
