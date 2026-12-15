@@ -1,9 +1,9 @@
-/* $Id: rMemory.cxx,v 1.3 2026/12/14 10:44:01 grosch Exp $ */
+/* $Id: rMemory.cxx,v 1.4 2026/12/15 16:08:35 grosch Exp $ */
 
 /* Ich, Doktor Josef Grosch, Informatiker, Sept. 1987 */
 
 static char rcsid [] =
-   "$Id: rMemory.cxx,v 1.3 2026/12/14 10:44:01 grosch Exp $";
+   "$Id: rMemory.cxx,v 1.4 2026/12/15 16:08:35 grosch Exp $";
 
 # include "rMemory.h"
 # include <stdio.h>
@@ -119,7 +119,7 @@ static	tBlockPtr	BlockList   = NULL;
 
 # ifdef DEBUG_MEMORY
 
-char * Alloc (register unsigned long ByteCount)
+char * Alloc (unsigned long ByteCount)
 {
 # define Alloc dbgAlloc
    char * Alloc (unsigned long);
@@ -157,7 +157,7 @@ static void FreeRest (unsigned long ByteCount, const char * a)
    }
 }
 
-char * Alloc (register unsigned long ByteCount)
+char * Alloc (unsigned long ByteCount)
 
 /* Returns a pointer to dynamically allocated	*/
 /* space of size 'ByteCount' bytes.		*/
@@ -169,12 +169,12 @@ char * Alloc (register unsigned long ByteCount)
    if (ByteCount <= MaxSizeSmallBlock) {	/* handle small block */
       if (ByteCount < MinSizeSmallBlock) ByteCount = MinSizeSmallBlock;
       if (SmallChain [ByteCount]) {		/* obtain block from freelist */
-	 register tBlockPtr CurrentBlock = SmallChain [ByteCount];
+	 tBlockPtr CurrentBlock = SmallChain [ByteCount];
 	 SmallChain [ByteCount] = CurrentBlock->Successor;
 	 return (char *) CurrentBlock;
       } else {				/* obtain block from storage pool */
-	 register ptrdiff_t	FreeBytes;
-	 register char *	PrevFreePtr;
+	 ptrdiff_t	FreeBytes;
+	 char *	PrevFreePtr;
 						/* release old pool */
 	 if ((FreeBytes = PoolEndPtr - PoolFreePtr) < (ptrdiff_t) ByteCount) {
 	    FreeRest (FreeBytes, PoolFreePtr);
@@ -190,7 +190,7 @@ char * Alloc (register unsigned long ByteCount)
       /* 1. search in LargeChain for ByteCount */
 
       tLargeBlockRange ChainNumber, i;
-      register tBlockPtr CurrentBlock;
+      tBlockPtr CurrentBlock;
       unsigned int ld2	= (unsigned int) Log2 (ByteCount);
       unsigned int step	= 1 << (ld2 - 5);
       unsigned int plus	= step - 1;
@@ -215,8 +215,8 @@ char * Alloc (register unsigned long ByteCount)
       }
 
       if (ByteCount < PoolSize) {	/* 3. obtain block from storage pool */
-	 register ptrdiff_t	FreeBytes;
-	 register char *	PrevFreePtr;
+	 ptrdiff_t	FreeBytes;
+	 char *	PrevFreePtr;
 						/* release old pool */
 	 if ((FreeBytes = PoolEndPtr - PoolFreePtr) < (ptrdiff_t) ByteCount) {
 	    FreeRest (FreeBytes, PoolFreePtr);
@@ -252,7 +252,7 @@ void Free (unsigned long ByteCount, const char * a)
 
 {
    free ((char *) a); return;
-   register tBlockPtr BlockPtr = (tBlockPtr) a;
+   tBlockPtr BlockPtr = (tBlockPtr) a;
 
    ByteCount = yyAlignedSize (ByteCount);
 
@@ -261,7 +261,7 @@ void Free (unsigned long ByteCount, const char * a)
       BlockPtr->Successor	= SmallChain [ByteCount];
       SmallChain [ByteCount]	= BlockPtr;
    } else {
-      register tLargeBlockRange	ChainNumber;
+      tLargeBlockRange	ChainNumber;
       unsigned int ld2	= (unsigned int) Log2 (ByteCount);
       unsigned int step	= 1 << (ld2 - 5);
       unsigned int plus	= step - 1;
@@ -333,7 +333,7 @@ void WriterMemory (void)
 
 void InitrMemory (void)
 {
-   register unsigned long i;
+   unsigned long i;
 
    for (i = MinSizeSmallBlock; i <= MaxSizeSmallBlock; i ++) {
       SmallChain [i] = NIL;
