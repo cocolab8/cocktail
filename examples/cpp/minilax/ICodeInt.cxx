@@ -184,8 +184,8 @@ static StoreRange Base
   (ld) unsigned int ld;
 # endif
 {
-  register int Ld = ld;
-  register StoreRange Sr = AP;
+  int Ld = ld;
+  StoreRange Sr = AP;
   while (Ld -- > 0) Sr = Store [Sr].Value.Vm;
   return Sr;
 }
