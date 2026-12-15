@@ -1,4 +1,4 @@
-/* $Id: rSystem.cxx,v 1.2 2026/12/14 10:44:01 grosch Exp $ */
+/* $Id: rSystem.cxx,v 1.3 2026/12/15 16:08:35 grosch Exp $ */
 
 /* Ich, Doktor Josef Grosch, Informatiker, Jan. 1992 */
 
@@ -11,7 +11,7 @@
    otherwise the C library routines are used for IO (portable).		*/
 
 static char rcsid [] =
-   "$Id: rSystem.cxx,v 1.2 2026/12/14 10:44:01 grosch Exp $";
+   "$Id: rSystem.cxx,v 1.3 2026/12/15 16:08:35 grosch Exp $";
 
 # if defined _MSC_VER | defined MSDOS | defined __BORLANDC__
 #  define _MS_
@@ -88,7 +88,7 @@ static tFile FileToInt
 # ifdef MVS
    return (int) File;
 # else
-   register int	f = fileno (File);
+   int	f = fileno (File);
    FileStore [f] = File;
    return f;
 # endif
@@ -526,7 +526,7 @@ void GetArgument
    (ArgNum, Argument) int ArgNum; char * Argument;
 # endif
 {
-   register int	i = 0;
+   int i = 0;
    for (;; i ++)
       if ((Argument [i] = argv [ArgNum][i]) == '\0') return;
 }
