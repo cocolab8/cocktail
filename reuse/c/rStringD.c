@@ -1,16 +1,9 @@
-/* $Id: rStringD.c,v 1.0 2000/04/10 16:15:51 grosch rel $ */
-
-/*
- * $Log: rStringD.c,v $
- * Revision 1.0  2000/04/10 16:15:51  grosch
- * Initial revision
- *
- */
+/* $Id: rStringD.c,v 1.1 2026/12/14 10:43:43 grosch Exp $ */
 
 /* Ich, Doktor Josef Grosch, Informatiker, Feb. 2000 */
 
 static char rcsid [] =
-   "$Id: rStringD.c,v 1.0 2000/04/10 16:15:51 grosch rel $";
+   "$Id: rStringD.c,v 1.1 2026/12/14 10:43:43 grosch Exp $";
 
 # include "rString.h"
 # include <stdio.h>
