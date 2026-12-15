@@ -1,4 +1,4 @@
-/* $Id: Scanner.cxx,v 1.42 2026/12/15 16:08:35 grosch Exp $ */
+/* $Id: Scanner.cxx,v 1.43 2026/12/15 21:33:37 grosch Exp $ */
 
 # define rtrue		1
 # define rfalse		0
@@ -320,9 +320,9 @@ $I user initialization code
 
 $@ int @::GetToken (void)
 {
-   register	yyStateRange	yyState;
-   register	yyStateRange *	yyStatePtr;
-   register	yytusChar * yyChBufferIndexReg;
+   yyStateRange		yyState;
+   yyStateRange *	yyStatePtr;
+   yytusChar *		yyChBufferIndexReg;
    const yyCombType * const * const yyBasePtrReg = yyBasePtr;
 $L local user declarations and actions
 

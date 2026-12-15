@@ -564,7 +564,7 @@ Zq0A4_192(Zq0A4_80);
 ZfM_29(Zq0A4_172, (STRING)"_module_with_option_L;", 22L);
 ZfM_33(Zq0A4_172);
 ZfM_33(Zq0A4_172);
-ZfM_29(Zq0A4_172, (STRING)"static void yyE (register ", 26L);
+ZfM_29(Zq0A4_172, (STRING)"static void yyE (", 17L);
 Zq0A4_192(Zq0A4_86);
 ZfM_29(Zq0A4_172, (STRING)" yyt);", 6L);
 ZfM_33(Zq0A4_172);
@@ -575,7 +575,7 @@ if (B_5 <= B_6)
 for (Z197 = B_5;; Z197 += 1) {
 ZfM_29(Zq0A4_172, (STRING)"static void yyS", 15L);
 Zq0A4_195((LONGINT)Z197);
-ZfM_29(Zq0A4_172, (STRING)" (register ", 11L);
+ZfM_29(Zq0A4_172, (STRING)" (", 2L);
 Zq0A4_192(Zq0A4_86);
 ZfM_29(Zq0A4_172, (STRING)" yyt);", 6L);
 ZfM_33(Zq0A4_172);
@@ -590,7 +590,7 @@ for (Z197 = B_7;; Z197 += 1) {
 if (ZpmCQ_25((LONGCARD)Z197, &Z211)) {
 ZfM_29(Zq0A4_172, (STRING)"static void yyI", 15L);
 Zq0A4_195((LONGINT)Z197);
-ZfM_29(Zq0A4_172, (STRING)" (register ", 11L);
+ZfM_29(Zq0A4_172, (STRING)" (", 2L);
 Zq0A4_192(Zq0A4_86);
 ZfM_29(Zq0A4_172, (STRING)" yyt);", 6L);
 ZfM_33(Zq0A4_172);
@@ -678,7 +678,7 @@ do {
 Z207 = TRUE;
 Zq0A4_184(W_4->Y13, (Zq0A4_170)Z263);
 } while (!Z207);
-ZfM_29(Zq0A4_172, (STRING)"static void yyE (register ", 26L);
+ZfM_29(Zq0A4_172, (STRING)"static void yyE (", 17L);
 Zq0A4_192(Zq0A4_86);
 ZfM_29(Zq0A4_172, (STRING)" yyt)", 5L);
 ZfM_33(Zq0A4_172);
@@ -731,7 +731,7 @@ Zq0A4_184(W_4->Y13, (Zq0A4_170)Z268);
 if (Z201 > 0) {
 ZfM_29(Zq0A4_172, (STRING)"static void yyS", 15L);
 Zq0A4_195((LONGINT)(Z197 - 1));
-ZfM_29(Zq0A4_172, (STRING)" (register ", 11L);
+ZfM_29(Zq0A4_172, (STRING)" (", 2L);
 Zq0A4_192(Zq0A4_86);
 ZfM_29(Zq0A4_172, (STRING)" yyt)", 5L);
 ZfM_33(Zq0A4_172);
@@ -793,7 +793,7 @@ for (Z197 = B_13;; Z197 += 1) {
 if (ZpmCQ_25((LONGCARD)Z197, &Z211)) {
 ZfM_29(Zq0A4_172, (STRING)"static void yyI", 15L);
 Zq0A4_195((LONGINT)Z197);
-ZfM_29(Zq0A4_172, (STRING)" (register ", 11L);
+ZfM_29(Zq0A4_172, (STRING)" (", 2L);
 Zq0A4_192(Zq0A4_86);
 ZfM_29(Zq0A4_172, (STRING)" yyt)", 5L);
 ZfM_33(Zq0A4_172);
@@ -945,7 +945,7 @@ ZbpA7dpZ_10(W_7->Y2);
 }
 }
 if (!IN(Zq0A4_8, W_7->Y3) && W_7->Y1->U_1.V_1.Y0 == Zq0A4_105) {
-ZfM_29(Zq0A4_172, (STRING)"{ register ", 11L);
+ZfM_29(Zq0A4_172, (STRING)"{ ", 2L);
 Zq0A4_192(Zq0A4_86);
 ZfM_29(Zq0A4_172, (STRING)" yyr = (", 8L);
 ZbpA7dpZ_5(W_6->Y1);
@@ -1199,7 +1199,7 @@ if (Z199 >= B_22) break;
 }
 Z229(Z217, (LONGINT)W_17->Y26->A[Z197 - 1].Y1);
 if (!IN(Zq0A4_8, W_18->Y3) && W_18->Y1->U_1.V_1.Y0 == Zq0A4_105) {
-ZfM_29(Zq0A4_172, (STRING)"{ register ", 11L);
+ZfM_29(Zq0A4_172, (STRING)"{ ", 2L);
 Zq0A4_192(Zq0A4_86);
 ZfM_29(Zq0A4_172, (STRING)" yyr = (", 8L);
 ZbpA7dpZ_5(W_17->Y1);
@@ -1642,7 +1642,7 @@ ZpmCQ_13(&Z212, (LONGCARD)W_36->Y3);
 ZfM_29(Zq0A4_172, (STRING)"extern void ", 12L);
 Zq0A4_192(Zq0A4_279->U_1.V_32.Y31.Y7);
 Zq0A4_192(W_36->Y3);
-ZfM_29(Zq0A4_172, (STRING)"	(register ", 11L);
+ZfM_29(Zq0A4_172, (STRING)"	(", 2L);
 Zq0A4_192(Zq0A4_86);
 ZfM_29(Zq0A4_172, (STRING)" yyt);", 6L);
 ZfM_33(Zq0A4_172);
@@ -1669,7 +1669,7 @@ ZpmCQ_13(&Z212, (LONGCARD)W_38->Y3);
 ZfM_29(Zq0A4_172, (STRING)"extern void ", 12L);
 Zq0A4_192(Zq0A4_279->U_1.V_32.Y31.Y7);
 Zq0A4_192(W_38->Y3);
-ZfM_29(Zq0A4_172, (STRING)"	(register ", 11L);
+ZfM_29(Zq0A4_172, (STRING)"	(", 2L);
 Zq0A4_192(Zq0A4_86);
 ZfM_29(Zq0A4_172, (STRING)" yyt);", 6L);
 ZfM_33(Zq0A4_172);
@@ -1724,7 +1724,7 @@ ZpmCQ_13(&Z212, (LONGCARD)W_41->Y3);
 ZfM_29(Zq0A4_172, (STRING)"void ", 5L);
 Zq0A4_192(Zq0A4_279->U_1.V_32.Y31.Y7);
 Zq0A4_192(W_41->Y3);
-ZfM_29(Zq0A4_172, (STRING)" (register ", 11L);
+ZfM_29(Zq0A4_172, (STRING)" (", 2L);
 Zq0A4_192(Zq0A4_86);
 ZfM_29(Zq0A4_172, (STRING)" yyt)", 5L);
 ZfM_33(Zq0A4_172);
@@ -1763,7 +1763,7 @@ ZpmCQ_13(&Z212, (LONGCARD)W_43->Y3);
 ZfM_29(Zq0A4_172, (STRING)"void ", 5L);
 Zq0A4_192(Zq0A4_279->U_1.V_32.Y31.Y7);
 Zq0A4_192(W_43->Y3);
-ZfM_29(Zq0A4_172, (STRING)" (register ", 11L);
+ZfM_29(Zq0A4_172, (STRING)" (", 2L);
 Zq0A4_192(Zq0A4_86);
 ZfM_29(Zq0A4_172, (STRING)" yyt)", 5L);
 ZfM_33(Zq0A4_172);

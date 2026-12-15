@@ -376,7 +376,7 @@ ZfM_29(Zq0A4_172, (STRING)"{", 1L);
 ZfM_33(Zq0A4_172);
 ZfM_29(Zq0A4_172, (STRING)" const char * yys = yyTypeName [yyt->Kind];", 43L);
 ZfM_33(Zq0A4_172);
-ZfM_29(Zq0A4_172, (STRING)" register int yyi = 16 - strlen (yys);", 38L);
+ZfM_29(Zq0A4_172, (STRING)" int yyi = 16 - strlen (yys);", 29L);
 ZfM_33(Zq0A4_172);
 ZfM_29(Zq0A4_172, (STRING)" printf (\"%s\", yys);", 20L);
 ZfM_33(Zq0A4_172);
@@ -392,7 +392,7 @@ ZfM_33(Zq0A4_172);
 ZfM_33(Zq0A4_172);
 ZfM_29(Zq0A4_172, (STRING)"static void yyWriteHex (unsigned char * yyx, int yysize)", 56L);
 ZfM_33(Zq0A4_172);
-ZfM_29(Zq0A4_172, (STRING)"{ register int yyi; for (yyi = 0; yyi < yysize; yyi ++) printf (\"%02x \", yyx [yyi]); }", 86L);
+ZfM_29(Zq0A4_172, (STRING)"{ int yyi; for (yyi = 0; yyi < yysize; yyi ++) printf (\"%02x \", yyx [yyi]); }", 77L);
 ZfM_33(Zq0A4_172);
 ZfM_33(Zq0A4_172);
 ZfM_29(Zq0A4_172, (STRING)"static void xxWriteNl () { if (yyTrace) { putc ('\\n', stdout); fflush (stdout); } }", 83L);
@@ -410,7 +410,7 @@ ZfM_29(Zq0A4_172, (STRING)"{", 1L);
 ZfM_33(Zq0A4_172);
 ZfM_29(Zq0A4_172, (STRING)" if (yyTrace) {", 15L);
 ZfM_33(Zq0A4_172);
-ZfM_29(Zq0A4_172, (STRING)"  register int yyi = 24 - strlen (yys);", 39L);
+ZfM_29(Zq0A4_172, (STRING)"  int yyi = 24 - strlen (yys);", 30L);
 ZfM_33(Zq0A4_172);
 ZfM_29(Zq0A4_172, (STRING)"  yyWriteType (yyt);", 20L);
 ZfM_33(Zq0A4_172);
@@ -582,7 +582,7 @@ if (B_3 <= B_4)
 for (Z178 = B_3;; Z178 += 1) {
 ZfM_29(Zq0A4_172, (STRING)"static void yyVisit", 19L);
 Zq0A4_195((LONGINT)Z178);
-ZfM_29(Zq0A4_172, (STRING)" (register ", 11L);
+ZfM_29(Zq0A4_172, (STRING)" (", 2L);
 Zq0A4_192(Zq0A4_80);
 ZfM_29(Zq0A4_172, (STRING)"::", 2L);
 Zq0A4_192(Zq0A4_86);
@@ -630,7 +630,7 @@ if (B_5 <= B_6)
 for (Z178 = B_5;; Z178 += 1) {
 ZfM_29(Zq0A4_172, (STRING)"static void yyVisit", 19L);
 Zq0A4_195((LONGINT)Z178);
-ZfM_29(Zq0A4_172, (STRING)" (register ", 11L);
+ZfM_29(Zq0A4_172, (STRING)" (", 2L);
 Zq0A4_192(Zq0A4_80);
 ZfM_29(Zq0A4_172, (STRING)"::", 2L);
 Zq0A4_192(Zq0A4_86);
