@@ -1,9 +1,9 @@
-/* $Id: DynArray.cxx,v 1.2 2026/12/14 10:44:01 grosch Exp $ */
+/* $Id: DynArray.cxx,v 1.3 2026/12/15 16:08:35 grosch Exp $ */
 
 /* Ich, Doktor Josef Grosch, Informatiker, June 1995/April 2006 */
 
 static char rcsid [] =
-   "$Id: DynArray.cxx,v 1.2 2026/12/14 10:44:01 grosch Exp $";
+   "$Id: DynArray.cxx,v 1.3 2026/12/15 16:08:35 grosch Exp $";
 
 # include "ratc.h"
 # include "DynArray.h"
@@ -17,7 +17,7 @@ static	unsigned long	MinSizeSmallBlock = Max (sizeof (long *), yyMaxAlign);
 
 static unsigned long AlignedSize (unsigned long ElmtSize)
 {
-   register unsigned long Align;
+   unsigned long Align;
 
    if (ElmtSize >= yyMaxAlign) {
       Align = yyMaxAlign;
@@ -69,9 +69,9 @@ void ResizeArray
       char * NewPtr = Alloc (NewElmtCount * ElmtSize);
 
       if (NewPtr != NULL) {
-	 register long * Source	= (long *) * ArrayPtr;
-	 register long * Target	= (long *) NewPtr;
-	 register long	 i	= * OldElmtCount * ElmtSize / sizeof (long);
+	 long * Source	= (long *) * ArrayPtr;
+	 long * Target	= (long *) NewPtr;
+	 long	 i	= * OldElmtCount * ElmtSize / sizeof (long);
 	 if (i) do {
 	    * Target ++ = * Source ++;
 	 } while (-- i > 0);
@@ -99,9 +99,9 @@ void ShrinkArray
    NewPtr = Alloc (NewCount * ElmtSize);
 
    if (NewPtr != NULL) {
-      register	long *	Source	= (long *) * ArrayPtr;
-      register	long *	Target	= (long *) NewPtr;
-      register	long	i	= NewCount * ElmtSize / sizeof (long);
+      long *	Source	= (long *) * ArrayPtr;
+      long *	Target	= (long *) NewPtr;
+      long	i	= NewCount * ElmtSize / sizeof (long);
       if (i) do {
 	 * Target ++ = * Source ++;
       } while (-- i > 0);
