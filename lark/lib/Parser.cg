@@ -1,9 +1,10 @@
-/* $Id: Parser.cg,v 1.46 2016/10/10 15:51:53 grosch Exp $ */
+/* $Id: Parser.cg,v 1.48 2026/12/13 14:01:12 grosch Exp $ */
 
 $@ # include "@.h"
 # include <stdlib.h>
 # include <stddef.h>
 # include <stdio.h>
+# include <string.h>
 # include <tcl.h>
 # include <tk.h>
 
@@ -50,7 +51,7 @@ $@ #  include "$.h"
 #  endif
 # endif
 
-# if (TCL_MAJOR_VERSION >= 8) && (TCL_MINOR_VERSION >= 4)
+# if (TCL_MAJOR_VERSION > 8) || ((TCL_MAJOR_VERSION == 8) && (TCL_MINOR_VERSION >= 4))
 #  define LARK_CONST const
 # else
 #  define LARK_CONST
@@ -70,10 +71,17 @@ static void yyCheckMemory
 $@   if (! (ptr)) @_Exit ();
 }
 
-# define yyMakeArray(ptr, count, size)	 { MakeArray (ptr, count, size); \
-					   yyCheckMemory (* ptr); }
-# define yyExtendArray(ptr, count, size) { ExtendArray (ptr, count, size); \
-					   yyCheckMemory (* ptr); }
+/* 64 bit / modern compilers: the arrays are passed as (char * *) & array.
+ * Accessing them via a char * temporary and memcpy avoids undefined
+ * behaviour (and warnings) caused by type-punned pointers (strict aliasing).
+ */
+# define yyArrayOp(op, ptr, count, size) { char * yyTmpPtr; \
+	memcpy (& yyTmpPtr, (ptr), sizeof (char *)); \
+	op (& yyTmpPtr, count, size); \
+	memcpy ((ptr), & yyTmpPtr, sizeof (char *)); \
+	yyCheckMemory (yyTmpPtr); }
+# define yyMakeArray(ptr, count, size)	 yyArrayOp (MakeArray, ptr, count, size)
+# define yyExtendArray(ptr, count, size) yyArrayOp (ExtendArray, ptr, count, size)
 
 typedef unsigned short	yyStateRange	;
 typedef unsigned short	yySymbolRange	;
