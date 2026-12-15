@@ -1,29 +1,7 @@
 # ifndef yyRelations
 # define yyRelations
 
-/* $Id: Relation.h,v 1.5 2000/04/10 15:59:49 grosch rel $ */
-
-/*
- * $Log: Relation.h,v $
- * Revision 1.5  2000/04/10 15:59:49  grosch
- * introduced ifdef HAVE_ARGS
- *
- * Revision 1.4  1997/05/27 13:25:04  grosch
- * truncation of filenames to 8.3 format
- *
- * Revision 1.3  1997/04/08 13:38:16  grosch
- * added prefix yy to all argument names
- *
- * Revision 1.2  1994/12/04  19:29:55  grosch
- * added ANSI-C prototypes
- *
- * Revision 1.1  1994/08/15  22:12:07  grosch
- * fixed small bugs
- *
- * Revision 1.0  1994/07/21  21:10:48  grosch
- * Initial revision
- *
- */
+/* $Id: Relation.h,v 1.6 2026/12/14 10:43:43 grosch Exp $ */
 
 /* Ich, Doktor Josef Grosch, Informatiker, July 1994 */
 
