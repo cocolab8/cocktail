@@ -1,13 +1,9 @@
-/* $Id: rMemory.c,v 1.20 1995/05/09 13:53:42 grosch rel $ */
-
-/*
- * $Log: rMemory.c,v $
- */
+/* $Id: rMemory.cxx,v 1.3 2026/12/14 10:44:01 grosch Exp $ */
 
 /* Ich, Doktor Josef Grosch, Informatiker, Sept. 1987 */
 
 static char rcsid [] =
-   "$Id: rMemory.c,v 1.20 1995/05/09 13:53:42 grosch rel $";
+   "$Id: rMemory.cxx,v 1.3 2026/12/14 10:44:01 grosch Exp $";
 
 # include "rMemory.h"
 # include <stdio.h>
@@ -17,6 +13,7 @@ static char rcsid [] =
 # include "General.h"
 # include "Errors.h"
 # include "Global.h"
+# include <cstdlib>
 
 # define MaxSizeSmallBlock	63	/* 64 - 1	*/
 # define MinSizeLargeBlockLog	6	/* Log2 64	*/
@@ -166,6 +163,7 @@ char * Alloc (register unsigned long ByteCount)
 /* space of size 'ByteCount' bytes.		*/
 
 {
+   return (char *) malloc (ByteCount);
    ByteCount = yyAlignedSize (ByteCount);
 
    if (ByteCount <= MaxSizeSmallBlock) {	/* handle small block */
@@ -253,6 +251,7 @@ void Free (unsigned long ByteCount, const char * a)
 /* released.					*/
 
 {
+   free ((char *) a); return;
    register tBlockPtr BlockPtr = (tBlockPtr) a;
 
    ByteCount = yyAlignedSize (ByteCount);
