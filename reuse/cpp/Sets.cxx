@@ -1,12 +1,9 @@
-/* $Id: Sets.c,v 1.20 1995/05/09 13:53:42 grosch rel $ */
-
-/* $Log: Sets.c,v $
- */
+/* $Id: Sets.cxx,v 1.2 2026/12/14 10:44:01 grosch Exp $ */
 
 /* Ich, Doktor Josef Grosch, Informatiker, June 1995 */
 
 static char rcsid [] =
-   "$Id: Sets.c,v 1.20 1995/05/09 13:53:42 grosch rel $";
+   "$Id: Sets.cxx,v 1.2 2026/12/14 10:44:01 grosch Exp $";
 
 # include "ratc.h"
 # include "Sets.h"
