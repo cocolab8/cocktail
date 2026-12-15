@@ -1,5 +1,5 @@
 static char rcsid [] =
-   "$Id: StrMemDrv.c,v 1.8 1995/05/09 13:53:42 grosch rel $";
+   "$Id: StringMD.cxx,v 1.1 2023/02/14 17:24:29 grosch Exp $";
 
 # include <stdio.h>
 # include "rString.h"
