@@ -18,32 +18,32 @@ EXPORT {
 
 using namespace Defs;
 
-extern tObjects Identify (register tIdent Ident, register tEnv Env);
+extern tObjects Identify (tIdent Ident, tEnv Env);
 			/* return the object associated with 'Ident' in	*/
 			/* the environment 'Env'			*/
 
-extern bool IsDeclared	(register tIdent Ident, register tObjects Objects);
+extern bool IsDeclared	(tIdent Ident, tObjects Objects);
 			/* check whether an object having the name	*/
 			/* 'Ident' is element of the set of declarations*/
 			/* 'Objects'					*/
 
-extern void mProc2	(register Proc3 * Object, int Level, int Label, int ParSize, int DataSize);
+extern void mProc2	(Proc3 * Object, int Level, int Label, int ParSize, int DataSize);
 			/* extend the description 'Object' of a		*/
 			/* procedure by the 4 given attributes		*/
 
-extern void mVar2	(register Var3 * Object, int Level, int Offset);
+extern void mVar2	(Var3 * Object, int Level, int Offset);
 			/* extend the description 'Object' of a		*/
 			/* variable by the 2 given attributes		*/
 
-extern bool IsObjectKind (register tObjects Object, short Kind);
+extern bool IsObjectKind (tObjects Object, short Kind);
 			/* returns true if the kind of the 'Object'	*/
 			/* is equal to parameter 'Kind'			*/
 
-extern tTree GetFormals	(register tObjects Object);
+extern tTree GetFormals	(tObjects Object);
 			/* returns the list of formal parameters	*/
 			/* from the description 'Object' of a procedure	*/
 
-extern tTree GetType	(register tObjects Object);
+extern tTree GetType	(tObjects Object);
 			/* returns the type of the description 'Object'	*/
 			/* of a variable				*/
 }
@@ -56,7 +56,7 @@ using namespace Defs;
 
 static NoObject * nNoObject;
 
-bool IsDeclared (register tIdent Ident, register tObjects Objects)
+bool IsDeclared (tIdent Ident, tObjects Objects)
    {
       while (Objects->Kind != kNoObject)
 	 if (((Object *) Objects)->Ident == Ident) return true;
@@ -64,10 +64,10 @@ bool IsDeclared (register tIdent Ident, register tObjects Objects)
       return false;
    }
 
-tObjects Identify (register tIdent Ident, register tEnv Env)
+tObjects Identify (tIdent Ident, tEnv Env)
    {
       while (Env != NoEnv) {
-	 register tObjects Objects = Env->Objects;
+	 tObjects Objects = Env->Objects;
 	 while (Objects->Kind != kNoObject)
 	    if (((Object *) Objects)->Ident == Ident) return Objects;
 	    else Objects = ((Object *) Objects)->Next;
@@ -76,7 +76,7 @@ tObjects Identify (register tIdent Ident, register tEnv Env)
       return nNoObject;
    }
 
-void mProc2 (register Proc3 * Object, int Level, int Label, int ParSize, int DataSize)
+void mProc2 (Proc3 * Object, int Level, int Label, int ParSize, int DataSize)
    {
       Object->Level	= Level;
       Object->Label	= Label;
@@ -84,24 +84,24 @@ void mProc2 (register Proc3 * Object, int Level, int Label, int ParSize, int Dat
       Object->DataSize	= DataSize;
    }
 
-void mVar2 (register Var3 * Object, int Level, int Offset)
+void mVar2 (Var3 * Object, int Level, int Offset)
    {
       Object->Level	= Level;
       Object->Offset	= Offset;
    }
 
-bool IsObjectKind (register tObjects Object, short Kind)
+bool IsObjectKind (tObjects Object, short Kind)
    {
       return Object->Kind == Kind || Object->Kind == kNoObject;
    }
 
-tTree GetFormals (register tObjects Object)
+tTree GetFormals (tObjects Object)
    {
       if (Object->Kind == kProc3) return ((Proc3 *) Object)->Formals;
       else return new NoFormal ();
    }
 
-tTree GetType (register tObjects Object)
+tTree GetType (tObjects Object)
    {
       if (Object->Kind == kVar3) return ((Var3 *) Object)->Type;
       else return new NoType ();
