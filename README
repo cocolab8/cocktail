@@ -6,7 +6,7 @@
 *  Compiler Compiler Toolbox Karlsruhe
 *  -----------------------------------
 *
-*  Version 2110
+*  Version 2612
 *
 *  Copyright 2021 Dr. Josef Grosch, CoCoLab
 *
@@ -23,17 +23,6 @@
 *
 *  See the License for the specific language governing permissions and
 *  limitations under the License.
-*
-*  Dr. Josef Grosch
-*  CoCoLab - Datenverarbeitung
-*  Breslauer Str. 64c
-*  76139 Karlsruhe
-*  Germany
-*
-*  Phone   : +49-721-91537544
-*  Fax     : +49-721-91537543
-*  Email   : grosch@cocolab.com
-*  Internet: www.cocolab.com
 *
 *************************************************************************
 
@@ -270,22 +259,22 @@ It is generated out of the file Makefile.in using GNU's configure mechanism.
 
 1. Download the source code from the Internet or copy it from CD to disk:
 
-      cp /cdrom/cocktail-2110-src.zip $HOME     # copy from CD
+      cp /cdrom/cocktail-2612-src.zip $HOME     # copy from CD
 
    This assumes the Cocktail CD is mounted on the mount point /cdrom.
    Here we have chosen $HOME as working directory.
 
 2. Unpack the source code archive:
 
-      unzip -q cocktail-2110-src.zip
+      unzip -q cocktail-2612-src.zip
 
 3. Enter the top-level directory:
 
-      cd cocktail-2110-src
+      cd cocktail-2612-src
 
 4. Configure (= create) a Makefile by executing:
 
-      ./config CC="cc -m32"
+      ./config CC="gcc"
 
    Note, on AIX use:
 
@@ -387,7 +376,7 @@ The commands for installation have to be executed from a command window.
 
 1. Download the source code from the Internet or copy it from CD to disk:
 
-      copy E:\cocktail-2110-src.zip C:\
+      copy E:\cocktail-2612-src.zip C:\
 
    This assumes the Cocktail CD has the drive letter E:.
    Here we have chosen C:\ as working directory.
@@ -396,7 +385,7 @@ The commands for installation have to be executed from a command window.
 
 3. Enter the top-level directory:
 
-      cd C:\cocktail-2110-src
+      cd C:\cocktail-2612-src
 
 4. Edit the file config.bat: It defines an environment variable specifying a
    directory that will store the binaries and the data files of the tools.
@@ -462,7 +451,3 @@ tk8.5.4-src.tar.gz.
 
 For Windows we prefer the outdated version Tcl/Tk 8.3.2 because of its small
 footprint. Newer versions will work as well, but will take more disk space.
-Tcl/Tk 8.3.2 with an installer for Windows 7 is available from CoCoLab:
-
-   ftp://www.cocolab.com/download/Tcl-8.3.2-win-x86-32.exe
-
