@@ -1,9 +1,9 @@
-/* $Id: StringM.cxx,v 1.2 2026/12/14 10:44:01 grosch Exp $ */
+/* $Id: StringM.cxx,v 1.3 2026/12/15 16:08:35 grosch Exp $ */
 
 /* Ich, Doktor Josef Grosch, Informatiker, June 1995/August 2000 */
 
 static char rcsid [] =
-   "$Id: StringM.cxx,v 1.2 2026/12/14 10:44:01 grosch Exp $";
+   "$Id: StringM.cxx,v 1.3 2026/12/15 16:08:35 grosch Exp $";
 
 # include "StringM.h"
 # include <stddef.h>
@@ -24,19 +24,19 @@ struct lBlock {
    uint32_t		BlockSize;
 };
 
-tStringRef StringM::PutString (register const char * string)
+tStringRef StringM::PutString (const char * string)
 {
    return PutString (string, (int32_t) strlen (string));
 }
 
-tStringRef StringM::PutString (register const char * string,
-			       register uint32_t length)
+tStringRef StringM::PutString (const char * string,
+			       uint32_t length)
 {
-   register char *	stringReg;
-   register uint32_t	NeededSpace	= (length + 4) & 0xfffffffe;
+   char *	stringReg;
+   uint32_t	NeededSpace	= (length + 4) & 0xfffffffe;
 	       /* add 2 bytes for length and 1 byte for terminating null char */
 	       /* align on 2 byte boundary */
-   register tStringRef	StartPtr;
+   tStringRef	StartPtr;
 
    if (MemorySpaceLeft < NeededSpace) {
       tBlock * BlockPtr;
@@ -68,17 +68,17 @@ tStringRef StringM::PutString (register const char * string,
    return StartPtr;
 }
 
-void StringM::StGetString (register tStringRef stringref,
-			   register char * string)
+void StringM::StGetString (tStringRef stringref,
+			   char * string)
 {
    memcpy (string, StGetCStr (stringref), StLength (stringref));
    string [StLength (stringref)] = '\0';
 }
 
-rbool StringM::IsEqualSt (tStringRef stringref, register const char * string)
+rbool StringM::IsEqualSt (tStringRef stringref, const char * string)
 {
-   register int32_t	length	  = LengthSt (stringref);
-   register char *	stringReg = StGetCStr (stringref);
+   int32_t	length	  = LengthSt (stringref);
+   char *	stringReg = StGetCStr (stringref);
 
    while (length -- > 0)
       if (* stringReg ++ != * string ++)
@@ -97,18 +97,18 @@ void StringM::WriteString (FILE * file, tStringRef stringref)
 
 # if HAVE_WCHAR_T
 
-tWStringRef StringM::PutString (register const wchar_t * string)
+tWStringRef StringM::PutString (const wchar_t * string)
 {
    return PutString (string, (int32_t) wcslen (string));
 }
 
-tWStringRef StringM::PutString (register const wchar_t * string,
-				register uint32_t length)
+tWStringRef StringM::PutString (const wchar_t * string,
+				uint32_t length)
 {
-   register tWStringRef		StartPtr;
-   register wchar_t *		stringReg;
+   tWStringRef		StartPtr;
+   wchar_t *		stringReg;
    uint32_t		    LengthInBytes = (length + 1) * sizeof (wchar_t) + 2;
-   register uint32_t		NeededSpace = LengthInBytes;
+   uint32_t		NeededSpace = LengthInBytes;
 			/* Add 2 bytes for length and sizeof (wchar_t) bytes
 			 * for terminating null character. Alignment:
 			 * if (sizeof (wchar_t) == 2) on 2 byte boundary
@@ -142,8 +142,8 @@ tWStringRef StringM::PutString (register const wchar_t * string,
    return StartPtr;
 }
 
-void StringM::StGetString (register tWStringRef stringref,
-			   register wchar_t * string)
+void StringM::StGetString (tWStringRef stringref,
+			   wchar_t * string)
 {
 # if defined _MSC_VER && _MSC_VER < 1400
    wcscpy (string, StGetWCStr (stringref));
@@ -154,10 +154,10 @@ void StringM::StGetString (register tWStringRef stringref,
 }
 
 rbool StringM::IsEqualSt (tWStringRef stringref,
-			  register const wchar_t * string)
+			  const wchar_t * string)
 {
-   register long	length	  = LengthSt (stringref);
-   register wchar_t *	stringReg = StGetWCStr (stringref);
+   long	length	  = LengthSt (stringref);
+   wchar_t *	stringReg = StGetWCStr (stringref);
 
    while (length -- > 0)
       if (* stringReg ++ != * string ++)
@@ -206,7 +206,7 @@ void StringM::InitStringMemory (void)
 void StringM::FreeStringMemory (void)
 {
    while (BlockList) {
-      register tBlock * Next = BlockList->Next;
+      tBlock * Next = BlockList->Next;
       Free (BlockList->BlockSize + sizeof (struct lBlock), (char *) BlockList);
       BlockList = Next;
    }
