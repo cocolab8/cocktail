@@ -1,9 +1,9 @@
-/* $Id: Idents.cxx,v 1.2 2026/12/14 10:44:01 grosch Exp $ */
+/* $Id: Idents.cxx,v 1.3 2026/12/15 16:08:35 grosch Exp $ */
 
 /* Ich, Doktor Josef Grosch, Informatiker, June 1995/August 2000 */
 
 static char rcsid [] =
-   "$Id: Idents.cxx,v 1.2 2026/12/14 10:44:01 grosch Exp $";
+   "$Id: Idents.cxx,v 1.3 2026/12/15 16:08:35 grosch Exp $";
 
 # include "Idents.h"
 # include "rString.h"
@@ -21,11 +21,11 @@ static const tIdent	cNoIdent		= 0;
 
 uint32_t Idents::Hash (const char * string, int length)
 {
-    register const char * p;
-    register const char * lastp = string + length;
-    register uint32_t h = 0;
+    const char * p;
+    const char * lastp = string + length;
+    uint32_t h = 0;
     for (p = string; p < lastp; p ++) {
-        register uint32_t g;
+        uint32_t g;
         h <<= 4;
         h += (uint32_t) * p;
         g = h & (uint32_t) 0xF0000000;
@@ -41,11 +41,11 @@ uint32_t Idents::Hash (const char * string, int length)
 # if HAVE_WCHAR_T
 uint32_t Idents::Hash (const wchar_t * string, int length)
 {
-    register const wchar_t * p;
-    register const wchar_t * lastp = string + length;
-    register uint32_t h = 0;
+    const wchar_t * p;
+    const wchar_t * lastp = string + length;
+    uint32_t h = 0;
     for (p = string; p < lastp; p ++) {
-        register uint32_t g;
+        uint32_t g;
         h <<= 4;
         h += (uint32_t) * p;
         g = h & 0xF0000000;
@@ -71,8 +71,8 @@ uint32_t Idents::Hash (const wchar_t * string, int length)
 
 void Idents::Rehash (void)
 {
-   register unsigned long i;
-   register tIdent j;
+   unsigned long i;
+   tIdent j;
    unsigned long lHashTableSize = HashTableSize;
    ExtendArray ((char * *) & HashTablePtr, & HashTableSize,
       (unsigned long) sizeof (HashTableEntry));
@@ -87,35 +87,35 @@ void Idents::Rehash (void)
       HashTablePtr [i] = cNoIdent;
 
    for (j = 1; j < IdentCount; j ++) {
-      register tIdentTableEntry * IdentTablePtrReg = & IdentTablePtr [j];
+      tIdentTableEntry * IdentTablePtrReg = & IdentTablePtr [j];
       int length = IdentTablePtrReg->Length;
 # if HAVE_WCHAR_T
       if (IsElement (j, & WIdentSet)) {
 	 wchar_t * string = StringMObj->StGetWCStr (IdentTablePtrReg->String);
-	 register int32_t HashTableIndex = w_hash (string, length);
+	 int32_t HashTableIndex = w_hash (string, length);
 	 IdentTablePtrReg->Collision = WHashTablePtr [HashTableIndex];
 	 WHashTablePtr [HashTableIndex] = j;
       } else
 # endif
       {
 	 char * string = StringMObj->StGetCStr (IdentTablePtrReg->String);
-	 register int32_t HashTableIndex = hash (string, length);
+	 int32_t HashTableIndex = hash (string, length);
 	 IdentTablePtrReg->Collision = HashTablePtr [HashTableIndex];
 	 HashTablePtr [HashTableIndex] = j;
       }
    }
 }
 
-tIdent Idents::MakeIdent (register const char * string)
+tIdent Idents::MakeIdent (const char * string)
 {
    return MakeIdent (string, (int) strlen (string));
 }
 
-tIdent Idents::MakeIdent (register const char * string, register int length)
+tIdent Idents::MakeIdent (const char * string, int length)
 {
-   register int32_t		HashTableIndex;
-   register tIdent		CurIdent;
-   register tIdentTableEntry *	IdentTablePtrReg;
+   int32_t		HashTableIndex;
+   tIdent		CurIdent;
+   tIdentTableEntry *	IdentTablePtrReg;
 
    HashTableIndex = hash (string, length);
    CurIdent = HashTablePtr [HashTableIndex];		/* search */
@@ -182,16 +182,16 @@ void Idents::WriteIdent (FILE * file, tIdent ident)
 
 # if HAVE_WCHAR_T
 
-tWIdent Idents::MakeIdent (register const wchar_t * string)
+tWIdent Idents::MakeIdent (const wchar_t * string)
 {
    return MakeIdent (string, (int) wcslen (string));
 }
 
-tWIdent Idents::MakeIdent (register const wchar_t * string, register int length)
+tWIdent Idents::MakeIdent (const wchar_t * string, int length)
 {
-   register int32_t		HashTableIndex;
-   register tWIdent		CurIdent;
-   register tIdentTableEntry *	IdentTablePtrReg;
+   int32_t		HashTableIndex;
+   tWIdent		CurIdent;
+   tIdentTableEntry *	IdentTablePtrReg;
 
    HashTableIndex = w_hash (string, length);
    CurIdent = WHashTablePtr [HashTableIndex];		/* search */
