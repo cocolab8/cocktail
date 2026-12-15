@@ -1,10 +1,7 @@
 # ifndef yyDynArray
 # define yyDynArray
 
-/* $Id: DynArray.h,v 1.7 1995/06/26 15:59:41 grosch rel $ */
-
-/* $Log: DynArray.h,v $
- */
+/* $Id: DynArray.h,v 1.2 2026/12/13 13:51:16 grosch Exp $ */
 
 /* Ich, Doktor Josef Grosch, Informatiker, June 1995 */
 
