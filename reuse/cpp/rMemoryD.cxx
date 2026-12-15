@@ -1,9 +1,9 @@
-/* $Id: rMemoryD.cxx,v 1.2 2026/12/14 10:44:01 grosch Exp $ */
+/* $Id: rMemoryD.cxx,v 1.3 2026/12/15 16:08:35 grosch Exp $ */
 
 /* Ich, Doktor Josef Grosch, Informatiker, Sept. 1987 */
 
 static char rcsid [] =
-   "$Id: rMemoryD.cxx,v 1.2 2026/12/14 10:44:01 grosch Exp $";
+   "$Id: rMemoryD.cxx,v 1.3 2026/12/15 16:08:35 grosch Exp $";
 
 # include "ratc.h"
 # include "rMemory.h"
@@ -15,12 +15,12 @@ static	unsigned long	small, best, notbest, large;
 
 static char * AllocPrint (unsigned long n)
    {
-      register char * a = Alloc (n);
+      char * a = Alloc (n);
       printf ("Alloc:  n = %10lu, ADR = %16p\n", n, a);
       if (a) {
-	 register unsigned long i;
+	 unsigned long i;
 	 for (i = 0; i < n; i += 1024) {
-	    register char b;
+	    char b;
 	    a [i] = 'x';
 	    b = a [i];
 	 }
