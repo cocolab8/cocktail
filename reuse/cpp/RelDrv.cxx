@@ -1,12 +1,9 @@
-/* $Id: RelDrv.c,v 1.4 1995/05/09 13:53:42 grosch rel $ */
-
-/* $Log: RelDrv.c,v $
- */
+/* $Id: RelDrv.cxx,v 1.2 2026/12/14 10:44:01 grosch Exp $ */
 
 /* Ich, Doktor Josef Grosch, Informatiker, April 1996 */
 
 static char rcsid [] =
-   "$Id: RelDrv.c,v 1.4 1995/05/09 13:53:42 grosch rel $";
+   "$Id: RelDrv.cxx,v 1.2 2026/12/14 10:44:01 grosch Exp $";
 
 # include "ratc.h"
 # include <stdio.h>
