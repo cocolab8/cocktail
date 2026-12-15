@@ -1,41 +1,7 @@
 # ifndef xySource
 # define xySource
 
-/* $Id: Source.h,v 1.9 2007/10/12 09:10:41 grosch rel $ */
-
-/*
- * $Log: Source.h,v $
- * Revision 1.9  2007/10/12 09:10:41  grosch
- * cosmetic changes
- *
- * Revision 1.8  2005/05/23 12:26:27  grosch
- * changed #include <config.h> to #include "config.h"
- *
- * Revision 1.7  2001/01/28 15:05:29  grosch
- * unified treatment of include file wchar.h
- *
- * Revision 1.6  2000/12/28 13:44:40  grosch
- * added support for Unicode
- *
- * Revision 1.5  2000/04/10 16:02:50  grosch
- * introduced ifdef HAVE_ARGS
- *
- * Revision 1.4  1998/11/16 17:19:20  grosch
- * improved comments
- *
- * Revision 1.3  1997/05/27 13:25:04  grosch
- * truncation of filenames to 8.3 format
- *
- * Revision 1.2  1997/04/08 13:38:16  grosch
- * added prefix yy to all argument names
- *
- * Revision 1.1  1994/12/04  19:29:55  grosch
- * added ANSI-C prototypes
- *
- * Revision 1.0  1992/08/07  14:31:44  grosch
- * Initial revision
- *
- */
+/* $Id: Source.h,v 1.10 2026/12/14 10:43:43 grosch Exp $ */
 
 /* Ich, Doktor Josef Grosch, Informatiker, Juli 1992/December 2000 */
 
