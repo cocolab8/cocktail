@@ -6,7 +6,7 @@ CFLAGS	= -I$(INCDIR) -g -DYYDEBUG
 CFLAGS	= -I$(CCL)/reuse -I$(CCL)/common -g -DYYDEBUG
 CC	= cc
 LDFLAGS	= -L$(X11)/lib -ltk8.5 -ltcl8.5 -lX11 -lm -ldl $(LIB)/libreuse.a
-LDFLAGS	= -L$(X11)/lib -ltk8.5 -ltcl8.5 -lX11 -lm -ldl \
+LDFLAGS	= -L$(X11)/lib -ltk8.6 -ltcl8.6 -lX11 -lm -ldl \
 	  $(CCL)/common/libcommon.a $(CCL)/reuse/libreuse.a
 OBJS	= ParserDrv.o Scanner.o Parser.o
 
