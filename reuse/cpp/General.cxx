@@ -1,17 +1,17 @@
-/* $Id: General.cxx,v 1.2 2026/12/14 10:44:01 grosch Exp $ */
+/* $Id: General.cxx,v 1.3 2026/12/15 16:08:35 grosch Exp $ */
 
 /* Ich, Doktor Josef Grosch, Informatiker, June 1995 */
 
 static char rcsid [] =
-   "$Id: General.cxx,v 1.2 2026/12/14 10:44:01 grosch Exp $";
+   "$Id: General.cxx,v 1.3 2026/12/15 16:08:35 grosch Exp $";
 
 # include "ratc.h"
 # include "General.h"
 
 unsigned long Log2	/* Returns the logarithm to the base 2 of 'x'.	*/
-   (register unsigned long x)
+   (unsigned long x)
 {
-   register unsigned long y = 0;
+   unsigned long y = 0;
 
 # if rWORDSIZE > 32
    if (x >= 4294967296) { y += 32; x >>= 32; }
@@ -25,7 +25,7 @@ unsigned long Log2	/* Returns the logarithm to the base 2 of 'x'.	*/
 }
 
 unsigned long Exp2	/* Returns 2 to the power of 'x'.		*/
-   (register unsigned long x)
+   (unsigned long x)
 {
    return 1 << x;
 }
