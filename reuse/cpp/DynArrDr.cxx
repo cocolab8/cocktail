@@ -1,12 +1,9 @@
-/* $Id: DynArrDrv.c,v 1.9 1995/06/26 15:59:41 grosch rel $ */
-
-/* $Log: DynArrDrv.c,v $
- */
+/* $Id: DynArrDr.cxx,v 1.2 2026/12/14 10:44:01 grosch Exp $ */
 
 /* Ich, Doktor Josef Grosch, Informatiker, April 1996/April 2006 */
 
 static char rcsid [] =
-   "$Id: DynArrDrv.c,v 1.9 1995/06/26 15:59:41 grosch rel $";
+   "$Id: DynArrDr.cxx,v 1.2 2026/12/14 10:44:01 grosch Exp $";
 
 # include <stdio.h>
 # include "rMemory.h"
