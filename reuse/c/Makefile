@@ -19,7 +19,7 @@ SHLIB_FILE	= libreuse.so
 LIB_FILE_CPP	= librugpp.a
 OPT		= -O
 CHECK		= # -pedantic -ansi -Wall
-CFLAGS		= $(CHECK) $(OPT) -I. -I.. -I../.. -I../../.. -D $(SYS) \
+CFLAGS		= $(CHECK) $(OPT) -I. -I.. -I../.. -I../../.. -D $(SYS)
 
 #		  -D WITH_GETTEXT
 LDFLAGS		= -s $(LIB_FILE)
@@ -51,7 +51,7 @@ OBJS	= rSystem.o General.o rMemory.o DynArray.o StringM.o Idents.o Sets.o \
 all par: $(LIB_FILE)
 
 $(LIB_FILE):	$(OBJS)
-	ar ruc $(LIB_FILE) $(OBJS)
+	ar rc $(LIB_FILE) $(OBJS)
 	$(RANLIB) $(LIB_FILE)
 
 # shared library for Linux
