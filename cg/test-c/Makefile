@@ -4,7 +4,7 @@ CFLAGS	= -I$(INCDIR) -I/usr/local/include
 CFLAGS	= -I$(INCDIR) -DSUPPORT_TVA
 CC	= cc -g
 REUSE	= $(LIB)/libreuse.a
-LDFLAGS	= -L$(X11)/lib -ltk8.4 -ltcl8.4 -lX11 -lm -ldl $(REUSE)
+LDFLAGS	= -L$(X11)/lib -ltk8.6 -ltcl8.6 -lX11 -lm -ldl $(REUSE)
 
 all:	test1 test3 test4 test5 test6 # test2
 
