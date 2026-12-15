@@ -1,34 +1,4 @@
-/* $Id: yacc.rex,v 1.7 2016/04/22 07:32:30 grosch Exp $ */
-
-/*
- * $Log: yacc.rex,v $
- * Revision 1.7  2016/04/22 07:32:30  grosch
- * added handling of directives %code and %destructor
- * allow optional string after nonterminal 'nmno' (opt_string)
- *
- * Revision 1.6  2013/01/15 13:56:55  grosch
- * added handling of directive '%pure_parser'
- * make use of named constants for tokens
- *
- * Revision 1.5  2000/04/03 10:27:58  grosch
- * added missing assignment of Attribute.Position
- *
- * Revision 1.4  1997/05/27 21:46:12  grosch
- * truncation of filenames to 8.3 format
- *
- * Revision 1.3  1996/10/01 12:20:00  grosch
- * some bug fixes and improvements
- *
- * Revision 1.2  1996/05/14  19:54:04  grosch
- * fixed bug for MS-DOS at \ \r \n
- *
- * Revision 1.1  1995/02/23  19:50:30  grosch
- * renamed Positions to Position, StringMem to StringM, Relations to Relation
- *
- * Revision 1.0  1993/08/17  16:24:35  grosch
- * Initial revision
- *
- */
+/* $Id: yacc.rex,v 1.9 2026/12/14 10:55:11 grosch Exp $ */
 
 /************************************************************************/
 /*									*/
