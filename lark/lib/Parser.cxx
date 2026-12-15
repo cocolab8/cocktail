@@ -1,4 +1,4 @@
-/* $Id: Parser.cxx,v 1.55 2026/12/15 12:09:56 grosch Exp $ */
+/* $Id: Parser.cxx,v 1.56 2026/12/15 16:08:28 grosch Exp $ */
 
 $@ # include "@.h"
 # include <stdio.h>
@@ -190,7 +190,7 @@ $@ 			  (unsigned long) sizeof (@_yytBuffer));
 
 $@ int @::yyGetToken (void)
 {
-   register yySymbolRange yyToken;
+   yySymbolRange yyToken;
 
    if (yyBufferNext < yyBufferLast) {
       yyToken = yyBuffer [++ yyBufferNext].yyToken;
@@ -314,7 +314,7 @@ $@ void @::yyPrintState (yyStateRange yyState)
    fprintf (yyTrace, ":%5d  %c  ", yyState, " ST-B---R" [yyControl.yyMode]);
 # if defined YYTrialParse | defined YYReParse
    if (yyParseLevel > 0) {
-      register int yyi = yyParseLevel;
+      int yyi = yyParseLevel;
       fprintf (yyTrace, "%2d  ", yyi);
       do fputs ("  ", yyTrace); while (-- yyi);
    } else
@@ -542,9 +542,9 @@ $@ 		       (unsigned long) sizeof (@_tParsAttribute));
 $@ int @::yyParse (yyStateRange yyStartSymbol, yySymbolRange yyToken,
 			int yyLine)
    {
-      register	yyStateRange	yyState		= yyStartSymbol;
-      register	yySymbolRange	yyTerminal	= yyToken;
-      register	rbool		yyIsRepairing	= rfalse;
+      yyStateRange	yyState		= yyStartSymbol;
+      yySymbolRange	yyTerminal	= yyToken;
+      rbool		yyIsRepairing	= rfalse;
 $@ 		@_tParsAttribute yySynAttribute	;   /* synthesized attribute */
 		int		yyErrorCount	= 0;
 # if ! (defined YYTrialParse | defined YYReParse)
@@ -578,10 +578,10 @@ $L	/* LOCAL section is inserted here */
 	 * yyStateStackPtr = yyState;
 
 	 for (;;) { /* SPEC State = Next (State, Terminal); terminal transit */
-	    register const yytComb * const yyTCombPtr =
+	    const yytComb * const yyTCombPtr =
 					yyTBasePtr [yyState] + yyTerminal;
 # if defined YYTDefault & defined YYaccDefault
-	    register unsigned long * yylp;
+	    unsigned long * yylp;
 # endif
 	    if (yyTCombPtr->Check == yyState) {
 	       yyState = yyTCombPtr->Next; break;
@@ -698,7 +698,7 @@ $X	       yyState = yyFinalToProd [yyState - yyFirstReadReduceState];
 	    }
 
 	    for (;;) {
-	       register yytNonterminal yyNonterminal;	/* left-hand side */
+	       yytNonterminal yyNonterminal;	/* left-hand side */
 
    yyReduce:
 # ifdef YYDEBUG
@@ -717,7 +717,7 @@ $X	       yyState = yyFinalToProd [yyState - yyFirstReadReduceState];
 # endif
 # ifdef YYDEC_TABLE
 	       if (yyLastStopState < yyState && yyState <= yyLastReduceState) {
-		  register int yyd = yyLength [yyState - yyFirstReduceState];
+		  int yyd = yyLength [yyState - yyFirstReduceState];
 		  yyStateStackPtr -= yyd;
 		  yyAttrStackPtr  -= yyd;
 		  yyNonterminal = yyLeftHandSide [yyState - yyFirstReduceState];
@@ -729,7 +729,7 @@ $R	/* Code for Reductions is inserted here */
 # ifdef YYNDefault
 	       yyState = * yyStateStackPtr ++;
 	       for (;;) {
-		  register const yytComb * const yyNCombPtr =
+		  const yytComb * const yyNCombPtr =
 				yyNBasePtr [yyState] + (int) yyNonterminal;
 		  if (yyNCombPtr->Check == yyState) {
 		     yyState = yyNCombPtr->Next; break;
@@ -871,8 +871,8 @@ $@ int @::yyErrorRecovery (yySymbolRange yyTerminal,
 
 $@ void @::yyComputeContinuation (long yyStackPtr, tSet * yyContinueSet)
    {
-      register yySymbolRange	yyTerminal;
-      register yyStateRange	yyState = yyStateStack [yyStackPtr];
+      yySymbolRange	yyTerminal;
+      yyStateRange	yyState = yyStateStack [yyStackPtr];
 
       AssignEmpty (yyContinueSet);
       for (yyTerminal = yyFirstTerminal; yyTerminal <= yyLastTerminal;
@@ -892,8 +892,8 @@ $@ void @::yyComputeContinuation (long yyStackPtr, tSet * yyContinueSet)
 
 $@ rbool @::yyIsContinuation (yySymbolRange yyTerminal, long yyStackPtr)
    {
-      register yyStateRange	yState		;
-      register yytNonterminal	yyNonterminal	;
+      yyStateRange	yState		;
+      yytNonterminal	yyNonterminal	;
 
       while (yyStackPtr >= yyIsContStackSize)	       /* pass Stack by value */
 	 yyExtendArray ((char * *) & yyIsContStackPtr, & yyIsContStackSize,
@@ -943,7 +943,7 @@ static void yyCompContinuation
    tSet *		yyContinueSet	;
 # endif
    {
-      register yySymbolRange	yyTerminal;
+      yySymbolRange	yyTerminal;
 
       AssignEmpty (yyContinueSet);
       for (yyTerminal = yyFirstTerminal; yyTerminal <= yyLastTerminal;
@@ -965,8 +965,8 @@ static void yyCompContinuation
 
 $@ void @::yyComputeRestartPoints (long yyStackPtr, tSet * yyRestartSet)
    {
-      register yyStateRange	yState		;
-      register yytNonterminal	yyNonterminal	;
+      yyStateRange	yState		;
+      yytNonterminal	yyNonterminal	;
 	       tSet		yyContinueSet	;
 
       while (yyStackPtr >= yyCompResStackSize)	       /* pass Stack by value */
@@ -1026,10 +1026,10 @@ static yyStateRange yyNext (yyStateRange yyState, yySymbolRange yySymbol)
    {
       if (yySymbol <= yyLastTerminal) {
 	 for (;;) {
-	    register const yytComb * const yyTCombPtr =
+	    const yytComb * const yyTCombPtr =
 					yyTBasePtr [yyState] + yySymbol;
 # if defined YYTDefault & defined YYaccDefault
-	    register unsigned long * yylp;
+	    unsigned long * yylp;
 # endif
 	    if (yyTCombPtr->Check == yyState) return yyTCombPtr->Next;
 # ifdef YYTDefault
@@ -1047,7 +1047,7 @@ static yyStateRange yyNext (yyStateRange yyState, yySymbolRange yySymbol)
       }
 # ifdef YYNDefault
       for (;;) {
-	 register const yytComb * const yyNCombPtr =
+	 const yytComb * const yyNCombPtr =
 					yyNBasePtr [yyState] + yySymbol;
 	 if (yyNCombPtr->Check == yyState) return yyNCombPtr->Next;
 	 yyState = yyNDefault [yyState];
