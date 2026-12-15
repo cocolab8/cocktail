@@ -1,10 +1,7 @@
 # ifndef yyStringM
 # define yyStringM
 
-/* $Id: StringM.h,v 1.11 1995/05/09 13:53:42 grosch rel $ */
-
-/* $Log: StringM.h,v $
- */
+/* $Id: StringM.h,v 1.2 2026/12/13 13:51:16 grosch Exp $ */
 
 /* Ich, Doktor Josef Grosch, Informatiker, June 1995/August 2000 */
 
