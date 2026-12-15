@@ -1,12 +1,9 @@
-/* $Id: Global.c,v 1.11 1995/05/09 13:53:42 grosch rel $ */
-
-/* $Log: Global.c,v $
- */
+/* $Id: Global.cxx,v 1.3 2026/12/14 10:44:01 grosch Exp $ */
 
 /* Ich, Doktor Josef Grosch, Informatiker, March 1996 */
 
 static char rcsid [] =
-   "$Id: Global.c,v 1.11 1995/05/09 13:53:42 grosch rel $";
+   "$Id: Global.cxx,v 1.3 2026/12/14 10:44:01 grosch Exp $";
 
 # include "Global.h"
 
@@ -14,6 +11,7 @@ static char rcsid [] =
 #  pragma warning (disable:4505 4514)
 # endif
 
-StringM	gStringM;
-Idents	gIdents;
-Errors	gErrors;
+StringM	 gStringM;
+Idents	 gIdents;
+Position gPosition;
+Errors	 gErrors;
