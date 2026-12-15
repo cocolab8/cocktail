@@ -1,39 +1,9 @@
-/* $Id: Relation.c,v 1.7 2008/09/12 14:14:04 grosch rel $ */
-
-/*
- * $Log: Relation.c,v $
- * Revision 1.7  2008/09/12 14:14:04  grosch
- * improved support for 64 bit machines (added rIntType.h)
- * removed type casts to (void)
- *
- * Revision 1.6  2000/04/10 15:59:49  grosch
- * introduced ifdef HAVE_ARGS
- *
- * Revision 1.5  1997/05/27 13:25:04  grosch
- * truncation of filenames to 8.3 format
- *
- * Revision 1.4  1996/08/13 13:20:23  grosch
- * adaption to DLL's for Microsoft Visual C++
- *
- * Revision 1.3  1995/03/20  15:37:30  grosch
- * truncate lines to at most 80 characters
- *
- * Revision 1.2  1995/02/23  20:11:46  grosch
- * renamed Positions to Position, StringMem to StringM, Relations to Relation
- * output lines with at most 132 characters
- *
- * Revision 1.1  1994/12/04  19:29:55  grosch
- * added ANSI-C prototypes
- *
- * Revision 1.0  1994/07/21  21:10:47  grosch
- * Initial revision
- *
- */
+/* $Id: Relation.c,v 1.8 2026/12/14 10:43:43 grosch Exp $ */
 
 /* Ich, Doktor Josef Grosch, Informatiker, July 1994 */
 
 static char rcsid [] =
-   "$Id: Relation.c,v 1.7 2008/09/12 14:14:04 grosch rel $";
+   "$Id: Relation.c,v 1.8 2026/12/14 10:43:43 grosch Exp $";
 
 # include "Relation.h"
 # include <stdio.h>
