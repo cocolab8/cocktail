@@ -1,7 +1,10 @@
-/* $Id: lex.lrk,v 1.3 1997/05/27 15:51:23 grosch rel $ */
+/* $Id: lex.lrk,v 1.4 2026/12/11 17:20:45 grosch Exp $ */
 
 /*
  * $Log: lex.lrk,v $
+ * Revision 1.4  2026/12/11 17:20:45  grosch
+ * added return types to some functions
+ *
  * Revision 1.3  1997/05/27 15:51:23  grosch
  * bug fix: changed precedence of repetition
  *
@@ -73,7 +76,7 @@ static void print_char (c)
 }
 
 /* print the default rules for lex compatibility			*/
-default_rules ()
+void default_rules ()
 {
   str_put ("\n/* REM the next three lines can be removed in most cases */\n");
   str_put ("\" \"	:- { yyEcho; }\n");
