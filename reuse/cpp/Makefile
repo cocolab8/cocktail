@@ -14,7 +14,7 @@ LIB	= $(HOME)/lib
 INCDIR	= $(LIB)/cplusinc
 REUSE	= librucpp.a
 OPT	= -O
-CFLAGS	= $(OPT) -I. -I.. -I../.. -D$(SYS)
+CFLAGS	= $(OPT) -I. -I.. -I../.. -D$(SYS) -Wno-register -pthread
 LDFLAGS	= -s $(REUSE)
 
 RANLIB		= ranlib
@@ -38,7 +38,7 @@ OBJS	= rSystem.o General.o rMemory.o DynArray.o StringM.o Idents.o Sets.o \
 # targets
 
 $(REUSE):	$(OBJS)
-	ar ruc $(REUSE) $(OBJS)
+	ar rc $(REUSE) $(OBJS)
 	$(RANLIB) $(REUSE)
 
 install:	$(REUSE) $(INCDIR)
