@@ -1,4 +1,4 @@
-/* $Id: rString.cxx,v 1.2 2026/12/14 10:44:01 grosch Exp $ */
+/* $Id: rString.cxx,v 1.3 2026/12/15 16:08:35 grosch Exp $ */
 
 /* Ich, Doktor Josef Grosch, Informatiker, Feb. 2000 */
 
@@ -20,9 +20,9 @@ int strcasecmp
    (s1, s2) char * s1; char * s2;
 # endif
 {
-   register const char * p1 = s1;
-   register const char * p2 = s2;
-   register unsigned c1, c2;
+   const char * p1 = s1;
+   const char * p2 = s2;
+   unsigned c1, c2;
    while ((c1 = * p1 ++) & (c2 = * p2 ++)) {
       c1 = toupper (c1);
       c2 = toupper (c2);
@@ -43,9 +43,9 @@ int strncasecmp
    (s1, s2, n) char * s1; char * s2; size_t n;
 # endif
 {
-   register const char * p1 = s1;
-   register const char * p2 = s2;
-   register unsigned c1, c2;
+   const char * p1 = s1;
+   const char * p2 = s2;
+   unsigned c1, c2;
    while ((c1 = * p1 ++) & (c2 = * p2 ++)) {
       if (n -- == 0) return 0;
       c1 = toupper (c1);
@@ -71,9 +71,9 @@ wchar_t * wcscpy
    (s1, s2) wchar_t * s1; wchar_t * s2;
 # endif
 {
-   register wchar_t * p1 = s1;
-   register wchar_t * p2 = s2;
-   register wchar_t c;
+   wchar_t * p1 = s1;
+   wchar_t * p2 = s2;
+   wchar_t c;
    do 
       c = * p1 ++ = * p2 ++;
    while (c != L'\0');
@@ -84,12 +84,12 @@ wchar_t * wcscpy
 # if ! HAVE_WCSLEN
 int * wcslen
 # ifdef HAVE_ARGS
-   (register const wchar_t * s)
+   (const wchar_t * s)
 # else
-   (s) register wchar_t * s;
+   (s) wchar_t * s;
 # endif
 {
-   register int n = 0;
+   int n = 0;
    while (* s ++ != L'\0') n ++;
    return n;
 }
