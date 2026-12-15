@@ -1,15 +1,3 @@
-/* Copyright (c) 1999 Dr. Josef Grosch, CoCoLab - Datenverarbeitung
-
-   This file contains proprietary and confidential information and
-   remains the property of CoCoLab. Use, disclosure, or reproduction
-   is prohibited except as permitted by express written license agreement
-   with CoCoLab.
-
-   Phone : +49-7841-669144
-   Fax   : +49-7841-669145
-   E-mail: grosch@cocolab.de
-*/
-
 /* Project:	Cocktail Reuse Library
  * Descr:	Analyzing command line options
  * Author:	Dr. Juergen Vollmer <vollmer@cocolab.de>
