@@ -1,7 +1,7 @@
 # ifndef yyGeneral
 # define yyGeneral
 
-/* $Id: General.h,v 1.2 2026/12/13 13:51:16 grosch Exp $ */
+/* $Id: General.h,v 1.3 2026/12/15 16:08:35 grosch Exp $ */
 
 /* Ich, Doktor Josef Grosch, Informatiker, June 1995 */
 
@@ -22,9 +22,9 @@ typedef struct { char yychar; double yydouble; } yyForAlign;
 # define Max(a,b) (((a) >= (b)) ? (a) : (b))
 			/* Returns the maximum of 'a' and 'b'.		*/
 
-extern unsigned long	Log2 (register unsigned long yyx);
+extern unsigned long	Log2 (unsigned long yyx);
 			/* Returns the logarithm to the base 2 of 'x'.	*/
-extern unsigned long	Exp2 (register unsigned long yyx);
+extern unsigned long	Exp2 (unsigned long yyx);
 			/* Returns 2 to the power of 'x'.		*/
 
 # endif
