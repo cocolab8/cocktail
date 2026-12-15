@@ -1,10 +1,7 @@
 # ifndef yyGeneral
 # define yyGeneral
 
-/* $Id: General.h,v 1.7 1994/12/04 19:29:55 grosch rel $ */
-
-/* $Log: General.h,v $
- */
+/* $Id: General.h,v 1.2 2026/12/13 13:51:16 grosch Exp $ */
 
 /* Ich, Doktor Josef Grosch, Informatiker, June 1995 */
 
