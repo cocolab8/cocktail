@@ -1,10 +1,7 @@
 # ifndef xySource
 # define xySource
 
-/* $Id: Source.h,v 1.3 2000/12/20 19:29:55 grosch rel $ */
-
-/* $Log: Source.h,v $
- */
+/* $Id: Source.h,v 1.2 2026/12/13 13:51:16 grosch Exp $ */
 
 /* Ich, Doktor Josef Grosch, Informatiker, April 1996/December 2000 */
 
