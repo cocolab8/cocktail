@@ -1,34 +1,7 @@
 # ifndef yySystem
 # define yySystem
 
-/* $Id: rSystem.h,v 1.19 2005/05/23 12:22:28 grosch rel $ */
-
-/*
- * $Log: rSystem.h,v $
- * Revision 1.19  2005/05/23 12:22:28  grosch
- * improved comments
- *
- * Revision 1.18  2004/07/06 14:39:12  grosch
- * added support for MVS
- * added functions: rDirExists, rMakeDir, fopen_inout, fopen_output
- *
- * Revision 1.17  2001/01/08 17:36:54  grosch
- * fixed Log-Entry
- *
- * Revision 1.16  2000/09/04 13:50:30  grosch
- * cosmetic changes
- *
- * Revision 1.15  2000/04/10 16:08:18  grosch
- * introduced ifdef HAVE_ARGS
- * added functions rFileSize and rDeleteFile
- *
- * Revision 1.14  1999/01/21 10:28:58  grosch
- * added exception handling to reuse library
- *
- * Revision 1.13  1998/11/09 15:01:39  grosch
- * fixed Log-Entry
- *
- */
+/* $Id: rSystem.h,v 1.2 2026/12/13 13:51:16 grosch Exp $ */
 
 /* Ich, Doktor Josef Grosch, Informatiker, Jan. 1992 */
 
