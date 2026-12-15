@@ -1,7 +1,7 @@
 # ifndef yyrString
 # define yyrString
 
-/* $Id: rString.h,v 1.2 2026/12/13 13:51:16 grosch Exp $ */
+/* $Id: rString.h,v 1.3 2026/12/15 16:08:35 grosch Exp $ */
 
 /* Ich, Doktor Josef Grosch, Informatiker, Feb. 2000 */
 
@@ -75,7 +75,7 @@ extern wchar_t * wcscpy
 # if ! HAVE_WCSLEN
 extern int * wcslen
 #  ifdef HAVE_ARGS
-   (register const wchar_t * s)
+   (const wchar_t * s)
 #  else
    ();
 #  endif
