@@ -1,8 +1,4 @@
-/* $Id: systimes.h,v 1.0 2000/04/10 16:15:51 grosch rel $ */
-
-/*
- * $Log: systimes.h,v $
- */
+/* $Id: systimes.h,v 1.2 2026/12/13 13:51:16 grosch Exp $ */
 
 /* Ich, Doktor Josef Grosch, Informatiker, Feb. 2000 */
 
