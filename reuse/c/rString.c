@@ -1,14 +1,4 @@
-/* $Id: rString.c,v 1.1 2000/09/04 13:48:12 grosch rel $ */
-
-/*
- * $Log: rString.c,v $
- * Revision 1.1  2000/09/04 13:48:12  grosch
- * added functions wcscpy and wcslen
- *
- * Revision 1.0  2000/04/10 16:15:51  grosch
- * Initial revision
- *
- */
+/* $Id: rString.c,v 1.2 2026/12/14 10:43:43 grosch Exp $ */
 
 /* Ich, Doktor Josef Grosch, Informatiker, Feb. 2000 */
 
