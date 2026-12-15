@@ -1,7 +1,7 @@
 # ifndef yyrMemory
 # define yyrMemory
 
-/* $Id: rMemory.h,v 1.2 2026/12/13 13:51:16 grosch Exp $ */
+/* $Id: rMemory.h,v 1.3 2026/12/15 16:08:35 grosch Exp $ */
 
 /* Ich, Doktor Josef Grosch, Informatiker, Sept. 1987 */
 
@@ -19,7 +19,7 @@ extern unsigned long MemoryUsed	;
 extern void	InitrMemory	(void);
 			/* The memory module is initialized.		*/
 
-extern char *	Alloc		(register unsigned long yyByteCount);
+extern char *	Alloc		(unsigned long yyByteCount);
 			/* Returns a pointer to dynamically allocated	*/
 			/* space of size 'ByteCount' bytes.		*/
 
