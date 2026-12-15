@@ -1,9 +1,9 @@
-/* $Id: Relation.cxx,v 1.2 2026/12/14 10:44:01 grosch Exp $ */
+/* $Id: Relation.cxx,v 1.3 2026/12/15 16:08:35 grosch Exp $ */
 
 /* Ich, Doktor Josef Grosch, Informatiker, June 1995 */
 
 static char rcsid [] =
-   "$Id: Relation.cxx,v 1.2 2026/12/14 10:44:01 grosch Exp $";
+   "$Id: Relation.cxx,v 1.3 2026/12/15 16:08:35 grosch Exp $";
 
 # include "ratc.h"
 # include "Relation.h"
@@ -198,7 +198,7 @@ void rAssign (tRelation * Rel1, tRelation Rel2)
     Assign (& Rel1->ArrayPtr [i], & Rel2.ArrayPtr [i]);
 }
 
-void rClosure (register tRelation * Rel)
+void rClosure (tRelation * Rel)
 {
   for (j = 0; j <= Rel->Size1; j ++)
     if (! IsEmpty (& Rel->ArrayPtr [j])) {
