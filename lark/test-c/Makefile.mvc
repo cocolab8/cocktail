@@ -3,7 +3,7 @@
 REUSE	= C:/Programme/Cocktail/lib
 TCL_DIR	= C:/Programme/Tcl
 CFLAGS	= $(CFG_CFLAGS) /c /W2 /I. /I$(REUSE)/include /I$(TCL_DIR)/include
-TCL_LIB	= $(TCL_DIR)/lib/tcl84.lib $(TCL_DIR)/lib/tk84.lib
+TCL_LIB	= $(TCL_DIR)/lib/tcl86.lib $(TCL_DIR)/lib/tk86.lib
 LDFLAGS	= $(REUSE)/libreuse.lib $(TCL_LIB)
 OBJS	= Scanner.obj Parser.obj Drv.obj
 
