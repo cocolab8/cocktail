@@ -1,12 +1,9 @@
-/* $Id: DynArray.c,v 1.10 1995/06/26 15:59:41 grosch rel $ */
-
-/* $Log: DynArray.c,v $
- */
+/* $Id: DynArray.cxx,v 1.2 2026/12/14 10:44:01 grosch Exp $ */
 
 /* Ich, Doktor Josef Grosch, Informatiker, June 1995/April 2006 */
 
 static char rcsid [] =
-   "$Id: DynArray.c,v 1.10 1995/06/26 15:59:41 grosch rel $";
+   "$Id: DynArray.cxx,v 1.2 2026/12/14 10:44:01 grosch Exp $";
 
 # include "ratc.h"
 # include "DynArray.h"
