@@ -3611,6 +3611,16 @@ Tcl_CreateCommand(Z494, &Z423, (Zql9ut_9)Z477, (Zql9ut_7)NIL, (Zql9ut_7)NIL);
 Tcl_CreateCommand(Z494, &Z423, (Zql9ut_9)Z478, (Zql9ut_7)NIL, (Zql9ut_7)NIL);
 Z493 = Tcl_EvalFile(Z494, (STRING)"Tree.tcl", 8L);
 if (Z493 != Zql9ut_0) {
+Z495 = GetEnvVar((STRING)"HOME", 4L);
+if (Z495 != NIL) {
+Z421((ADDRESS)Z495, &Z327);
+Zp1PEAFD_13((STRING)"/.Tree.tcl", 10L, &Z467);
+Zp1PEAFD_5(&Z327, &Z467);
+Zp1PEAFD_14(&Z327, Z496.A, 256L);
+Z493 = Tcl_EvalFile(Z494, Z496.A, 256L);
+}
+}
+if (Z493 != Zql9ut_0) {
 Z495 = GetEnvVar((STRING)"CT_DIR", 6L);
 if (Z495 != NIL) {
 Z421((ADDRESS)Z495, &Z327);
@@ -3619,15 +3629,15 @@ Zp1PEAFD_5(&Z327, &Z467);
 Zp1PEAFD_14(&Z327, Z496.A, 256L);
 Z493 = Tcl_EvalFile(Z494, Z496.A, 256L);
 }
+}
 if (Z493 != Zql9ut_0) {
-Z493 = Tcl_EvalFile(Z494, (STRING)"/home/grosch/lib.0210/cg/Tree.tcl", 33L);
+Z493 = Tcl_EvalFile(Z494, (STRING)"/home/grosch/lib.2112/cg/Tree.tcl", 33L);
+}
 if (Z493 != Zql9ut_0) {
 ZblNKKO_43((LONGCARD)ZblNKKO_11, (LONGCARD)ZblNKKO_16, ZmtLFGGBG_1, (LONGCARD)ZblNKKO_32, Tcl_GetStringResult(Z494));
 Tcl_DeleteInterp(Z494);
 Tcl_Finalize();
 return;
-}
-}
 }
 Z488(Z191);
 Tk_MainLoop();
