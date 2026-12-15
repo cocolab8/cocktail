@@ -1,46 +1,7 @@
 # ifndef yyrString
 # define yyrString
 
-/* $Id: rString.h,v 1.10 2007/10/12 09:19:55 grosch rel $ */
-
-/*
- * $Log: rString.h,v $
- * Revision 1.10  2007/10/12 09:19:55  grosch
- * fixed handling of strdup for C++ and on 64 bit platforms (for gcc -ansi)
- *
- * Revision 1.9  2007/04/10 14:41:32  grosch
- * added support for Cygwin wrt. #include <strings.h>
- *
- * Revision 1.8  2006/11/16 16:58:36  grosch
- * add missing directive #include "ratc.h"
- *
- * Revision 1.7  2006/05/30 10:24:35  grosch
- * changed #ifdef _MSC_VER to #ifdef HAVE_ARGS
- *
- * Revision 1.6  2005/05/23 12:26:27  grosch
- * changed #include <config.h> to #include "config.h"
- *
- * Revision 1.5  2005/05/23 10:25:02  grosch
- * changed #include <...> to #include "..."
- *
- * Revision 1.4  2001/08/28 11:09:01  grosch
- * modified #ifdef's so it compiles with -ansi under Linux
- *
- * Revision 1.3  2001/01/28 15:05:29  grosch
- * unified treatment of include file wchar.h
- *
- * Revision 1.2  2000/09/04 13:49:09  grosch
- * added functions wcscpy and wcslen
- * changed # include "config.h" to <config.h>
- * added decl for function memset
- *
- * Revision 1.1  2000/04/25 13:00:44  grosch
- * tribute to MS VC++
- *
- * Revision 1.0  2000/04/10 16:15:51  grosch
- * Initial revision
- *
- */
+/* $Id: rString.h,v 1.11 2026/12/14 10:43:43 grosch Exp $ */
 
 /* Ich, Doktor Josef Grosch, Informatiker, Feb. 2000 */
 
