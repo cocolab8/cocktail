@@ -2,7 +2,7 @@ LIB	= $(HOME)/lib
 INCDIR	= $(LIB)/include
 CFLAGS	= -I$(INCDIR)
 CC	= cc
-LDFLAGS	= -L$(X11)/lib -ltk8.4 -ltcl8.4 -lX11 -lm -ldl $(LIB)/libreuse.a
+LDFLAGS	= -L$(X11)/lib -ltk8.6 -ltcl8.6 -lX11 -lm -ldl $(LIB)/libreuse.a
 LDFLAGS	= -lm $(LIB)/libreuse.a
 
 ParserDrv: ParserDrv.o Scanner.o Parser.o
