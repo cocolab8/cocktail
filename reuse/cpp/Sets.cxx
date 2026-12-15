@@ -1,9 +1,9 @@
-/* $Id: Sets.cxx,v 1.2 2026/12/14 10:44:01 grosch Exp $ */
+/* $Id: Sets.cxx,v 1.3 2026/12/15 16:08:35 grosch Exp $ */
 
 /* Ich, Doktor Josef Grosch, Informatiker, June 1995 */
 
 static char rcsid [] =
-   "$Id: Sets.cxx,v 1.2 2026/12/14 10:44:01 grosch Exp $";
+   "$Id: Sets.cxx,v 1.3 2026/12/15 16:08:35 grosch Exp $";
 
 # include "ratc.h"
 # include "Sets.h"
@@ -33,7 +33,7 @@ void ResizeSet (tSet * Set, int MaxSize)
    BITSET *		OldBitsetPtr	= Set->BitsetPtr;
    int			OldLastBitset	= Set->LastBitset;
    unsigned long	ElmtCount = (MaxSize + BitsPerBitset) / BitsPerBitset;
-   register int		i, j		;
+   int		i, j		;
 
    MakeArray ((char * *) & Set->BitsetPtr, & ElmtCount,
 		 (unsigned long) sizeof (BITSET));
@@ -59,11 +59,11 @@ void ReleaseSet (tSet * Set)
 
 void Union (tSet * Set1, tSet * Set2)
 {
-   register tSet *	rSet1	= Set1;
-   register int		i	= rSet1->LastBitset + 1;
-   register BITSET *	s1	= rSet1->BitsetPtr;
-   register BITSET *	s2	= Set2->BitsetPtr;
-   register tSet *	rSet2	= Set2;
+   tSet *	rSet1	= Set1;
+   int		i	= rSet1->LastBitset + 1;
+   BITSET *	s1	= rSet1->BitsetPtr;
+   BITSET *	s2	= Set2->BitsetPtr;
+   tSet *	rSet2	= Set2;
 
    do { * s1 ++ |= * s2 ++; i --; } while (i);
    rSet1->Card      = NoCard;
@@ -73,10 +73,10 @@ void Union (tSet * Set1, tSet * Set2)
 
 void Difference (tSet * Set1, tSet * Set2)
 {
-   register tSet *	rSet1	= Set1;
-   register int		i	= rSet1->LastBitset + 1;
-   register BITSET *	s1	= rSet1->BitsetPtr;
-   register BITSET *	s2	= Set2->BitsetPtr;
+   tSet *	rSet1	= Set1;
+   int		i	= rSet1->LastBitset + 1;
+   BITSET *	s1	= rSet1->BitsetPtr;
+   BITSET *	s2	= Set2->BitsetPtr;
 
    do { * s1 ++ &= ~ * s2 ++; i --; } while (i);
    rSet1->Card = NoCard;
@@ -84,11 +84,11 @@ void Difference (tSet * Set1, tSet * Set2)
 
 void Intersection (tSet * Set1, tSet * Set2)
 {
-   register tSet *	rSet1	= Set1;
-   register int		i	= rSet1->LastBitset + 1;
-   register BITSET *	s1	= rSet1->BitsetPtr;
-   register BITSET *	s2	= Set2->BitsetPtr;
-   register tSet *	rSet2	= Set2;
+   tSet *	rSet1	= Set1;
+   int		i	= rSet1->LastBitset + 1;
+   BITSET *	s1	= rSet1->BitsetPtr;
+   BITSET *	s2	= Set2->BitsetPtr;
+   tSet *	rSet2	= Set2;
 
    do { * s1 ++ &= * s2 ++; i --; } while (i);
    rSet1->Card      = NoCard;
@@ -98,11 +98,11 @@ void Intersection (tSet * Set1, tSet * Set2)
 
 void SymDiff (tSet * Set1, tSet * Set2)
 {
-   register tSet *	rSet1	= Set1;
-   register int		i	= rSet1->LastBitset + 1;
-   register BITSET *	s1	= rSet1->BitsetPtr;
-   register BITSET *	s2	= Set2->BitsetPtr;
-   register tSet *	rSet2	= Set2;
+   tSet *	rSet1	= Set1;
+   int		i	= rSet1->LastBitset + 1;
+   BITSET *	s1	= rSet1->BitsetPtr;
+   BITSET *	s2	= Set2->BitsetPtr;
+   tSet *	rSet2	= Set2;
 
    do { * s1 ++ ^= * s2 ++; i --; } while (i);
    rSet1->Card      = NoCard;
@@ -112,9 +112,9 @@ void SymDiff (tSet * Set1, tSet * Set2)
 
 void Complement (tSet * Set)
 {
-   register tSet *	rSet	= Set;
-   register int		i	= rSet->LastBitset;
-   register BITSET *	s1	= rSet->BitsetPtr;
+   tSet *	rSet	= Set;
+   int		i	= rSet->LastBitset;
+   BITSET *	s1	= rSet->BitsetPtr;
 
    while (i) { * s1 = ~ * s1; s1 ++; i --; }
    * s1 = ((2L << (rSet->MaxElmt & MaskBitsPerBitset)) - 1) & ~ * s1;
@@ -126,8 +126,8 @@ void Complement (tSet * Set)
 
 void Include (tSet * Set, int Elmt)
 {
-   register tSet *	rSet	= Set;
-   register int		rElmt	= Elmt;
+   tSet *	rSet	= Set;
+   int		rElmt	= Elmt;
 
    rSet->BitsetPtr [rElmt / BitsPerBitset] |=
       1L << (rElmt & MaskBitsPerBitset);
@@ -138,8 +138,8 @@ void Include (tSet * Set, int Elmt)
 
 void Exclude (tSet * Set, int Elmt)
 {
-   register tSet *	rSet	= Set;
-   register int		rElmt	= Elmt;
+   tSet *	rSet	= Set;
+   int		rElmt	= Elmt;
 
    rSet->BitsetPtr [rElmt / BitsPerBitset] &=
       ~ (1L << (rElmt & MaskBitsPerBitset));
@@ -150,11 +150,11 @@ void Exclude (tSet * Set, int Elmt)
 
 int Card (tSet * Set)
 {
-   register tSet * rSet = Set;
+   tSet * rSet = Set;
 
    if (rSet->Card == NoCard) {
-      register int i, n;
-      register int last = rSet->LastElmt;
+      int i, n;
+      int last = rSet->LastElmt;
 
       n = 0;
       for (i = rSet->FirstElmt; i <= last; i ++) {
@@ -172,9 +172,9 @@ int Size (tSet * Set)
 
 int Minimum (tSet * Set)
 {
-   register tSet *	rSet	= Set;
-   register int		i;
-   register int		last	= rSet->LastElmt;
+   tSet *	rSet	= Set;
+   int		i;
+   int		last	= rSet->LastElmt;
 
    for (i = rSet->FirstElmt; i <= last; i ++) {
       if (IsElement (i, rSet)) {
@@ -187,9 +187,9 @@ int Minimum (tSet * Set)
 
 int Maximum (tSet * Set)
 {
-   register tSet *	rSet	= Set;
-   register int		i;
-   register int		first	= rSet->FirstElmt;
+   tSet *	rSet	= Set;
+   int		i;
+   int		first	= rSet->FirstElmt;
 
    for (i = rSet->LastElmt; i >= first; i --) {
       if (IsElement (i, rSet)) {
@@ -207,17 +207,17 @@ int Select (tSet * Set)
 
 int Extract (tSet * Set)
 {
-   register int i = Minimum (Set);
+   int i = Minimum (Set);
    Exclude (Set, i);
    return i;
 }
 
 rbool IsSubset (tSet * Set1, tSet * Set2)
 {
-   register tSet *	rSet1	= Set1;
-   register int		i	= rSet1->LastBitset + 1;
-   register BITSET *	s1	= rSet1->BitsetPtr;
-   register BITSET *	s2	= Set2->BitsetPtr;
+   tSet *	rSet1	= Set1;
+   int		i	= rSet1->LastBitset + 1;
+   BITSET *	s1	= rSet1->BitsetPtr;
+   BITSET *	s2	= Set2->BitsetPtr;
 
    do {
       if (* s1 ++ & ~ * s2 ++) return rfalse; i --;
@@ -227,10 +227,10 @@ rbool IsSubset (tSet * Set1, tSet * Set2)
 
 rbool IsEqual (tSet * Set1, tSet * Set2)
 {
-   register tSet *	rSet1	= Set1;
-   register int		i	= rSet1->LastBitset + 1;
-   register BITSET *	s1	= rSet1->BitsetPtr;
-   register BITSET *	s2	= Set2->BitsetPtr;
+   tSet *	rSet1	= Set1;
+   int		i	= rSet1->LastBitset + 1;
+   BITSET *	s1	= rSet1->BitsetPtr;
+   BITSET *	s2	= Set2->BitsetPtr;
 
    do {
       if (* s1 ++ != * s2 ++) return rfalse; i --;
@@ -240,11 +240,11 @@ rbool IsEqual (tSet * Set1, tSet * Set2)
 
 rbool IsEmpty (tSet * Set)
 {
-   register tSet * rSet = Set;
+   tSet * rSet = Set;
 
    if (rSet->FirstElmt <= rSet->LastElmt) {
-      register int i = rSet->LastBitset + 1;
-      register BITSET * s1 = rSet->BitsetPtr;
+      int i = rSet->LastBitset + 1;
+      BITSET * s1 = rSet->BitsetPtr;
 
       do {
 	 if (* s1 ++ != 0) return rfalse; i --;
@@ -255,9 +255,9 @@ rbool IsEmpty (tSet * Set)
 
 rbool Forall (tSet * Set, rbool (* Proc) (int))
 {
-   register tSet *	rSet	= Set;
-   register int		i;
-   register int		last	= rSet->LastElmt;
+   tSet *	rSet	= Set;
+   int		i;
+   int		last	= rSet->LastElmt;
 
    for (i = rSet->FirstElmt; i <= last; i ++) {
       if (IsElement (i, rSet) && ! CALL(Proc) (i)) return rfalse;
@@ -267,9 +267,9 @@ rbool Forall (tSet * Set, rbool (* Proc) (int))
 
 rbool Exists (tSet * Set, rbool (* Proc) (int))
 {
-   register tSet *	rSet	= Set;
-   register int		i;
-   register int		last	= rSet->LastElmt;
+   tSet *	rSet	= Set;
+   int		i;
+   int		last	= rSet->LastElmt;
 
    for (i = rSet->FirstElmt; i <= last; i ++) {
       if (IsElement (i, rSet) && CALL(Proc) (i)) return rtrue;
@@ -279,9 +279,9 @@ rbool Exists (tSet * Set, rbool (* Proc) (int))
 
 rbool Exists1 (tSet * Set, rbool (* Proc) (int))
 {
-   register tSet *	rSet	= Set;
-   register int		i, n;
-   register int		last	= rSet->LastElmt;
+   tSet *	rSet	= Set;
+   int		i, n;
+   int		last	= rSet->LastElmt;
 
    n = 0;
    for (i = rSet->FirstElmt; i <= last; i ++) {
@@ -292,11 +292,11 @@ rbool Exists1 (tSet * Set, rbool (* Proc) (int))
 
 void Assign (tSet * Set1, tSet * Set2)
 {
-   register tSet *	rSet1	= Set1;
-   register int		i	= rSet1->LastBitset + 1;
-   register BITSET *	s1	= rSet1->BitsetPtr;
-   register BITSET *	s2	= Set2->BitsetPtr;
-   register tSet *	rSet2	= Set2;
+   tSet *	rSet1	= Set1;
+   int		i	= rSet1->LastBitset + 1;
+   BITSET *	s1	= rSet1->BitsetPtr;
+   BITSET *	s2	= Set2->BitsetPtr;
+   tSet *	rSet2	= Set2;
 
    do { * s1 ++ = * s2 ++; i --; } while (i);
    rSet1->Card      = rSet2->Card;
@@ -306,8 +306,8 @@ void Assign (tSet * Set1, tSet * Set2)
 
 void AssignElmt (tSet * Set, int Elmt)
 {
-   register tSet *	rSet	= Set;
-   register int		rElmt	= Elmt;
+   tSet *	rSet	= Set;
+   int		rElmt	= Elmt;
 
    AssignEmpty (rSet);
    Include (rSet, rElmt);
@@ -318,9 +318,9 @@ void AssignElmt (tSet * Set, int Elmt)
 
 void AssignEmpty (tSet * Set)
 {
-   register tSet *	rSet	= Set;
-   register int		i	= rSet->LastBitset + 1;
-   register BITSET *	s1	= rSet->BitsetPtr;
+   tSet *	rSet	= Set;
+   int		i	= rSet->LastBitset + 1;
+   BITSET *	s1	= rSet->BitsetPtr;
 
    do { * s1 ++ = 0; i --; } while (i);
    rSet->Card      = 0;
@@ -330,9 +330,9 @@ void AssignEmpty (tSet * Set)
 
 void ForallDo (tSet * Set, void (* Proc) (int))
 {
-   register tSet *	rSet	= Set;
-   register int		i;
-   register int		last	= rSet->LastElmt;
+   tSet *	rSet	= Set;
+   int		i;
+   int		last	= rSet->LastElmt;
 
    for (i = rSet->FirstElmt; i <= last; i ++) {
       if (IsElement (i, rSet)) CALL(Proc) (i);
@@ -341,7 +341,7 @@ void ForallDo (tSet * Set, void (* Proc) (int))
 
 void ReadSet (FILE * File, tSet * Set)
 {
-   register tSet * rSet = Set;
+   tSet * rSet = Set;
    int card = 0;
 
    while (fgetc (File) != '{');
