@@ -14,7 +14,7 @@ LIB	= $(HOME)/lib
 INCDIR	= $(LIB)/cplusinc
 REUSE	= librucpp.a
 OPT	= -O
-CFLAGS	= $(OPT) -I. -I.. -I../.. -D$(SYS) -Wno-register -pthread
+CFLAGS	= $(OPT) -I. -I.. -I../.. -D$(SYS) -pthread
 LDFLAGS	= -s $(REUSE)
 
 RANLIB		= ranlib
