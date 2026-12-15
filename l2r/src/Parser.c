@@ -203,7 +203,7 @@ static void print_char (c)
 }
 
 /* print the default rules for lex compatibility			*/
-default_rules ()
+void default_rules ()
 {
   str_put ("\n/* REM the next three lines can be removed in most cases */\n");
   str_put ("\" \"	:- { yyEcho; }\n");
