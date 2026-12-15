@@ -1,39 +1,9 @@
-/* $Id: RelDrv.c,v 1.7 2008/09/12 14:14:04 grosch rel $ */
-
-/*
- * $Log: RelDrv.c,v $
- * Revision 1.7  2008/09/12 14:14:04  grosch
- * improved support for 64 bit machines (added rIntType.h)
- * removed type casts to (void)
- *
- * Revision 1.6  2000/04/10 15:59:07  grosch
- * cosmetic changes
- *
- * Revision 1.5  1997/05/27 13:25:04  grosch
- * truncation of filenames to 8.3 format
- *
- * Revision 1.4  1995/05/09 13:53:42  grosch
- * added void to argument list of functions without arguments
- *
- * Revision 1.3  1995/03/20  15:37:30  grosch
- * truncate lines to at most 80 characters
- *
- * Revision 1.2  1995/02/23  20:11:46  grosch
- * renamed Positions to Position, StringMem to StringM, Relations to Relation
- * output lines with at most 132 characters
- *
- * Revision 1.1  1994/12/04  19:29:55  grosch
- * added ANSI-C prototypes
- *
- * Revision 1.0  1994/07/21  21:10:49  grosch
- * Initial revision
- *
- */
+/* $Id: RelDrv.c,v 1.8 2026/12/14 10:43:43 grosch Exp $ */
 
 /* Ich, Doktor Josef Grosch, Informatiker, Sept. 1987 */
 
 static char rcsid [] =
-   "$Id: RelDrv.c,v 1.7 2008/09/12 14:14:04 grosch rel $";
+   "$Id: RelDrv.c,v 1.8 2026/12/14 10:43:43 grosch Exp $";
 
 # include <stdio.h>
 # include "Relation.h"
