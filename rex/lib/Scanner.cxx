@@ -1,4 +1,4 @@
-/* $Id: Scanner.cxx,v 1.41 2009/10/13 14:13:39 grosch Exp $ */
+/* $Id: Scanner.cxx,v 1.42 2026/12/15 16:08:35 grosch Exp $ */
 
 # define rtrue		1
 # define rfalse		0
@@ -71,9 +71,9 @@ $S
 
 static yytCharClass yyToClassFunction (yytusChar yyCh)
 {
-   register int yyLower = 1, yyUpper = yyToClassRangeSize;
+   int yyLower = 1, yyUpper = yyToClassRangeSize;
    while (yyUpper - yyLower > 1) {			/* binary search */
-      register int yyMiddle = (yyLower + yyUpper) / 2;
+      int yyMiddle = (yyLower + yyUpper) / 2;
       if (yyToClassUpb [yyMiddle] < yyCh)
 	 yyLower = yyMiddle;
       else
@@ -323,7 +323,7 @@ $@ int @::GetToken (void)
    register	yyStateRange	yyState;
    register	yyStateRange *	yyStatePtr;
    register	yytusChar * yyChBufferIndexReg;
-   register const yyCombType * const * const yyBasePtrReg = yyBasePtr;
+   const yyCombType * const * const yyBasePtrReg = yyBasePtr;
 $L local user declarations and actions
 
 yyBegin:
@@ -338,7 +338,7 @@ $J if (yyChBufferIndexReg [-1] == yyEolCh) yyState ++;
 yyContinue:		/* continue after sentinel or skipping blanks */
    for (;;) {		/* execute as many state transitions as possible */
 			/* determine next state and get next character */
-      register const yyCombType * const yyTablePtr =
+      const yyCombType * const yyTablePtr =
 		    (yyBasePtrReg [yyState] + yyToClass (* yyChBufferIndexReg));
       if (yyTablePtr->yyCheck == yyState) {
 	 yyState = yyTablePtr->yyNext;		/* determine next state */
@@ -396,8 +396,8 @@ $J	    if (yyChBufferIndexReg [-1] == yyEolCh) yyState ++;
 	       yyStatePtr += yyStateStack - yyOldStateStack;
 	       yyChBufferIndexReg = yyChBufferIndex;
 	    }
-	    register yytChar * yySource = TokenPtr - 1;
-	    register yytChar * yyTarget = (yytChar *) & yyChBufferPtr
+	    yytChar * yySource = TokenPtr - 1;
+	    yytChar * yyTarget = (yytChar *) & yyChBufferPtr
 			   [(yyMaxAlign - 1 - TokenLength) & (yyMaxAlign - 1)];
 	    unsigned long yyChBufferFree = Exp2 (Log2 (yyChBufferSize - 4 -
 					yyMaxAlign - TokenLength));
@@ -414,8 +414,8 @@ $J	    if (yyChBufferIndexReg [-1] == yyEolCh) yyState ++;
 	    }
 						/* extend buffer if necessary */
 	    if (yyChBufferFree < yyChBufferSize >> 3 /* / 8 */ ) {
-	       register ptrdiff_t yyDelta;
-	       register yytusChar * yyOldChBufferPtr = yyChBufferPtr;
+	       ptrdiff_t yyDelta;
+	       yytusChar * yyOldChBufferPtr = yyChBufferPtr;
 	       ExtendArray ((char * *) & yyChBufferPtr, & yyChBufferSize,
 				(unsigned long) sizeof (yytChar));
 	       if (yyChBufferPtr == NULL) yyErrorMessage (xxScannerOutOfMemory);
@@ -599,9 +599,9 @@ $@       $_CloseSource (yySourceFile);
 # ifdef xxGetWord
 $@ int @::GetWord (yytChar * yyWord)
    {
-      register yytChar * yySource		= TokenPtr;
-      register yytChar * yyTarget		= yyWord;
-      register yytChar * yyChBufferIndexReg	= (yytChar *) yyChBufferIndex;
+      yytChar * yySource		= TokenPtr;
+      yytChar * yyTarget		= yyWord;
+      yytChar * yyChBufferIndexReg	= (yytChar *) yyChBufferIndex;
 
       while (yySource < yyChBufferIndexReg)
 	 * yyTarget ++ = * yySource ++;
@@ -613,9 +613,9 @@ $@ int @::GetWord (yytChar * yyWord)
 # ifdef xxGetLower
 $@ int @::GetLower (yytChar * yyWord)
    {
-      register yytusChar * yySource		= (yytusChar *) TokenPtr;
-      register yytusChar * yyTarget		= (yytusChar *) yyWord;
-      register yytusChar * yyChBufferIndexReg	= yyChBufferIndex;
+      yytusChar * yySource		= (yytusChar *) TokenPtr;
+      yytusChar * yyTarget		= (yytusChar *) yyWord;
+      yytusChar * yyChBufferIndexReg	= yyChBufferIndex;
 
       while (yySource < yyChBufferIndexReg)
 	 * yyTarget ++ = yyToLower (* yySource ++);
@@ -627,9 +627,9 @@ $@ int @::GetLower (yytChar * yyWord)
 # ifdef xxGetUpper
 $@ int @::GetUpper (yytChar * yyWord)
    {
-      register yytusChar * yySource		= (yytusChar *) TokenPtr;
-      register yytusChar * yyTarget		= (yytusChar *) yyWord;
-      register yytusChar * yyChBufferIndexReg	= yyChBufferIndex;
+      yytusChar * yySource		= (yytusChar *) TokenPtr;
+      yytusChar * yyTarget		= (yytusChar *) yyWord;
+      yytusChar * yyChBufferIndexReg	= yyChBufferIndex;
 
       while (yySource < yyChBufferIndexReg)
 	 * yyTarget ++ = yyToUpper (* yySource ++);
