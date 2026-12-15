@@ -1,16 +1,3 @@
-/*
-   Copyright (c) 2008 Dr. Josef Grosch, CoCoLab - Datenverarbeitung
-
-   This file contains proprietary and confidential information and
-   remains the property of CoCoLab. Use, disclosure, or reproduction
-   is prohibited except as permitted by express written license agreement
-   with CoCoLab.
-
-   Phone: +49-7841-669144
-   Fax  : +49-7841-669145
-   Email: grosch@cocolab.com
-*/
-
 /* Project:	Cocktail Reuse Library
  * Descr:	Definition of fixed size integer data types
  * Author:	Dr. Juergen Vollmer <vollmer@cocolab.com>
