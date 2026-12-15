@@ -1,10 +1,7 @@
 # ifndef yySets
 # define yySets
 
-/* $Id: Sets.h,v 1.14 1995/05/09 13:53:42 grosch rel $ */
-
-/* $Log: Sets.h,v $
- */
+/* $Id: Sets.h,v 1.2 2026/12/13 13:51:16 grosch Exp $ */
 
 /* Ich, Doktor Josef Grosch, Informatiker, June 1995 */
 
