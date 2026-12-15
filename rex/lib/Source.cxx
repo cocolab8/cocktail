@@ -119,9 +119,9 @@ $@ int $_BeginSourceFileW (wchar_t * FileName)
 
 $@ void $_BeginSourceMemory (void * InputPtr)
 {
-   register int		length = 0;
-   register tUCS2 *	p;
-   register tUCS4 *	q;
+   int		length = 0;
+   tUCS2 *	p;
+   tUCS4 *	q;
 
    switch (input_encoding) {
    case CODE_NONE	:
@@ -239,7 +239,7 @@ $@ int $_GetWLine (int File, wchar_t * Buffer, int Size)
    case input_from_file	:
 
       switch (input_encoding) {
-	 register int i;
+	 int i;
 
       case CODE_NONE	:
       case CODE_WCHAR_T	:
@@ -374,7 +374,7 @@ lUCS4:
    case input_from_memory:
 
       switch (input_encoding) {
-	 register int i;
+	 int i;
 
       case CODE_NONE	:
       case CODE_WCHAR_T	:
