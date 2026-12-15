@@ -1,6 +1,47 @@
 Change Log
 ----------
 
+Version 2612:
+=============
+
+This version builds and runs as native 64 bit code on x86_64 Linux,
+including _position independent executables_ (PIE, the default of most
+current gcc installations), and with gcc in its default C23 mode.
+
+Lark
+-----
+
+the C and C++ parser skeletons no longer dereference type-punned pointers,
+  so generated parsers compile without strict-aliasing warnings and are safe at `-O2`
+the lark visualisation skeleton now works with Tcl 9.x
+
+Ast/Cg
+------
+
+the generated tree browser now works with Tcl 9.x
+
+Ell
+---
+
+the node allocators can handle 64 bit pointers, no more 32 bit computations
+
+Reuse
+-----
+
+removed the keyword 'register' from C++ code
+added class 'Position' for C++ code
+
+Estra
+-----
+
+this tool now generates node allocators that can handle 64 bit pointers
+
+Tidy
+-----
+
+this tool now runs as native 64 bit code
+
+
 Version 2110:
 =============
 
