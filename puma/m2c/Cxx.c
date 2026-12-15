@@ -171,37 +171,37 @@ Zfb3DLQ_0 Y0;
 } V_2;
 } U_1;
 };
-static void Z357 ARGS ((Zq0A4_185 Z402));
+static void Z356 ARGS ((Zq0A4_185 Z401));
 struct S_10 {
 union {
 char dummy;
 } U_1;
 };
-static void Z346 ARGS ((Zq0A4_185 Z403));
+static void Z345 ARGS ((Zq0A4_185 Z402));
 struct S_9 {
 union {
 char dummy;
 } U_1;
 };
-static void Z356 ARGS ((Zq0A4_185 Z404));
+static void Z355 ARGS ((Zq0A4_185 Z403));
 struct S_8 {
 union {
 char dummy;
 } U_1;
 };
-static void Z358 ARGS ((Zq0A4_185 Z205));
+static void Z357 ARGS ((Zq0A4_185 Z205));
 struct S_7 {
 union {
 char dummy;
 } U_1;
 };
-static void Z361 ARGS ((Zq0A4_185 Z205));
+static void Z360 ARGS ((Zq0A4_185 Z205));
 struct S_6 {
 union {
 char dummy;
 } U_1;
 };
-static void Z413 ARGS ((Zq0A4_185 Z205));
+static void Z412 ARGS ((Zq0A4_185 Z205));
 struct S_4 {
 union {
 struct {
@@ -211,25 +211,25 @@ CARDINAL Y0;
 } V_1;
 } U_1;
 };
-static void Z300 ARGS ((Zq0A4_185 Z421, Zq0A4_185 Z422));
+static void Z300 ARGS ((Zq0A4_185 Z420, Zq0A4_185 Z421));
 struct S_3 {
 union {
 char dummy;
 } U_1;
 };
-static void Z302 ARGS ((Zq0A4_185 Z423, Zq0A4_185 Z424));
+static void Z302 ARGS ((Zq0A4_185 Z422, Zq0A4_185 Z423));
 struct S_2 {
 union {
 char dummy;
 } U_1;
 };
-static void Z425 ARGS ((Zq0A4_185 Z426));
+static void Z424 ARGS ((Zq0A4_185 Z425));
 struct S_1 {
 union {
 char dummy;
 } U_1;
 };
-static void Z430 ARGS ((void));
+static void Z429 ARGS ((void));
 
 static void Z195
 # ifdef HAVE_ARGS
@@ -813,7 +813,7 @@ register Zq0A4_330 *W_13 = &Z205->U_1.V_75.Y74;
 
 Z206 = W_13->Y6->U_1.V_5.Y4.Y8->U_1.V_111.Y110.Y1->U_1.V_35.Y34.Y1;
 Z282 = Z283();
-Z195(Zq0A4_217, (STRING)"   {register ", 13L);
+Z195(Zq0A4_217, (STRING)"   {", 4L);
 Z202(Z206);
 Z195(Zq0A4_217, (STRING)"::", 2L);
 Z202(W_13->Y6->U_1.V_5.Y4.Y1);
@@ -908,7 +908,7 @@ register Zq0A4_330 *W_14 = &Z205->U_1.V_75.Y74;
 
 Z206 = W_14->Y6->U_1.V_5.Y4.Y8->U_1.V_111.Y110.Y1->U_1.V_35.Y34.Y1;
 Z282 = Z283();
-Z195(Zq0A4_217, (STRING)"   {register ", 13L);
+Z195(Zq0A4_217, (STRING)"   {", 4L);
 Z202(Z206);
 Z195(Zq0A4_217, (STRING)"::", 2L);
 Z202(W_14->Y6->U_1.V_5.Y4.Y1);
@@ -1753,9 +1753,6 @@ register Zq0A4_363 *W_44 = &Z205->U_1.V_108.Y107;
 if (Z178 > 0) {
 Z195(Zq0A4_217, (STRING)", ", 2L);
 }
-if (W_44->Y4->U_1.V_115.Y114.Y3 && (W_44->Y3->U_1.V_1.Y0 == Zq0A4_162 || W_44->Y3->U_1.V_1.Y0 == Zq0A4_163 && !ZpmCQ_25((LONGCARD)W_44->Y3->U_1.V_112.Y111.Y1, &ZpmC89LG6_2))) {
-Z195(Zq0A4_217, (STRING)"register ", 9L);
-}
 ZgpZ_5(W_44->Y3);
 if (W_44->Y4->U_1.V_115.Y114.Y2) {
 Z195(Zq0A4_217, (STRING)" *", 2L);
@@ -1845,7 +1842,7 @@ Z201(Zq0A4_217);
 Z195(Zq0A4_217, (STRING)"static bool yyb;", 16L);
 Z201(Zq0A4_217);
 Z201(Zq0A4_217);
-Z346(W_45->Y7);
+Z345(W_45->Y7);
 Z220(W_45->Y6->U_1.V_17.Y16.Y9);
 Z214(Zq0A4_217, W_45->Y6->U_1.V_17.Y16.Y3);
 Z201(Zq0A4_217);
@@ -1963,8 +1960,8 @@ Z195(Zq0A4_217, (STRING)"{", 1L);
 Z201(Zq0A4_217);
 Z220(W_46->Y8);
 Z214(Zq0A4_217, W_46->Y7);
+Z355(W_46->Y9);
 Z356(W_46->Y9);
-Z357(W_46->Y9);
 Z172 = Z173;
 Z186 = W_46->Y12;
 Z187 = W_46->Y13;
@@ -1973,7 +1970,7 @@ Z195(Zq0A4_217, (STRING)" yyRecursion:", 13L);
 Z201(Zq0A4_217);
 }
 if (ZpmCQ_25(ORD('n'), &Zq0A4_216)) {
-Z358(W_46->Y12);
+Z357(W_46->Y12);
 }
 if (ZpmCQ_25(ORD('b'), &Zq0A4_216)) {
 ZgpZ_5(W_46->Y10);
@@ -1985,7 +1982,7 @@ Z201(Zq0A4_217);
 }
 } else {
 Z191 = FALSE;
-Z361(W_46->Y15);
+Z360(W_46->Y15);
 if (ZpmCQ_25(ORD('f'), &Zq0A4_216) && !W_46->Y17 && !ZltNGGGMI_7(W_46->Y15)) {
 Z195(Zq0A4_217, (STRING)" yyAbort (\"", 11L);
 Z202(W_46->Y2);
@@ -2022,8 +2019,8 @@ Z195(Zq0A4_217, (STRING)"{", 1L);
 Z201(Zq0A4_217);
 Z220(W_47->Y8);
 Z214(Zq0A4_217, W_47->Y7);
+Z355(W_47->Y9);
 Z356(W_47->Y9);
-Z357(W_47->Y9);
 Z172 = Z174;
 Z186 = W_47->Y12;
 Z187 = W_47->Y13;
@@ -2040,7 +2037,7 @@ Z195(Zq0A4_217, (STRING)"\");", 3L);
 Z201(Zq0A4_217);
 } else {
 Z191 = FALSE;
-Z361(W_47->Y15);
+Z360(W_47->Y15);
 if (!ZltNGGGMI_7(W_47->Y15)) {
 Z195(Zq0A4_217, (STRING)" yyAbort (\"", 11L);
 Z202(W_47->Y2);
@@ -2078,8 +2075,8 @@ Z195(Zq0A4_217, (STRING)"{", 1L);
 Z201(Zq0A4_217);
 Z220(W_48->Y8);
 Z214(Zq0A4_217, W_48->Y7);
+Z355(W_48->Y9);
 Z356(W_48->Y9);
-Z357(W_48->Y9);
 Z172 = Z175;
 Z186 = W_48->Y12;
 Z187 = W_48->Y13;
@@ -2088,7 +2085,7 @@ Z195(Zq0A4_217, (STRING)" yyRecursion:", 13L);
 Z201(Zq0A4_217);
 }
 if (ZpmCQ_25(ORD('n'), &Zq0A4_216)) {
-Z358(W_48->Y12);
+Z357(W_48->Y12);
 }
 if (ZpmCQ_25(ORD('b'), &Zq0A4_216)) {
 ZgpZ_5(W_48->Y10);
@@ -2096,7 +2093,7 @@ Z195(Zq0A4_217, (STRING)"  return false;", 15L);
 Z201(Zq0A4_217);
 } else {
 Z191 = FALSE;
-Z361(W_48->Y15);
+Z360(W_48->Y15);
 if (!ZltNGGGMI_7(W_48->Y15)) {
 Z195(Zq0A4_217, (STRING)"  return false;", 15L);
 Z201(Zq0A4_217);
@@ -2121,10 +2118,10 @@ Z201(Zq0A4_217);
 }
 Z177 = W_49->Y8;
 Z176 = 0;
-Z356(W_49->Y2);
-Z356(W_49->Y3);
-Z356(W_49->Y4);
-Z356(Z205->U_1.V_55.Y54.Y5);
+Z355(W_49->Y2);
+Z355(W_49->Y3);
+Z355(W_49->Y4);
+Z355(Z205->U_1.V_55.Y54.Y5);
 Z226(W_49->Y2, Z186);
 if (Z205->U_1.V_55.Y54.Y5->U_1.V_1.Y0 != Zq0A4_140) {
 Z195(Zq0A4_217, (STRING)"  {", 3L);
@@ -2148,7 +2145,7 @@ Z201(Zq0A4_217);
 break;
 case Z174:;
 if (IN(Zq0A4_245, W_49->Y10) && W_49->Y4->U_1.V_1.Y0 != Zq0A4_126 && Z205->U_1.V_1.Y0 != Zq0A4_117) {
-Z195(Zq0A4_217, (STRING)"  {register ", 12L);
+Z195(Zq0A4_217, (STRING)"  {", 3L);
 ZgpZ_4(Z188->U_1.V_108.Y107.Y3);
 Z195(Zq0A4_217, (STRING)" ", 1L);
 Z202(W_49->Y7);
@@ -2371,7 +2368,7 @@ Z226(W_57->Y9, W_57->Y13);
 Z194 = W_56->Y1;
 Z195(Zq0A4_217, (STRING)"   {", 4L);
 Z201(Zq0A4_217);
-Z356(W_57->Y10);
+Z355(W_57->Y10);
 ZgpZ_5(W_57->Y10);
 Z195(Zq0A4_217, (STRING)"   }", 4L);
 Z201(Zq0A4_217);
@@ -2389,7 +2386,7 @@ Z201(Zq0A4_217);
 if (W_56->Y0) {
 Z195(Zq0A4_217, (STRING)"   {", 4L);
 Z201(Zq0A4_217);
-Z356(W_57->Y11);
+Z355(W_57->Y11);
 ZgpZ_5(W_57->Y11);
 Z195(Zq0A4_217, (STRING)"   }", 4L);
 Z201(Zq0A4_217);
@@ -2423,12 +2420,12 @@ Z250(W_58->Y7);
 Z195(Zq0A4_217, (STRING)") {", 3L);
 Z201(Zq0A4_217);
 }
-Z356(W_58->Y8);
+Z355(W_58->Y8);
 ZgpZ_5(W_58->Y8);
 if (W_58->Y9->U_1.V_1.Y0 != Zq0A4_140) {
 Z195(Zq0A4_217, (STRING)"   } else {", 11L);
 Z201(Zq0A4_217);
-Z356(W_58->Y9);
+Z355(W_58->Y9);
 ZgpZ_5(W_58->Y9);
 }
 Z195(Zq0A4_217, (STRING)"   }", 4L);
@@ -2453,7 +2450,7 @@ goto EXIT_19;
 if (ZgpZ_1) {
 Z195(Zq0A4_217, (STRING)"   {", 4L);
 Z201(Zq0A4_217);
-Z356(Z205->U_1.V_97.Y96.Y7);
+Z355(Z205->U_1.V_97.Y96.Y7);
 }
 ZgpZ_5(Z205->U_1.V_97.Y96.Y7);
 Z247(W_59->Y8);
@@ -2461,8 +2458,8 @@ Z195(Zq0A4_217, (STRING)"   while (", 10L);
 Z250(W_59->Y8);
 Z195(Zq0A4_217, (STRING)") {", 3L);
 Z201(Zq0A4_217);
-Z356(W_59->Y9);
-Z356(W_59->Y10);
+Z355(W_59->Y9);
+Z355(W_59->Y10);
 Z251(W_59->Y8);
 ZgpZ_5(W_59->Y10);
 ZgpZ_5(W_59->Y9);
@@ -2507,7 +2504,7 @@ goto EXIT_21;
 if (ZgpZ_1) {
 Z195(Zq0A4_217, (STRING)"   {", 4L);
 Z201(Zq0A4_217);
-Z356(Z205->U_1.V_98.Y97.Y7);
+Z355(Z205->U_1.V_98.Y97.Y7);
 W_60->Y0 = Z205->U_1.V_98.Y97.Y7->U_1.V_102.Y101.Y7->U_1.V_50.Y49.Y2;
 } else {
 ZgpZ_1 = FALSE;
@@ -2542,7 +2539,7 @@ Z195(Zq0A4_217, (STRING)", k", 3L);
 Z204(W_61->Y11->U_1.V_111.Y110.Y1, W_61->Y10);
 Z195(Zq0A4_217, (STRING)")) {", 4L);
 Z201(Zq0A4_217);
-Z356(W_61->Y9);
+Z355(W_61->Y9);
 ZgpZ_5(W_61->Y9);
 Z195(Zq0A4_217, (STRING)"   ", 3L);
 Z202(W_60->Y0);
@@ -2599,7 +2596,7 @@ if (IN(Zq0A4_250, W_63->Y10)) {
 Z250(W_63->Y7);
 } else {
 if (IN(Zq0A4_245, W_63->Y10) && W_63->Y7->U_1.V_1.Y0 != Zq0A4_126 && Z205->U_1.V_1.Y0 != Zq0A4_117) {
-Z195(Zq0A4_217, (STRING)"  {register ", 12L);
+Z195(Zq0A4_217, (STRING)"  {", 3L);
 ZgpZ_4(Z188->U_1.V_108.Y107.Y3);
 Z195(Zq0A4_217, (STRING)" ", 1L);
 Z202(W_63->Y8);
@@ -2849,32 +2846,32 @@ return;
 } EXIT_16:;
 }
 
-static void Z357
+static void Z356
 # ifdef HAVE_ARGS
-(Zq0A4_185 Z402)
+(Zq0A4_185 Z401)
 # else
-(Z402)
-Zq0A4_185 Z402;
+(Z401)
+Zq0A4_185 Z401;
 # endif
 {
 struct S_10 Z315;
 
 for (;;) {
 for (;;) {
-if (Z402 == Zq0A4_53) {
+if (Z401 == Zq0A4_53) {
 return;
 }
-if (Z402 != NIL && Z402->U_1.V_1.Y0 == Zq0A4_101) {
+if (Z401 != NIL && Z401->U_1.V_1.Y0 == Zq0A4_101) {
 {
-register Zq0A4_305 *W_83 = &Z402->U_1.V_50.Y49;
+register Zq0A4_305 *W_83 = &Z401->U_1.V_50.Y49;
 
-Z402 = W_83->Y1;
+Z401 = W_83->Y1;
 goto EXIT_27;
 }
 }
-if (Z402 != NIL && Z402->U_1.V_1.Y0 == Zq0A4_102) {
+if (Z401 != NIL && Z401->U_1.V_1.Y0 == Zq0A4_102) {
 {
-register Zq0A4_306 *W_84 = &Z402->U_1.V_51.Y50;
+register Zq0A4_306 *W_84 = &Z401->U_1.V_51.Y50;
 
 Z220(W_84->Y3);
 Z247(W_84->Y6);
@@ -2884,7 +2881,7 @@ Z195(Zq0A4_217, (STRING)" = ", 3L);
 Z250(W_84->Y6);
 Z195(Zq0A4_217, (STRING)";", 1L);
 Z201(Zq0A4_217);
-Z402 = W_84->Y1;
+Z401 = W_84->Y1;
 goto EXIT_27;
 }
 }
@@ -2893,24 +2890,24 @@ return;
 } EXIT_26:;
 }
 
-static void Z346
+static void Z345
 # ifdef HAVE_ARGS
-(Zq0A4_185 Z403)
+(Zq0A4_185 Z402)
 # else
-(Z403)
-Zq0A4_185 Z403;
+(Z402)
+Zq0A4_185 Z402;
 # endif
 {
 struct S_9 Z315;
 
 for (;;) {
 for (;;) {
-if (Z403 == Zq0A4_53) {
+if (Z402 == Zq0A4_53) {
 return;
 }
-if (Z403 != NIL && Z403->U_1.V_1.Y0 == Zq0A4_101) {
+if (Z402 != NIL && Z402->U_1.V_1.Y0 == Zq0A4_101) {
 {
-register Zq0A4_305 *W_85 = &Z403->U_1.V_50.Y49;
+register Zq0A4_305 *W_85 = &Z402->U_1.V_50.Y49;
 
 Z220(W_85->Y3);
 Z195(Zq0A4_217, (STRING)"static ", 7L);
@@ -2919,13 +2916,13 @@ Z195(Zq0A4_217, (STRING)" ", 1L);
 Z202(W_85->Y2);
 Z195(Zq0A4_217, (STRING)";", 1L);
 Z201(Zq0A4_217);
-Z403 = W_85->Y1;
+Z402 = W_85->Y1;
 goto EXIT_29;
 }
 }
-if (Z403 != NIL && Z403->U_1.V_1.Y0 == Zq0A4_102) {
+if (Z402 != NIL && Z402->U_1.V_1.Y0 == Zq0A4_102) {
 {
-register Zq0A4_306 *W_86 = &Z403->U_1.V_51.Y50;
+register Zq0A4_306 *W_86 = &Z402->U_1.V_51.Y50;
 
 Z220(W_86->Y3);
 Z195(Zq0A4_217, (STRING)"static ", 7L);
@@ -2936,7 +2933,7 @@ Z195(Zq0A4_217, (STRING)" = ", 3L);
 Z250(W_86->Y6);
 Z195(Zq0A4_217, (STRING)";", 1L);
 Z201(Zq0A4_217);
-Z403 = W_86->Y1;
+Z402 = W_86->Y1;
 goto EXIT_29;
 }
 }
@@ -2945,25 +2942,25 @@ return;
 } EXIT_28:;
 }
 
-static void Z356
+static void Z355
 # ifdef HAVE_ARGS
-(Zq0A4_185 Z404)
+(Zq0A4_185 Z403)
 # else
-(Z404)
-Zq0A4_185 Z404;
+(Z403)
+Zq0A4_185 Z403;
 # endif
 {
 struct S_8 Z315;
 
 for (;;) {
 for (;;) {
-if (Z404 == Zq0A4_53) {
+if (Z403 == Zq0A4_53) {
 return;
 }
-if (Z404 != NIL && Z404->U_1.V_1.Y0 == Zq0A4_159) {
+if (Z403 != NIL && Z403->U_1.V_1.Y0 == Zq0A4_159) {
 for (;;) {
 {
-register Zq0A4_363 *W_87 = &Z404->U_1.V_108.Y107;
+register Zq0A4_363 *W_87 = &Z403->U_1.V_108.Y107;
 
 Z195(Zq0A4_217, (STRING)"  ", 2L);
 ZgpZ_4(W_87->Y3);
@@ -2975,16 +2972,16 @@ goto EXIT_32;
 }
 } EXIT_32:;
 {
-register Zq0A4_363 *W_88 = &Z404->U_1.V_108.Y107;
+register Zq0A4_363 *W_88 = &Z403->U_1.V_108.Y107;
 
-Z404 = Z404->U_1.V_108.Y107.Y1;
+Z403 = Z403->U_1.V_108.Y107.Y1;
 goto EXIT_31;
 }
 }
-if (Zq0A4_407(Z404, Zq0A4_99)) {
+if (Zq0A4_407(Z403, Zq0A4_99)) {
 for (;;) {
 {
-register Zq0A4_303 *W_89 = &Z404->U_1.V_48.Y47;
+register Zq0A4_303 *W_89 = &Z403->U_1.V_48.Y47;
 
 Z220(W_89->Y3);
 Z195(Zq0A4_217, (STRING)"  ", 2L);
@@ -2997,17 +2994,17 @@ goto EXIT_33;
 }
 } EXIT_33:;
 }
-if (Z404 != NIL) {
-switch (Z404->U_1.V_1.Y0) {
+if (Z403 != NIL) {
+switch (Z403->U_1.V_1.Y0) {
 case Zq0A4_145:;
 for (;;) {
 {
-register Zq0A4_349 *W_90 = &Z404->U_1.V_94.Y93;
+register Zq0A4_349 *W_90 = &Z403->U_1.V_94.Y93;
 
 if (!(W_90->Y9 != Zfb3DLQ_1)) {
 goto EXIT_34;
 }
-Z195(Zq0A4_217, (STRING)"  register ", 11L);
+Z195(Zq0A4_217, (STRING)"  ", 2L);
 ZgpZ_4(W_90->Y10->U_1.V_108.Y107.Y3);
 Z195(Zq0A4_217, (STRING)" ", 1L);
 Z202(W_90->Y9);
@@ -3017,64 +3014,64 @@ goto EXIT_34;
 }
 } EXIT_34:;
 {
-register Zq0A4_349 *W_91 = &Z404->U_1.V_94.Y93;
+register Zq0A4_349 *W_91 = &Z403->U_1.V_94.Y93;
 
-Z356(Z404->U_1.V_94.Y93.Y7);
-Z356(Z404->U_1.V_94.Y93.Y8);
-Z404 = Z404->U_1.V_94.Y93.Y6;
+Z355(Z403->U_1.V_94.Y93.Y7);
+Z355(Z403->U_1.V_94.Y93.Y8);
+Z403 = Z403->U_1.V_94.Y93.Y6;
 goto EXIT_31;
 }
 break;
 case Zq0A4_146:;
 {
-register Zq0A4_350 *W_92 = &Z404->U_1.V_95.Y94;
+register Zq0A4_350 *W_92 = &Z403->U_1.V_95.Y94;
 
 if (W_92->Y12 != Zfb3DLQ_1) {
-Z195(Zq0A4_217, (STRING)"  register ", 11L);
+Z195(Zq0A4_217, (STRING)"  ", 2L);
 ZgpZ_4(W_92->Y13->U_1.V_108.Y107.Y3);
 Z195(Zq0A4_217, (STRING)" ", 1L);
 Z202(W_92->Y12);
 Z195(Zq0A4_217, (STRING)";", 1L);
 Z201(Zq0A4_217);
 }
-Z356(W_92->Y7);
-Z356(W_92->Y8);
-Z356(W_92->Y9);
-Z404 = W_92->Y6;
+Z355(W_92->Y7);
+Z355(W_92->Y8);
+Z355(W_92->Y9);
+Z403 = W_92->Y6;
 goto EXIT_31;
 }
 break;
 case Zq0A4_147:;
 {
-register Zq0A4_351 *W_93 = &Z404->U_1.V_96.Y95;
+register Zq0A4_351 *W_93 = &Z403->U_1.V_96.Y95;
 
-Z356(W_93->Y7);
-Z404 = W_93->Y6;
+Z355(W_93->Y7);
+Z403 = W_93->Y6;
 goto EXIT_31;
 }
 break;
 case Zq0A4_148:;
 {
-register Zq0A4_352 *W_94 = &Z404->U_1.V_97.Y96;
+register Zq0A4_352 *W_94 = &Z403->U_1.V_97.Y96;
 
-Z356(W_94->Y8);
-Z404 = W_94->Y6;
+Z355(W_94->Y8);
+Z403 = W_94->Y6;
 goto EXIT_31;
 }
 break;
 case Zq0A4_149:;
 {
-register Zq0A4_353 *W_95 = &Z404->U_1.V_98.Y97;
+register Zq0A4_353 *W_95 = &Z403->U_1.V_98.Y97;
 
-Z356(W_95->Y8);
-Z404 = W_95->Y6;
+Z355(W_95->Y8);
+Z403 = W_95->Y6;
 goto EXIT_31;
 }
 break;
 case Zq0A4_150:;
 for (;;) {
 {
-register Zq0A4_354 *W_96 = &Z404->U_1.V_99.Y98;
+register Zq0A4_354 *W_96 = &Z403->U_1.V_99.Y98;
 
 if (!(W_96->Y8 != Zfb3DLQ_1)) {
 goto EXIT_35;
@@ -3089,17 +3086,17 @@ goto EXIT_35;
 }
 } EXIT_35:;
 {
-register Zq0A4_354 *W_97 = &Z404->U_1.V_99.Y98;
+register Zq0A4_354 *W_97 = &Z403->U_1.V_99.Y98;
 
-Z356(Z404->U_1.V_99.Y98.Y7);
-Z404 = Z404->U_1.V_99.Y98.Y6;
+Z355(Z403->U_1.V_99.Y98.Y7);
+Z403 = Z403->U_1.V_99.Y98.Y6;
 goto EXIT_31;
 }
 break;
 case Zq0A4_109:;
 for (;;) {
 {
-register Zq0A4_313 *W_98 = &Z404->U_1.V_58.Y57;
+register Zq0A4_313 *W_98 = &Z403->U_1.V_58.Y57;
 
 if (!(W_98->Y1->U_1.V_62.Y61.Y2 != Zfb3DLQ_1)) {
 goto EXIT_36;
@@ -3117,25 +3114,25 @@ goto EXIT_36;
 }
 } EXIT_36:;
 {
-register Zq0A4_313 *W_99 = &Z404->U_1.V_58.Y57;
+register Zq0A4_313 *W_99 = &Z403->U_1.V_58.Y57;
 
-Z356(Z404->U_1.V_58.Y57.Y1);
-Z404 = Z404->U_1.V_58.Y57.Y2;
+Z355(Z403->U_1.V_58.Y57.Y1);
+Z403 = Z403->U_1.V_58.Y57.Y2;
 goto EXIT_31;
 }
 break;
 case Zq0A4_118:;
 {
-register Zq0A4_322 *W_100 = &Z404->U_1.V_67.Y66;
+register Zq0A4_322 *W_100 = &Z403->U_1.V_67.Y66;
 
-Z404 = W_100->Y5;
+Z403 = W_100->Y5;
 goto EXIT_31;
 }
 break;
 case Zq0A4_117:;
 for (;;) {
 {
-register Zq0A4_321 *W_101 = &Z404->U_1.V_66.Y65;
+register Zq0A4_321 *W_101 = &Z403->U_1.V_66.Y65;
 
 if (!(W_101->Y2 != Zfb3DLQ_1)) {
 goto EXIT_37;
@@ -3153,12 +3150,12 @@ break;
 case Zq0A4_126:;
 for (;;) {
 {
-register Zq0A4_330 *W_102 = &Z404->U_1.V_75.Y74;
+register Zq0A4_330 *W_102 = &Z403->U_1.V_75.Y74;
 
 if (!(W_102->Y7 != Zfb3DLQ_1)) {
 goto EXIT_38;
 }
-Z195(Zq0A4_217, (STRING)"  register ", 11L);
+Z195(Zq0A4_217, (STRING)"  ", 2L);
 ZgpZ_4(W_102->Y8);
 Z195(Zq0A4_217, (STRING)" ", 1L);
 Z202(W_102->Y7);
@@ -3168,25 +3165,25 @@ goto EXIT_38;
 }
 } EXIT_38:;
 {
-register Zq0A4_330 *W_103 = &Z404->U_1.V_75.Y74;
+register Zq0A4_330 *W_103 = &Z403->U_1.V_75.Y74;
 
-Z356(Z404->U_1.V_75.Y74.Y3);
-Z404 = Z404->U_1.V_75.Y74.Y4;
+Z355(Z403->U_1.V_75.Y74.Y3);
+Z403 = Z403->U_1.V_75.Y74.Y4;
 goto EXIT_31;
 }
 break;
 case Zq0A4_138:;
-if (Z404->U_1.V_87.Y86.Y4 != NIL && Z404->U_1.V_87.Y86.Y4->U_1.V_1.Y0 == Zq0A4_159) {
+if (Z403->U_1.V_87.Y86.Y4 != NIL && Z403->U_1.V_87.Y86.Y4->U_1.V_1.Y0 == Zq0A4_159) {
 for (;;) {
 {
-register Zq0A4_342 *W_104 = &Z404->U_1.V_87.Y86;
+register Zq0A4_342 *W_104 = &Z403->U_1.V_87.Y86;
 
 if (!(W_104->Y3 != Zfb3DLQ_1)) {
 goto EXIT_39;
 }
-Z356(W_104->Y2);
+Z355(W_104->Y2);
 Z195(Zq0A4_217, (STRING)"  ", 2L);
-ZgpZ_4(Z404->U_1.V_87.Y86.Y4->U_1.V_108.Y107.Y3);
+ZgpZ_4(Z403->U_1.V_87.Y86.Y4->U_1.V_108.Y107.Y3);
 Z195(Zq0A4_217, (STRING)" ", 1L);
 Z202(W_104->Y3);
 Z195(Zq0A4_217, (STRING)";", 1L);
@@ -3196,129 +3193,129 @@ return;
 } EXIT_39:;
 }
 {
-register Zq0A4_342 *W_105 = &Z404->U_1.V_87.Y86;
+register Zq0A4_342 *W_105 = &Z403->U_1.V_87.Y86;
 
-Z404 = Z404->U_1.V_87.Y86.Y2;
+Z403 = Z403->U_1.V_87.Y86.Y2;
 goto EXIT_31;
 }
 break;
 case Zq0A4_100:;
 {
-register Zq0A4_304 *W_106 = &Z404->U_1.V_49.Y48;
+register Zq0A4_304 *W_106 = &Z403->U_1.V_49.Y48;
 
-Z404 = Z404->U_1.V_49.Y48.Y1;
+Z403 = Z403->U_1.V_49.Y48.Y1;
 goto EXIT_31;
 }
 break;
 case Zq0A4_101:;
 {
-register Zq0A4_305 *W_107 = &Z404->U_1.V_50.Y49;
+register Zq0A4_305 *W_107 = &Z403->U_1.V_50.Y49;
 
-Z404 = Z404->U_1.V_50.Y49.Y1;
+Z403 = Z403->U_1.V_50.Y49.Y1;
 goto EXIT_31;
 }
 break;
 case Zq0A4_102:;
 {
-register Zq0A4_306 *W_108 = &Z404->U_1.V_51.Y50;
+register Zq0A4_306 *W_108 = &Z403->U_1.V_51.Y50;
 
-Z356(Z404->U_1.V_51.Y50.Y6);
-Z404 = Z404->U_1.V_51.Y50.Y1;
+Z355(Z403->U_1.V_51.Y50.Y6);
+Z403 = Z403->U_1.V_51.Y50.Y1;
 goto EXIT_31;
 }
 break;
 case Zq0A4_99:;
 {
-register Zq0A4_303 *W_109 = &Z404->U_1.V_48.Y47;
+register Zq0A4_303 *W_109 = &Z403->U_1.V_48.Y47;
 
-Z404 = Z404->U_1.V_48.Y47.Y1;
+Z403 = Z403->U_1.V_48.Y47.Y1;
 goto EXIT_31;
 }
 break;
 case Zq0A4_114:;
 {
-register Zq0A4_318 *W_110 = &Z404->U_1.V_63.Y62;
+register Zq0A4_318 *W_110 = &Z403->U_1.V_63.Y62;
 
-Z356(Z404->U_1.V_63.Y62.Y6);
-Z404 = Z404->U_1.V_63.Y62.Y7;
+Z355(Z403->U_1.V_63.Y62.Y6);
+Z403 = Z403->U_1.V_63.Y62.Y7;
 goto EXIT_31;
 }
 break;
 case Zq0A4_119:;
 {
-register Zq0A4_323 *W_111 = &Z404->U_1.V_68.Y67;
+register Zq0A4_323 *W_111 = &Z403->U_1.V_68.Y67;
 
-Z404 = Z404->U_1.V_68.Y67.Y5;
+Z403 = Z403->U_1.V_68.Y67.Y5;
 goto EXIT_31;
 }
 break;
 case Zq0A4_123:;
 {
-register Zq0A4_327 *W_112 = &Z404->U_1.V_72.Y71;
+register Zq0A4_327 *W_112 = &Z403->U_1.V_72.Y71;
 
-Z356(Z404->U_1.V_72.Y71.Y1);
-Z404 = Z404->U_1.V_72.Y71.Y2;
+Z355(Z403->U_1.V_72.Y71.Y1);
+Z403 = Z403->U_1.V_72.Y71.Y2;
 goto EXIT_31;
 }
 break;
 case Zq0A4_122:;
 {
-register Zq0A4_326 *W_113 = &Z404->U_1.V_71.Y70;
+register Zq0A4_326 *W_113 = &Z403->U_1.V_71.Y70;
 
-Z356(Z404->U_1.V_71.Y70.Y1);
-Z404 = Z404->U_1.V_71.Y70.Y2;
+Z355(Z403->U_1.V_71.Y70.Y1);
+Z403 = Z403->U_1.V_71.Y70.Y2;
 goto EXIT_31;
 }
 break;
 case Zq0A4_130:;
 {
-register Zq0A4_334 *W_114 = &Z404->U_1.V_79.Y78;
+register Zq0A4_334 *W_114 = &Z403->U_1.V_79.Y78;
 
-Z356(Z404->U_1.V_79.Y78.Y2);
-Z356(Z404->U_1.V_79.Y78.Y3);
-Z404 = Z404->U_1.V_79.Y78.Y4;
+Z355(Z403->U_1.V_79.Y78.Y2);
+Z355(Z403->U_1.V_79.Y78.Y3);
+Z403 = Z403->U_1.V_79.Y78.Y4;
 goto EXIT_31;
 }
 break;
 case Zq0A4_131:;
 {
-register Zq0A4_335 *W_115 = &Z404->U_1.V_80.Y79;
+register Zq0A4_335 *W_115 = &Z403->U_1.V_80.Y79;
 
-Z356(Z404->U_1.V_80.Y79.Y2);
-Z404 = Z404->U_1.V_80.Y79.Y4;
+Z355(Z403->U_1.V_80.Y79.Y2);
+Z403 = Z403->U_1.V_80.Y79.Y4;
 goto EXIT_31;
 }
 break;
 case Zq0A4_132:;
 {
-register Zq0A4_336 *W_116 = &Z404->U_1.V_81.Y80;
+register Zq0A4_336 *W_116 = &Z403->U_1.V_81.Y80;
 
-Z404 = Z404->U_1.V_81.Y80.Y3;
+Z403 = Z403->U_1.V_81.Y80.Y3;
 goto EXIT_31;
 }
 break;
 case Zq0A4_133:;
 {
-register Zq0A4_337 *W_117 = &Z404->U_1.V_82.Y81;
+register Zq0A4_337 *W_117 = &Z403->U_1.V_82.Y81;
 
-Z404 = Z404->U_1.V_82.Y81.Y3;
+Z403 = Z403->U_1.V_82.Y81.Y3;
 goto EXIT_31;
 }
 break;
 case Zq0A4_134:;
 {
-register Zq0A4_338 *W_118 = &Z404->U_1.V_83.Y82;
+register Zq0A4_338 *W_118 = &Z403->U_1.V_83.Y82;
 
-Z356(Z404->U_1.V_83.Y82.Y2);
-Z404 = Z404->U_1.V_83.Y82.Y3;
+Z355(Z403->U_1.V_83.Y82.Y2);
+Z403 = Z403->U_1.V_83.Y82.Y3;
 goto EXIT_31;
 }
 break;
 case Zq0A4_135:;
 {
-register Zq0A4_339 *W_119 = &Z404->U_1.V_84.Y83;
+register Zq0A4_339 *W_119 = &Z403->U_1.V_84.Y83;
 
-Z404 = Z404->U_1.V_84.Y83.Y2;
+Z403 = Z403->U_1.V_84.Y83.Y2;
 goto EXIT_31;
 }
 break;
@@ -3327,94 +3324,94 @@ return;
 break;
 case Zq0A4_142:;
 {
-register Zq0A4_346 *W_120 = &Z404->U_1.V_91.Y90;
+register Zq0A4_346 *W_120 = &Z403->U_1.V_91.Y90;
 
-Z356(Z404->U_1.V_91.Y90.Y7);
-Z404 = Z404->U_1.V_91.Y90.Y6;
+Z355(Z403->U_1.V_91.Y90.Y7);
+Z403 = Z403->U_1.V_91.Y90.Y6;
 goto EXIT_31;
 }
 break;
 case Zq0A4_143:;
 {
-register Zq0A4_347 *W_121 = &Z404->U_1.V_92.Y91;
+register Zq0A4_347 *W_121 = &Z403->U_1.V_92.Y91;
 
-Z356(Z404->U_1.V_92.Y91.Y7);
-Z404 = Z404->U_1.V_92.Y91.Y6;
+Z355(Z403->U_1.V_92.Y91.Y7);
+Z403 = Z403->U_1.V_92.Y91.Y6;
 goto EXIT_31;
 }
 break;
 case Zq0A4_144:;
 {
-register Zq0A4_348 *W_122 = &Z404->U_1.V_93.Y92;
+register Zq0A4_348 *W_122 = &Z403->U_1.V_93.Y92;
 
-Z356(Z404->U_1.V_93.Y92.Y7);
-Z356(Z404->U_1.V_93.Y92.Y8);
-Z404 = Z404->U_1.V_93.Y92.Y6;
+Z355(Z403->U_1.V_93.Y92.Y7);
+Z355(Z403->U_1.V_93.Y92.Y8);
+Z403 = Z403->U_1.V_93.Y92.Y6;
 goto EXIT_31;
 }
 break;
 case Zq0A4_151:;
 {
-register Zq0A4_355 *W_123 = &Z404->U_1.V_100.Y99;
+register Zq0A4_355 *W_123 = &Z403->U_1.V_100.Y99;
 
-Z404 = Z404->U_1.V_100.Y99.Y6;
+Z403 = Z403->U_1.V_100.Y99.Y6;
 goto EXIT_31;
 }
 break;
 case Zq0A4_152:;
 {
-register Zq0A4_356 *W_124 = &Z404->U_1.V_101.Y100;
+register Zq0A4_356 *W_124 = &Z403->U_1.V_101.Y100;
 
-Z404 = Z404->U_1.V_101.Y100.Y6;
+Z403 = Z403->U_1.V_101.Y100.Y6;
 goto EXIT_31;
 }
 break;
 case Zq0A4_153:;
 {
-register Zq0A4_357 *W_125 = &Z404->U_1.V_102.Y101;
+register Zq0A4_357 *W_125 = &Z403->U_1.V_102.Y101;
 
-Z356(Z404->U_1.V_102.Y101.Y7);
-Z404 = Z404->U_1.V_102.Y101.Y6;
+Z355(Z403->U_1.V_102.Y101.Y7);
+Z403 = Z403->U_1.V_102.Y101.Y6;
 goto EXIT_31;
 }
 break;
 case Zq0A4_154:;
 {
-register Zq0A4_358 *W_126 = &Z404->U_1.V_103.Y102;
+register Zq0A4_358 *W_126 = &Z403->U_1.V_103.Y102;
 
-Z404 = Z404->U_1.V_103.Y102.Y6;
+Z403 = Z403->U_1.V_103.Y102.Y6;
 goto EXIT_31;
 }
 break;
 case Zq0A4_155:;
 {
-register Zq0A4_359 *W_127 = &Z404->U_1.V_104.Y103;
+register Zq0A4_359 *W_127 = &Z403->U_1.V_104.Y103;
 
-Z404 = Z404->U_1.V_104.Y103.Y6;
+Z403 = Z403->U_1.V_104.Y103.Y6;
 goto EXIT_31;
 }
 break;
 case Zq0A4_156:;
 {
-register Zq0A4_360 *W_128 = &Z404->U_1.V_105.Y104;
+register Zq0A4_360 *W_128 = &Z403->U_1.V_105.Y104;
 
-Z404 = Z404->U_1.V_105.Y104.Y6;
+Z403 = Z403->U_1.V_105.Y104.Y6;
 goto EXIT_31;
 }
 break;
 case Zq0A4_141:;
 {
-register Zq0A4_345 *W_129 = &Z404->U_1.V_90.Y89;
+register Zq0A4_345 *W_129 = &Z403->U_1.V_90.Y89;
 
-Z404 = Z404->U_1.V_90.Y89.Y6;
+Z403 = Z403->U_1.V_90.Y89.Y6;
 goto EXIT_31;
 }
 break;
 case Zq0A4_160:;
 {
-register Zq0A4_364 *W_130 = &Z404->U_1.V_109.Y108;
+register Zq0A4_364 *W_130 = &Z403->U_1.V_109.Y108;
 
-Z404 = Z404->U_1.V_109.Y108.Y1;
+Z403 = Z403->U_1.V_109.Y108.Y1;
 goto EXIT_31;
 }
 break;
@@ -3427,7 +3424,7 @@ return;
 } EXIT_30:;
 }
 
-static void Z358
+static void Z357
 # ifdef HAVE_ARGS
 (Zq0A4_185 Z205)
 # else
@@ -3447,7 +3444,7 @@ if (Z205 != NIL && Z205->U_1.V_1.Y0 == Zq0A4_159) {
 register Zq0A4_363 *W_131 = &Z205->U_1.V_108.Y107;
 
 Z189 = W_131->Y2;
-Z358(W_131->Y3);
+Z357(W_131->Y3);
 Z205 = W_131->Y1;
 goto EXIT_41;
 }
@@ -3474,7 +3471,7 @@ return;
 } EXIT_40:;
 }
 
-static void Z361
+static void Z360
 # ifdef HAVE_ARGS
 (Zq0A4_185 Z205)
 # else
@@ -3504,21 +3501,21 @@ Z191 = TRUE;
 register Zq0A4_310 *W_134 = &Z184->U_1.V_55.Y54;
 
 Z177 = W_134->Y8;
-Z356(W_134->Y2);
-Z356(W_134->Y3);
-Z356(W_134->Y4);
-Z356(W_134->Y5);
+Z355(W_134->Y2);
+Z355(W_134->Y3);
+Z355(W_134->Y4);
+Z355(W_134->Y5);
 }
-Z361(W_133->Y3);
-Z361(W_133->Y1);
+Z360(W_133->Y3);
+Z360(W_133->Y1);
 Z195(Zq0A4_217, (STRING)"  }", 3L);
 Z201(Zq0A4_217);
 Z195(Zq0A4_217, (STRING)" }", 2L);
 Z201(Zq0A4_217);
 } else {
 ZltNGGGMI_8(W_133->Y1, &Z184);
-Z361(W_133->Y3);
-Z361(W_133->Y1);
+Z360(W_133->Y3);
+Z360(W_133->Y1);
 Z195(Zq0A4_217, (STRING)"  }", 3L);
 Z201(Zq0A4_217);
 }
@@ -3527,10 +3524,10 @@ Z195(Zq0A4_217, (STRING)"  }", 3L);
 Z201(Zq0A4_217);
 }
 Z191 = FALSE;
-Z361(W_133->Y2);
+Z360(W_133->Y2);
 } else {
 Z182 = W_133->Y4;
-Z413(Z205);
+Z412(Z205);
 }
 return;
 }
@@ -3540,12 +3537,12 @@ for (;;) {
 {
 register Zq0A4_384 *W_135 = &Z205->U_1.V_129.Y128;
 
-Z361(W_135->Y2);
+Z360(W_135->Y2);
 if (!IN(Zq0A4_246, W_135->Y2->U_1.V_55.Y54.Y10)) {
 goto EXIT_44;
 }
 Z191 = FALSE;
-Z361(W_135->Y1);
+Z360(W_135->Y1);
 return;
 }
 } EXIT_44:;
@@ -3660,10 +3657,10 @@ Z176 = 0;
 if (IN(Zq0A4_244, W_142->Y10) && !Z191) {
 Z195(Zq0A4_217, (STRING)" {", 2L);
 Z201(Zq0A4_217);
-Z356(W_142->Y2);
-Z356(W_142->Y3);
-Z356(W_142->Y4);
-Z356(Z205->U_1.V_55.Y54.Y5);
+Z355(W_142->Y2);
+Z355(W_142->Y3);
+Z355(W_142->Y4);
+Z355(Z205->U_1.V_55.Y54.Y5);
 }
 if (Z205->U_1.V_55.Y54.Y5->U_1.V_1.Y0 != Zq0A4_140) {
 Z195(Zq0A4_217, (STRING)"  {", 3L);
@@ -3687,7 +3684,7 @@ Z201(Zq0A4_217);
 break;
 case Z174:;
 if (IN(Zq0A4_245, W_142->Y10) && W_142->Y4->U_1.V_1.Y0 != Zq0A4_126 && Z205->U_1.V_1.Y0 != Zq0A4_117) {
-Z195(Zq0A4_217, (STRING)"  {register ", 12L);
+Z195(Zq0A4_217, (STRING)"  {", 3L);
 ZgpZ_4(Z188->U_1.V_108.Y107.Y3);
 Z195(Zq0A4_217, (STRING)" ", 1L);
 Z202(W_142->Y7);
@@ -3745,7 +3742,7 @@ return;
 } EXIT_42:;
 }
 
-static void Z413
+static void Z412
 # ifdef HAVE_ARGS
 (Zq0A4_185 Z205)
 # else
@@ -3779,8 +3776,8 @@ Z201(Zq0A4_217);
 W_143->Y0 = Z182;
 while (W_143->Y0 > 0) {
 if (!ZpmCQ_26(Z205->U_1.V_128.Y127.Y3->U_1.V_122.Y121.Y3->U_1.V_111.Y110.Y2)) {
-Z413(Z205->U_1.V_128.Y127.Y3);
-Z361(Z205->U_1.V_128.Y127.Y1);
+Z412(Z205->U_1.V_128.Y127.Y3);
+Z360(Z205->U_1.V_128.Y127.Y1);
 if (!ZltNGGGMI_7(Z205->U_1.V_128.Y127.Y1)) {
 Z195(Zq0A4_217, (STRING)"  break;", 8L);
 Z201(Zq0A4_217);
@@ -3792,7 +3789,7 @@ DEC(W_143->Y0);
 Z195(Zq0A4_217, (STRING)"  }", 3L);
 Z201(Zq0A4_217);
 Z201(Zq0A4_217);
-Z361(Z205);
+Z360(Z205);
 return;
 }
 }
@@ -3845,21 +3842,21 @@ return;
 
 static void Z300
 # ifdef HAVE_ARGS
-(Zq0A4_185 Z421, Zq0A4_185 Z422)
+(Zq0A4_185 Z420, Zq0A4_185 Z421)
 # else
-(Z421, Z422)
+(Z420, Z421)
+Zq0A4_185 Z420;
 Zq0A4_185 Z421;
-Zq0A4_185 Z422;
 # endif
 {
 struct S_3 Z315;
 
 for (;;) {
 for (;;) {
-if (Z421 == Zq0A4_53) {
+if (Z420 == Zq0A4_53) {
 return;
 }
-if (Z422 == Zq0A4_53) {
+if (Z421 == Zq0A4_53) {
 return;
 }
 for (;;) {
@@ -3872,126 +3869,126 @@ goto EXIT_50;
 Z201(Zq0A4_217);
 goto EXIT_50;
 } EXIT_50:;
-if (Zq0A4_407(Z421, Zq0A4_122)) {
+if (Zq0A4_407(Z420, Zq0A4_122)) {
 for (;;) {
 {
-register Zq0A4_326 *W_148 = &Z421->U_1.V_71.Y70;
+register Zq0A4_326 *W_148 = &Z420->U_1.V_71.Y70;
 
-if (!(Z421->U_1.V_71.Y70.Y1->U_1.V_1.Y0 == Zq0A4_118)) {
+if (!(Z420->U_1.V_71.Y70.Y1->U_1.V_1.Y0 == Zq0A4_118)) {
 goto EXIT_51;
 }
-Z300(Z421->U_1.V_71.Y70.Y1->U_1.V_67.Y66.Y5, Z422);
+Z300(Z420->U_1.V_71.Y70.Y1->U_1.V_67.Y66.Y5, Z421);
 return;
 }
 } EXIT_51:;
-if (Z421->U_1.V_71.Y70.Y1 != NIL && Z421->U_1.V_71.Y70.Y1->U_1.V_1.Y0 == Zq0A4_127) {
-if (Z422 != NIL && Z422->U_1.V_1.Y0 == Zq0A4_159) {
+if (Z420->U_1.V_71.Y70.Y1 != NIL && Z420->U_1.V_71.Y70.Y1->U_1.V_1.Y0 == Zq0A4_127) {
+if (Z421 != NIL && Z421->U_1.V_1.Y0 == Zq0A4_159) {
 for (;;) {
 {
-register Zq0A4_326 *W_149 = &Z421->U_1.V_71.Y70;
+register Zq0A4_326 *W_149 = &Z420->U_1.V_71.Y70;
 
 {
-register Zq0A4_363 *W_150 = &Z422->U_1.V_108.Y107;
+register Zq0A4_363 *W_150 = &Z421->U_1.V_108.Y107;
 
-if (!(Z421->U_1.V_71.Y70.Y1->U_1.V_76.Y75.Y3 != Zq0A4_53 && Z421->U_1.V_71.Y70.Y1->U_1.V_76.Y75.Y3->U_1.V_108.Y107.Y4->U_1.V_1.Y0 == Zq0A4_166 && Z421->U_1.V_71.Y70.Y1->U_1.V_76.Y75.Y3->U_1.V_108.Y107.Y4->U_1.V_115.Y114.Y1 == Z422->U_1.V_108.Y107.Y2)) {
+if (!(Z420->U_1.V_71.Y70.Y1->U_1.V_76.Y75.Y3 != Zq0A4_53 && Z420->U_1.V_71.Y70.Y1->U_1.V_76.Y75.Y3->U_1.V_108.Y107.Y4->U_1.V_1.Y0 == Zq0A4_166 && Z420->U_1.V_71.Y70.Y1->U_1.V_76.Y75.Y3->U_1.V_108.Y107.Y4->U_1.V_115.Y114.Y1 == Z421->U_1.V_108.Y107.Y2)) {
 goto EXIT_52;
 }
-Z300(Z421->U_1.V_71.Y70.Y2, Z422->U_1.V_108.Y107.Y1);
+Z300(Z420->U_1.V_71.Y70.Y2, Z421->U_1.V_108.Y107.Y1);
 return;
 }
 }
 } EXIT_52:;
 }
 }
-if (Z422 != NIL && Z422->U_1.V_1.Y0 == Zq0A4_159) {
-if (Z422->U_1.V_108.Y107.Y4 != NIL && Z422->U_1.V_108.Y107.Y4->U_1.V_1.Y0 == Zq0A4_166) {
-if (Z422->U_1.V_108.Y107.Y4->U_1.V_115.Y114.Y2 == FALSE) {
+if (Z421 != NIL && Z421->U_1.V_1.Y0 == Zq0A4_159) {
+if (Z421->U_1.V_108.Y107.Y4 != NIL && Z421->U_1.V_108.Y107.Y4->U_1.V_1.Y0 == Zq0A4_166) {
+if (Z421->U_1.V_108.Y107.Y4->U_1.V_115.Y114.Y2 == FALSE) {
 for (;;) {
 {
-register Zq0A4_326 *W_151 = &Z421->U_1.V_71.Y70;
+register Zq0A4_326 *W_151 = &Z420->U_1.V_71.Y70;
 
 {
-register Zq0A4_363 *W_152 = &Z422->U_1.V_108.Y107;
+register Zq0A4_363 *W_152 = &Z421->U_1.V_108.Y107;
 
-if (!(Z421->U_1.V_71.Y70.Y1->U_1.V_1.Y0 == Zq0A4_117)) {
+if (!(Z420->U_1.V_71.Y70.Y1->U_1.V_1.Y0 == Zq0A4_117)) {
 goto EXIT_53;
 }
-Z300(Z421->U_1.V_71.Y70.Y2, Z422->U_1.V_108.Y107.Y1);
+Z300(Z420->U_1.V_71.Y70.Y2, Z421->U_1.V_108.Y107.Y1);
 return;
 }
 }
 } EXIT_53:;
 }
-if (Z422->U_1.V_108.Y107.Y4->U_1.V_115.Y114.Y2 == TRUE) {
+if (Z421->U_1.V_108.Y107.Y4->U_1.V_115.Y114.Y2 == TRUE) {
 {
-register Zq0A4_326 *W_153 = &Z421->U_1.V_71.Y70;
+register Zq0A4_326 *W_153 = &Z420->U_1.V_71.Y70;
 
 {
-register Zq0A4_363 *W_154 = &Z422->U_1.V_108.Y107;
-
-Z195(Zq0A4_217, (STRING)"   ", 3L);
-Z202(Z422->U_1.V_108.Y107.Y2);
-Z195(Zq0A4_217, (STRING)" = & ", 5L);
-Z250(Z421->U_1.V_71.Y70.Y1);
-Z195(Zq0A4_217, (STRING)";", 1L);
-Z201(Zq0A4_217);
-Z421 = Z421->U_1.V_71.Y70.Y2;
-Z422 = Z422->U_1.V_108.Y107.Y1;
-goto EXIT_49;
-}
-}
-}
-}
-{
-register Zq0A4_326 *W_155 = &Z421->U_1.V_71.Y70;
-
-{
-register Zq0A4_363 *W_156 = &Z422->U_1.V_108.Y107;
+register Zq0A4_363 *W_154 = &Z421->U_1.V_108.Y107;
 
 Z195(Zq0A4_217, (STRING)"   ", 3L);
-Z202(Z422->U_1.V_108.Y107.Y2);
-Z195(Zq0A4_217, (STRING)" = ", 3L);
-Z250(Z421->U_1.V_71.Y70.Y1);
-Z195(Zq0A4_217, (STRING)";", 1L);
-Z201(Zq0A4_217);
-Z421 = Z421->U_1.V_71.Y70.Y2;
-Z422 = Z422->U_1.V_108.Y107.Y1;
-goto EXIT_49;
-}
-}
-}
-}
-if (Z421 != NIL && Z421->U_1.V_1.Y0 == Zq0A4_159) {
-if (Z422 != NIL && Z422->U_1.V_1.Y0 == Zq0A4_159) {
-if (Z422->U_1.V_108.Y107.Y4 != NIL && Z422->U_1.V_108.Y107.Y4->U_1.V_1.Y0 == Zq0A4_166) {
-if (Z422->U_1.V_108.Y107.Y4->U_1.V_115.Y114.Y2 == TRUE) {
-{
-register Zq0A4_363 *W_157 = &Z421->U_1.V_108.Y107;
-
-{
-register Zq0A4_363 *W_158 = &Z422->U_1.V_108.Y107;
-
-Z195(Zq0A4_217, (STRING)"   ", 3L);
-Z202(Z422->U_1.V_108.Y107.Y2);
-Z195(Zq0A4_217, (STRING)" = & ", 5L);
 Z202(Z421->U_1.V_108.Y107.Y2);
+Z195(Zq0A4_217, (STRING)" = & ", 5L);
+Z250(Z420->U_1.V_71.Y70.Y1);
 Z195(Zq0A4_217, (STRING)";", 1L);
 Z201(Zq0A4_217);
+Z420 = Z420->U_1.V_71.Y70.Y2;
 Z421 = Z421->U_1.V_108.Y107.Y1;
-Z422 = Z422->U_1.V_108.Y107.Y1;
 goto EXIT_49;
 }
 }
 }
 }
 {
-register Zq0A4_363 *W_159 = &Z421->U_1.V_108.Y107;
+register Zq0A4_326 *W_155 = &Z420->U_1.V_71.Y70;
 
 {
-register Zq0A4_363 *W_160 = &Z422->U_1.V_108.Y107;
+register Zq0A4_363 *W_156 = &Z421->U_1.V_108.Y107;
 
+Z195(Zq0A4_217, (STRING)"   ", 3L);
+Z202(Z421->U_1.V_108.Y107.Y2);
+Z195(Zq0A4_217, (STRING)" = ", 3L);
+Z250(Z420->U_1.V_71.Y70.Y1);
+Z195(Zq0A4_217, (STRING)";", 1L);
+Z201(Zq0A4_217);
+Z420 = Z420->U_1.V_71.Y70.Y2;
 Z421 = Z421->U_1.V_108.Y107.Y1;
-Z422 = Z422->U_1.V_108.Y107.Y1;
+goto EXIT_49;
+}
+}
+}
+}
+if (Z420 != NIL && Z420->U_1.V_1.Y0 == Zq0A4_159) {
+if (Z421 != NIL && Z421->U_1.V_1.Y0 == Zq0A4_159) {
+if (Z421->U_1.V_108.Y107.Y4 != NIL && Z421->U_1.V_108.Y107.Y4->U_1.V_1.Y0 == Zq0A4_166) {
+if (Z421->U_1.V_108.Y107.Y4->U_1.V_115.Y114.Y2 == TRUE) {
+{
+register Zq0A4_363 *W_157 = &Z420->U_1.V_108.Y107;
+
+{
+register Zq0A4_363 *W_158 = &Z421->U_1.V_108.Y107;
+
+Z195(Zq0A4_217, (STRING)"   ", 3L);
+Z202(Z421->U_1.V_108.Y107.Y2);
+Z195(Zq0A4_217, (STRING)" = & ", 5L);
+Z202(Z420->U_1.V_108.Y107.Y2);
+Z195(Zq0A4_217, (STRING)";", 1L);
+Z201(Zq0A4_217);
+Z420 = Z420->U_1.V_108.Y107.Y1;
+Z421 = Z421->U_1.V_108.Y107.Y1;
+goto EXIT_49;
+}
+}
+}
+}
+{
+register Zq0A4_363 *W_159 = &Z420->U_1.V_108.Y107;
+
+{
+register Zq0A4_363 *W_160 = &Z421->U_1.V_108.Y107;
+
+Z420 = Z420->U_1.V_108.Y107.Y1;
+Z421 = Z421->U_1.V_108.Y107.Y1;
 goto EXIT_49;
 }
 }
@@ -4004,21 +4001,21 @@ return;
 
 static void Z302
 # ifdef HAVE_ARGS
-(Zq0A4_185 Z423, Zq0A4_185 Z424)
+(Zq0A4_185 Z422, Zq0A4_185 Z423)
 # else
-(Z423, Z424)
+(Z422, Z423)
+Zq0A4_185 Z422;
 Zq0A4_185 Z423;
-Zq0A4_185 Z424;
 # endif
 {
 struct S_2 Z315;
 
 for (;;) {
 for (;;) {
-if (Z423 == Zq0A4_53) {
+if (Z422 == Zq0A4_53) {
 return;
 }
-if (Z424 == Zq0A4_53) {
+if (Z423 == Zq0A4_53) {
 return;
 }
 for (;;) {
@@ -4031,93 +4028,93 @@ goto EXIT_56;
 Z201(Zq0A4_217);
 goto EXIT_56;
 } EXIT_56:;
-if (Z423 != NIL && Z423->U_1.V_1.Y0 == Zq0A4_109) {
-if (Z423->U_1.V_58.Y57.Y1 != NIL && Z423->U_1.V_58.Y57.Y1->U_1.V_1.Y0 == Zq0A4_118) {
+if (Z422 != NIL && Z422->U_1.V_1.Y0 == Zq0A4_109) {
+if (Z422->U_1.V_58.Y57.Y1 != NIL && Z422->U_1.V_58.Y57.Y1->U_1.V_1.Y0 == Zq0A4_118) {
 {
-register Zq0A4_313 *W_161 = &Z423->U_1.V_58.Y57;
+register Zq0A4_313 *W_161 = &Z422->U_1.V_58.Y57;
 
-Z423 = Z423->U_1.V_58.Y57.Y1->U_1.V_67.Y66.Y5;
+Z422 = Z422->U_1.V_58.Y57.Y1->U_1.V_67.Y66.Y5;
 goto EXIT_55;
 }
 }
-if (Z423->U_1.V_58.Y57.Y1 != NIL && Z423->U_1.V_58.Y57.Y1->U_1.V_1.Y0 == Zq0A4_117) {
-if (Z424 != NIL && Z424->U_1.V_1.Y0 == Zq0A4_159) {
+if (Z422->U_1.V_58.Y57.Y1 != NIL && Z422->U_1.V_58.Y57.Y1->U_1.V_1.Y0 == Zq0A4_117) {
+if (Z423 != NIL && Z423->U_1.V_1.Y0 == Zq0A4_159) {
 {
-register Zq0A4_313 *W_162 = &Z423->U_1.V_58.Y57;
+register Zq0A4_313 *W_162 = &Z422->U_1.V_58.Y57;
 
 {
-register Zq0A4_363 *W_163 = &Z424->U_1.V_108.Y107;
+register Zq0A4_363 *W_163 = &Z423->U_1.V_108.Y107;
 
 Z195(Zq0A4_217, (STRING)"   ", 3L);
-Z202(Z424->U_1.V_108.Y107.Y2);
+Z202(Z423->U_1.V_108.Y107.Y2);
 Z195(Zq0A4_217, (STRING)" = & ", 5L);
-Z202(Z423->U_1.V_58.Y57.Y1->U_1.V_66.Y65.Y2);
+Z202(Z422->U_1.V_58.Y57.Y1->U_1.V_66.Y65.Y2);
 Z195(Zq0A4_217, (STRING)";", 1L);
 Z201(Zq0A4_217);
-Z423 = Z423->U_1.V_58.Y57.Y2;
-Z424 = Z424->U_1.V_108.Y107.Y1;
+Z422 = Z422->U_1.V_58.Y57.Y2;
+Z423 = Z423->U_1.V_108.Y107.Y1;
 goto EXIT_55;
 }
 }
 }
 }
-if (Z423->U_1.V_58.Y57.Y1 != NIL && Z423->U_1.V_58.Y57.Y1->U_1.V_1.Y0 == Zq0A4_115) {
-if (Z423->U_1.V_58.Y57.Y1->U_1.V_64.Y63.Y4 != NIL && Z423->U_1.V_58.Y57.Y1->U_1.V_64.Y63.Y4->U_1.V_1.Y0 == Zq0A4_166) {
-if (Z424 != NIL && Z424->U_1.V_1.Y0 == Zq0A4_159) {
+if (Z422->U_1.V_58.Y57.Y1 != NIL && Z422->U_1.V_58.Y57.Y1->U_1.V_1.Y0 == Zq0A4_115) {
+if (Z422->U_1.V_58.Y57.Y1->U_1.V_64.Y63.Y4 != NIL && Z422->U_1.V_58.Y57.Y1->U_1.V_64.Y63.Y4->U_1.V_1.Y0 == Zq0A4_166) {
+if (Z423 != NIL && Z423->U_1.V_1.Y0 == Zq0A4_159) {
 for (;;) {
 {
-register Zq0A4_313 *W_164 = &Z423->U_1.V_58.Y57;
+register Zq0A4_313 *W_164 = &Z422->U_1.V_58.Y57;
 
 {
-register Zq0A4_363 *W_165 = &Z424->U_1.V_108.Y107;
+register Zq0A4_363 *W_165 = &Z423->U_1.V_108.Y107;
 
-if (!(Z423->U_1.V_58.Y57.Y1->U_1.V_64.Y63.Y4->U_1.V_115.Y114.Y1 == Z424->U_1.V_108.Y107.Y2)) {
+if (!(Z422->U_1.V_58.Y57.Y1->U_1.V_64.Y63.Y4->U_1.V_115.Y114.Y1 == Z423->U_1.V_108.Y107.Y2)) {
 goto EXIT_57;
 }
-Z302(Z423->U_1.V_58.Y57.Y2, Z424->U_1.V_108.Y107.Y1);
+Z302(Z422->U_1.V_58.Y57.Y2, Z423->U_1.V_108.Y107.Y1);
 return;
 }
 }
 } EXIT_57:;
 }
 }
-if (Z424 != NIL && Z424->U_1.V_1.Y0 == Zq0A4_159) {
+if (Z423 != NIL && Z423->U_1.V_1.Y0 == Zq0A4_159) {
 {
-register Zq0A4_313 *W_166 = &Z423->U_1.V_58.Y57;
+register Zq0A4_313 *W_166 = &Z422->U_1.V_58.Y57;
 
 {
-register Zq0A4_363 *W_167 = &Z424->U_1.V_108.Y107;
+register Zq0A4_363 *W_167 = &Z423->U_1.V_108.Y107;
 
 Z195(Zq0A4_217, (STRING)"   ", 3L);
-Z202(Z424->U_1.V_108.Y107.Y2);
+Z202(Z423->U_1.V_108.Y107.Y2);
 Z195(Zq0A4_217, (STRING)" = & ", 5L);
-ZgpZ_5(Z423->U_1.V_58.Y57.Y1->U_1.V_64.Y63.Y4);
+ZgpZ_5(Z422->U_1.V_58.Y57.Y1->U_1.V_64.Y63.Y4);
 Z195(Zq0A4_217, (STRING)";", 1L);
 Z201(Zq0A4_217);
-Z423 = Z423->U_1.V_58.Y57.Y2;
-Z424 = Z424->U_1.V_108.Y107.Y1;
+Z422 = Z422->U_1.V_58.Y57.Y2;
+Z423 = Z423->U_1.V_108.Y107.Y1;
 goto EXIT_55;
 }
 }
 }
 }
 }
+if (Z422 != NIL && Z422->U_1.V_1.Y0 == Zq0A4_159) {
 if (Z423 != NIL && Z423->U_1.V_1.Y0 == Zq0A4_159) {
-if (Z424 != NIL && Z424->U_1.V_1.Y0 == Zq0A4_159) {
 {
-register Zq0A4_363 *W_168 = &Z423->U_1.V_108.Y107;
+register Zq0A4_363 *W_168 = &Z422->U_1.V_108.Y107;
 
 {
-register Zq0A4_363 *W_169 = &Z424->U_1.V_108.Y107;
+register Zq0A4_363 *W_169 = &Z423->U_1.V_108.Y107;
 
 Z195(Zq0A4_217, (STRING)"   ", 3L);
-Z202(Z424->U_1.V_108.Y107.Y2);
-Z195(Zq0A4_217, (STRING)" = & ", 5L);
 Z202(Z423->U_1.V_108.Y107.Y2);
+Z195(Zq0A4_217, (STRING)" = & ", 5L);
+Z202(Z422->U_1.V_108.Y107.Y2);
 Z195(Zq0A4_217, (STRING)";", 1L);
 Z201(Zq0A4_217);
+Z422 = Z422->U_1.V_108.Y107.Y1;
 Z423 = Z423->U_1.V_108.Y107.Y1;
-Z424 = Z424->U_1.V_108.Y107.Y1;
 goto EXIT_55;
 }
 }
@@ -4128,40 +4125,40 @@ return;
 } EXIT_54:;
 }
 
-static void Z425
+static void Z424
 # ifdef HAVE_ARGS
-(Zq0A4_185 Z426)
+(Zq0A4_185 Z425)
 # else
-(Z426)
-Zq0A4_185 Z426;
+(Z425)
+Zq0A4_185 Z425;
 # endif
 {
 struct S_1 Z315;
 
 for (;;) {
 for (;;) {
-if (Z426 == Zq0A4_53) {
+if (Z425 == Zq0A4_53) {
 return;
 }
-if (Z426 == NIL) {
+if (Z425 == NIL) {
 ZfM_29((ZDz6VQCC_4)ZfM_1, (STRING)"NIL", 3L);
 ZfM_33((ZDz6VQCC_4)ZfM_1);
 ZfM_33((ZDz6VQCC_4)ZfM_1);
 return;
 }
-if (Z426 != NIL && Z426->U_1.V_1.Y0 == Zq0A4_159) {
+if (Z425 != NIL && Z425->U_1.V_1.Y0 == Zq0A4_159) {
 {
-register Zq0A4_363 *W_170 = &Z426->U_1.V_108.Y107;
+register Zq0A4_363 *W_170 = &Z425->U_1.V_108.Y107;
 
 Zfb3DLQ_7((ZDz6VQCC_4)ZfM_1, W_170->Y2);
 ZfM_33((ZDz6VQCC_4)ZfM_1);
-Z426 = W_170->Y1;
+Z425 = W_170->Y1;
 goto EXIT_59;
 }
 }
-if (Z426 != NIL && Z426->U_1.V_1.Y0 == Zq0A4_158) {
+if (Z425 != NIL && Z425->U_1.V_1.Y0 == Zq0A4_158) {
 {
-register Zq0A4_362 *W_171 = &Z426->U_1.V_107.Y106;
+register Zq0A4_362 *W_171 = &Z425->U_1.V_107.Y106;
 
 ZfM_33((ZDz6VQCC_4)ZfM_1);
 return;
@@ -4187,7 +4184,7 @@ void ZgpZ_7
 {
 }
 
-static void Z430
+static void Z429
  ARGS ((void))
 {
 ZfM_34();
@@ -4222,6 +4219,6 @@ BEGIN_Position ();
 BEGIN_Strings ();
 
 ZgpZ_0 = ZfM_1;
-ZgpZ_2 = Z430;
+ZgpZ_2 = Z429;
 ZgpZ_6();
 }
