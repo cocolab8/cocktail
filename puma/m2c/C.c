@@ -841,7 +841,7 @@ register Zq0A4_330 *W_12 = &Z205->U_1.V_75.Y74;
 
 Z206 = W_12->Y6->U_1.V_5.Y4.Y8->U_1.V_111.Y110.Y1->U_1.V_35.Y34.Y1;
 Z283 = Z284();
-Z195(Zq0A4_217, (STRING)"   {register t", 14L);
+Z195(Zq0A4_217, (STRING)"   {t", 5L);
 Z202(Z206);
 Z195(Zq0A4_217, (STRING)" ", 1L);
 Z202(Z283);
@@ -957,7 +957,7 @@ register Zq0A4_330 *W_13 = &Z205->U_1.V_75.Y74;
 
 Z206 = W_13->Y6->U_1.V_5.Y4.Y8->U_1.V_111.Y110.Y1->U_1.V_35.Y34.Y1;
 Z283 = Z284();
-Z195(Zq0A4_217, (STRING)"   {register t", 14L);
+Z195(Zq0A4_217, (STRING)"   {t", 5L);
 Z202(Z206);
 Z195(Zq0A4_217, (STRING)" ", 1L);
 Z202(Z283);
@@ -1948,7 +1948,7 @@ register Zq0A4_363 *W_45 = &Z205->U_1.V_108.Y107;
 
 Z195(Zq0A4_217, (STRING)" ", 1L);
 if (W_45->Y4->U_1.V_115.Y114.Y3 && (W_45->Y3->U_1.V_1.Y0 == Zq0A4_162 || W_45->Y3->U_1.V_1.Y0 == Zq0A4_163 && !ZpmCQ_25((LONGCARD)W_45->Y3->U_1.V_112.Y111.Y1, &ZpmC89LG6_2))) {
-Z195(Zq0A4_217, (STRING)"register ", 9L);
+Z195(Zq0A4_217, (STRING)"", 1L);
 }
 Zg_6(W_45->Y3);
 if (W_45->Y4->U_1.V_115.Y114.Y2) {
@@ -1990,7 +1990,7 @@ if (Z178 > 0) {
 Z195(Zq0A4_217, (STRING)", ", 2L);
 }
 if (W_46->Y4->U_1.V_115.Y114.Y3 && (W_46->Y3->U_1.V_1.Y0 == Zq0A4_162 || W_46->Y3->U_1.V_1.Y0 == Zq0A4_163 && !ZpmCQ_25((LONGCARD)W_46->Y3->U_1.V_112.Y111.Y1, &ZpmC89LG6_2))) {
-Z195(Zq0A4_217, (STRING)"register ", 9L);
+Z195(Zq0A4_217, (STRING)"", 1L);
 }
 Zg_6(W_46->Y3);
 if (W_46->Y4->U_1.V_115.Y114.Y2) {
@@ -2508,7 +2508,7 @@ Z201(Zq0A4_217);
 break;
 case Z174:;
 if (IN(Zq0A4_245, W_51->Y10) && W_51->Y4->U_1.V_1.Y0 != Zq0A4_126 && Z205->U_1.V_1.Y0 != Zq0A4_117) {
-Z195(Zq0A4_217, (STRING)"  {register ", 12L);
+Z195(Zq0A4_217, (STRING)"  {", 3L);
 Zg_5(Z188->U_1.V_108.Y107.Y3);
 Z195(Zq0A4_217, (STRING)" ", 1L);
 Z202(W_51->Y7);
@@ -2959,7 +2959,7 @@ if (IN(Zq0A4_250, W_65->Y10)) {
 Z251(W_65->Y7);
 } else {
 if (IN(Zq0A4_245, W_65->Y10) && W_65->Y7->U_1.V_1.Y0 != Zq0A4_126 && Z205->U_1.V_1.Y0 != Zq0A4_117) {
-Z195(Zq0A4_217, (STRING)"  {register ", 12L);
+Z195(Zq0A4_217, (STRING)"  {", 3L);
 Zg_5(Z188->U_1.V_108.Y107.Y3);
 Z195(Zq0A4_217, (STRING)" ", 1L);
 Z202(W_65->Y8);
@@ -3353,7 +3353,7 @@ register Zq0A4_349 *W_91 = &Z407->U_1.V_94.Y93;
 if (!(W_91->Y9 != Zfb3DLQ_1)) {
 goto EXIT_38;
 }
-Z195(Zq0A4_217, (STRING)"  register ", 11L);
+Z195(Zq0A4_217, (STRING)"  ", 2L);
 Zg_5(W_91->Y10->U_1.V_108.Y107.Y3);
 Z195(Zq0A4_217, (STRING)" ", 1L);
 Z202(W_91->Y9);
@@ -3376,7 +3376,7 @@ case Zq0A4_146:;
 register Zq0A4_350 *W_93 = &Z407->U_1.V_95.Y94;
 
 if (W_93->Y12 != Zfb3DLQ_1) {
-Z195(Zq0A4_217, (STRING)"  register ", 11L);
+Z195(Zq0A4_217, (STRING)"  ", 2L);
 Zg_5(W_93->Y13->U_1.V_108.Y107.Y3);
 Z195(Zq0A4_217, (STRING)" ", 1L);
 Z202(W_93->Y12);
@@ -3504,7 +3504,7 @@ register Zq0A4_330 *W_103 = &Z407->U_1.V_75.Y74;
 if (!(W_103->Y7 != Zfb3DLQ_1)) {
 goto EXIT_42;
 }
-Z195(Zq0A4_217, (STRING)"  register ", 11L);
+Z195(Zq0A4_217, (STRING)"  ", 2L);
 Zg_5(W_103->Y8);
 Z195(Zq0A4_217, (STRING)" ", 1L);
 Z202(W_103->Y7);
@@ -4033,7 +4033,7 @@ Z201(Zq0A4_217);
 break;
 case Z174:;
 if (IN(Zq0A4_245, W_143->Y10) && W_143->Y4->U_1.V_1.Y0 != Zq0A4_126 && Z205->U_1.V_1.Y0 != Zq0A4_117) {
-Z195(Zq0A4_217, (STRING)"  {register ", 12L);
+Z195(Zq0A4_217, (STRING)"  {", 3L);
 Zg_5(Z188->U_1.V_108.Y107.Y3);
 Z195(Zq0A4_217, (STRING)" ", 1L);
 Z202(W_143->Y7);
